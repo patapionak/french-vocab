@@ -1,0 +1,17 @@
+{
+  "name": "french-vocab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Offline French vocabulary trainer (B1 → B2), PWA",
+  "scripts": {
+    "test": "node --test",
+    "validate": "node scripts/validate.mjs",
+    "freq": "node scripts/frequency.mjs",
+    "build": "node scripts/build.mjs",
+    "serve": "node scripts/serve.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

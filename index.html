@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Révision — French vocabulary</title>
+  <meta name="description" content="French vocabulary trainer, B1 to B2, works offline.">
+  <meta name="theme-color" content="#f5f6f8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#14161a" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Révision">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <button id="update" class="update" hidden>A new version is ready — tap to update</button>
+  <main id="view"><p class="muted center">Chargement…</p></main>
+  <nav id="tabs">
+    <a href="#/" data-tab="home"><span>🏠</span>Home</a>
+    <a href="#/browse" data-tab="browse"><span>📚</span>Words</a>
+    <a href="#/stats" data-tab="stats"><span>📈</span>Stats</a>
+    <a href="#/settings" data-tab="settings"><span>⚙️</span>Settings</a>
+  </nav>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,2107 @@
+{
+  "theme": "logement",
+  "theme_en": "Housing & home",
+  "theme_ru": "Жильё и дом",
+  "level": "B1",
+  "version": 1,
+  "words": [
+    {
+      "id": "log-001",
+      "fr": "logement",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "housing",
+        "accommodation"
+      ],
+      "ru": [
+        "жильё"
+      ],
+      "example_fr": "Trouver un logement à Paris coûte cher.",
+      "example_en": "Finding accommodation in Paris is expensive.",
+      "example_ru": "Найти жильё в Париже дорого.",
+      "theme": "logement",
+      "frequency_rank": 3892
+    },
+    {
+      "id": "log-002",
+      "fr": "appartement",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "flat",
+        "apartment"
+      ],
+      "ru": [
+        "квартира"
+      ],
+      "example_fr": "Nous cherchons un appartement de trois pièces près du centre.",
+      "example_en": "We're looking for a three-room flat near the centre.",
+      "example_ru": "Мы ищем трёхкомнатную квартиру рядом с центром.",
+      "note": "'Trois pièces' counts the living room but not the kitchen or bathroom — same logic as Russian 'трёхкомнатная'.",
+      "theme": "logement",
+      "frequency_rank": 837
+    },
+    {
+      "id": "log-003",
+      "fr": "maison",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "house",
+        "home"
+      ],
+      "ru": [
+        "дом"
+      ],
+      "example_fr": "Ils ont acheté une maison avec un grand jardin.",
+      "example_en": "They bought a house with a big garden.",
+      "example_ru": "Они купили дом с большим садом.",
+      "theme": "logement",
+      "frequency_rank": 163
+    },
+    {
+      "id": "log-004",
+      "fr": "immeuble",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "block of flats",
+        "building"
+      ],
+      "ru": [
+        "многоквартирный дом",
+        "здание"
+      ],
+      "example_fr": "L'immeuble n'a pas d'ascenseur.",
+      "example_en": "The building has no lift.",
+      "example_ru": "В доме нет лифта.",
+      "note": "Not 'immovable'. Real estate = l'immobilier.",
+      "theme": "logement",
+      "frequency_rank": 1389
+    },
+    {
+      "id": "log-005",
+      "fr": "étage",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "floor",
+        "storey"
+      ],
+      "ru": [
+        "этаж"
+      ],
+      "example_fr": "J'habite au deuxième étage.",
+      "example_en": "I live on the second floor.",
+      "example_ru": "Я живу на третьем этаже.",
+      "note": "French counts from above the ground floor: 2e étage = 3-й этаж in Russian.",
+      "theme": "logement",
+      "frequency_rank": 1007
+    },
+    {
+      "id": "log-006",
+      "fr": "rez-de-chaussée",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "plural": "rez-de-chaussée (invariable)",
+      "en": [
+        "ground floor"
+      ],
+      "ru": [
+        "первый этаж"
+      ],
+      "example_fr": "La boulangerie est au rez-de-chaussée de notre immeuble.",
+      "example_en": "The bakery is on the ground floor of our building.",
+      "example_ru": "Пекарня на первом этаже нашего дома.",
+      "theme": "logement",
+      "frequency_rank": 4539
+    },
+    {
+      "id": "log-007",
+      "fr": "ascenseur",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "lift",
+        "elevator"
+      ],
+      "ru": [
+        "лифт"
+      ],
+      "example_fr": "L'ascenseur est en panne depuis lundi.",
+      "example_en": "The lift has been out of order since Monday.",
+      "example_ru": "Лифт не работает с понедельника.",
+      "theme": "logement",
+      "frequency_rank": 2347
+    },
+    {
+      "id": "log-008",
+      "fr": "escalier",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "stairs",
+        "staircase"
+      ],
+      "ru": [
+        "лестница"
+      ],
+      "example_fr": "Prenez l'escalier, c'est plus rapide.",
+      "example_en": "Take the stairs, it's quicker.",
+      "example_ru": "Поднимитесь по лестнице, так быстрее.",
+      "theme": "logement",
+      "frequency_rank": 807
+    },
+    {
+      "id": "log-009",
+      "fr": "pièce",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "room"
+      ],
+      "ru": [
+        "комната"
+      ],
+      "example_fr": "Cette pièce est très lumineuse le matin.",
+      "example_en": "This room is very bright in the morning.",
+      "example_ru": "Эта комната очень светлая по утрам.",
+      "note": "Any room. A bedroom is 'la chambre'. Also means 'coin' and 'play'.",
+      "theme": "logement",
+      "frequency_rank": 390
+    },
+    {
+      "id": "log-010",
+      "fr": "chambre",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "bedroom"
+      ],
+      "ru": [
+        "спальня"
+      ],
+      "example_fr": "Les enfants partagent la même chambre.",
+      "example_en": "The children share the same bedroom.",
+      "example_ru": "Дети живут в одной комнате.",
+      "note": "False friend: not 'chamber' — it means bedroom.",
+      "theme": "logement",
+      "frequency_rank": 262
+    },
+    {
+      "id": "log-011",
+      "fr": "salon",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "living room"
+      ],
+      "ru": [
+        "гостиная"
+      ],
+      "example_fr": "On regarde la télé dans le salon.",
+      "example_en": "We watch TV in the living room.",
+      "example_ru": "Мы смотрим телевизор в гостиной.",
+      "theme": "logement",
+      "frequency_rank": 1023
+    },
+    {
+      "id": "log-012",
+      "fr": "cuisine",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "kitchen",
+        "cooking"
+      ],
+      "ru": [
+        "кухня"
+      ],
+      "example_fr": "La cuisine est équipée d'un lave-vaisselle.",
+      "example_en": "The kitchen has a dishwasher.",
+      "example_ru": "Кухня оборудована посудомоечной машиной.",
+      "theme": "logement",
+      "frequency_rank": 686
+    },
+    {
+      "id": "log-013",
+      "fr": "salle de bains",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "plural": "salles de bains",
+      "en": [
+        "bathroom"
+      ],
+      "ru": [
+        "ванная"
+      ],
+      "example_fr": "La salle de bains a été refaite l'année dernière.",
+      "example_en": "The bathroom was redone last year.",
+      "example_ru": "Ванную отремонтировали в прошлом году.",
+      "theme": "logement",
+      "frequency_rank": null
+    },
+    {
+      "id": "log-014",
+      "fr": "toilettes",
+      "article": "les",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "plural": "plural only",
+      "en": [
+        "toilet",
+        "WC"
+      ],
+      "ru": [
+        "туалет"
+      ],
+      "example_fr": "Les toilettes sont séparées de la salle de bains.",
+      "example_en": "The toilet is separate from the bathroom.",
+      "example_ru": "Туалет отдельно от ванной.",
+      "note": "Always plural in this meaning.",
+      "theme": "logement",
+      "frequency_rank": 1293
+    },
+    {
+      "id": "log-015",
+      "fr": "couloir",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "corridor",
+        "hallway"
+      ],
+      "ru": [
+        "коридор"
+      ],
+      "example_fr": "Il y a un placard dans le couloir.",
+      "example_en": "There's a cupboard in the hallway.",
+      "example_ru": "В коридоре есть шкаф.",
+      "theme": "logement",
+      "frequency_rank": 1077
+    },
+    {
+      "id": "log-016",
+      "fr": "placard",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "cupboard",
+        "built-in closet"
+      ],
+      "ru": [
+        "встроенный шкаф"
+      ],
+      "example_fr": "Range tes chaussures dans le placard.",
+      "example_en": "Put your shoes away in the cupboard.",
+      "example_ru": "Убери обувь в шкаф.",
+      "note": "Also 'billboard poster' in some contexts; at home it's a built-in cupboard.",
+      "theme": "logement",
+      "frequency_rank": 2182
+    },
+    {
+      "id": "log-017",
+      "fr": "balcon",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "balcony"
+      ],
+      "ru": [
+        "балкон"
+      ],
+      "example_fr": "Le matin, je prends mon café sur le balcon.",
+      "example_en": "In the morning I have my coffee on the balcony.",
+      "example_ru": "По утрам я пью кофе на балконе.",
+      "theme": "logement",
+      "frequency_rank": 2361
+    },
+    {
+      "id": "log-018",
+      "fr": "jardin",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "garden",
+        "yard"
+      ],
+      "ru": [
+        "сад"
+      ],
+      "example_fr": "Les voisins arrosent leur jardin tous les soirs.",
+      "example_en": "The neighbours water their garden every evening.",
+      "example_ru": "Соседи поливают сад каждый вечер.",
+      "theme": "logement",
+      "frequency_rank": 622
+    },
+    {
+      "id": "log-019",
+      "fr": "grenier",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "attic",
+        "loft"
+      ],
+      "ru": [
+        "чердак"
+      ],
+      "example_fr": "Nous avons mis les vieux meubles au grenier.",
+      "example_en": "We put the old furniture in the attic.",
+      "example_ru": "Мы отнесли старую мебель на чердак.",
+      "theme": "logement",
+      "frequency_rank": 3167
+    },
+    {
+      "id": "log-020",
+      "fr": "cave",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "cellar",
+        "basement"
+      ],
+      "ru": [
+        "погреб",
+        "подвал"
+      ],
+      "example_fr": "Il garde ses bouteilles de vin à la cave.",
+      "example_en": "He keeps his wine bottles in the cellar.",
+      "example_ru": "Он хранит вино в погребе.",
+      "note": "False friend: not 'cave' (= la grotte).",
+      "theme": "logement",
+      "frequency_rank": 1671
+    },
+    {
+      "id": "log-021",
+      "fr": "loyer",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "rent"
+      ],
+      "ru": [
+        "арендная плата"
+      ],
+      "example_fr": "Le loyer augmente chaque année.",
+      "example_en": "The rent goes up every year.",
+      "example_ru": "Арендная плата растёт каждый год.",
+      "related": [
+        "log-054"
+      ],
+      "theme": "logement",
+      "frequency_rank": 4011
+    },
+    {
+      "id": "log-022",
+      "fr": "charges",
+      "article": "les",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "plural": "plural in this meaning",
+      "en": [
+        "service charges",
+        "utilities"
+      ],
+      "ru": [
+        "коммунальные платежи"
+      ],
+      "example_fr": "Le loyer est de 900 euros, charges comprises.",
+      "example_en": "The rent is 900 euros, utilities included.",
+      "example_ru": "Аренда — 900 евро, включая коммунальные платежи.",
+      "note": "'CC' in listings = charges comprises.",
+      "theme": "logement",
+      "frequency_rank": 1764
+    },
+    {
+      "id": "log-023",
+      "fr": "propriétaire",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "feminine": "la propriétaire",
+      "en": [
+        "owner",
+        "landlord"
+      ],
+      "ru": [
+        "владелец",
+        "арендодатель"
+      ],
+      "example_fr": "Le propriétaire doit réparer le chauffage.",
+      "example_en": "The landlord has to repair the heating.",
+      "example_ru": "Хозяин квартиры должен починить отопление.",
+      "theme": "logement",
+      "frequency_rank": 1830
+    },
+    {
+      "id": "log-024",
+      "fr": "locataire",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "feminine": "la locataire",
+      "en": [
+        "tenant"
+      ],
+      "ru": [
+        "арендатор",
+        "жилец"
+      ],
+      "example_fr": "Les locataires précédents ont laissé les rideaux.",
+      "example_en": "The previous tenants left the curtains.",
+      "example_ru": "Предыдущие жильцы оставили шторы.",
+      "theme": "logement",
+      "frequency_rank": 4234
+    },
+    {
+      "id": "log-025",
+      "fr": "bail",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "plural": "baux",
+      "en": [
+        "lease"
+      ],
+      "ru": [
+        "договор аренды"
+      ],
+      "example_fr": "Nous avons signé un bail de trois ans.",
+      "example_en": "We signed a three-year lease.",
+      "example_ru": "Мы подписали договор аренды на три года.",
+      "note": "Irregular plural: un bail → des baux.",
+      "theme": "logement",
+      "frequency_rank": 5494
+    },
+    {
+      "id": "log-026",
+      "fr": "caution",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "deposit",
+        "guarantor"
+      ],
+      "ru": [
+        "залог",
+        "поручитель"
+      ],
+      "example_fr": "La caution vous sera rendue à la fin du bail.",
+      "example_en": "Your deposit will be returned at the end of the lease.",
+      "example_ru": "Залог вам вернут по окончании аренды.",
+      "note": "The official term for the deposit is 'le dépôt de garantie'; 'caution' can also mean a guarantor.",
+      "theme": "logement",
+      "frequency_rank": 5767
+    },
+    {
+      "id": "log-027",
+      "fr": "déménagement",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "move (house)",
+        "removal"
+      ],
+      "ru": [
+        "переезд"
+      ],
+      "example_fr": "Le déménagement est prévu pour le 15 mars.",
+      "example_en": "The move is planned for 15 March.",
+      "example_ru": "Переезд запланирован на 15 марта.",
+      "related": [
+        "log-055"
+      ],
+      "theme": "logement",
+      "frequency_rank": 7019
+    },
+    {
+      "id": "log-028",
+      "fr": "quartier",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "neighbourhood",
+        "district"
+      ],
+      "ru": [
+        "район",
+        "квартал"
+      ],
+      "example_fr": "C'est un quartier calme et bien desservi.",
+      "example_en": "It's a quiet neighbourhood with good transport links.",
+      "example_ru": "Это тихий район с хорошим транспортом.",
+      "note": "'Bien desservi' = well served by public transport.",
+      "theme": "logement",
+      "frequency_rank": 826
+    },
+    {
+      "id": "log-029",
+      "fr": "voisin",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "feminine": "la voisine",
+      "en": [
+        "neighbour"
+      ],
+      "ru": [
+        "сосед"
+      ],
+      "example_fr": "Mon voisin joue du piano tous les soirs.",
+      "example_en": "My neighbour plays the piano every evening.",
+      "example_ru": "Мой сосед каждый вечер играет на пианино.",
+      "theme": "logement",
+      "frequency_rank": 1045
+    },
+    {
+      "id": "log-030",
+      "fr": "agence immobilière",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "plural": "agences immobilières",
+      "en": [
+        "estate agency",
+        "real estate agency"
+      ],
+      "ru": [
+        "агентство недвижимости"
+      ],
+      "example_fr": "Nous sommes passés par une agence immobilière.",
+      "example_en": "We went through an estate agency.",
+      "example_ru": "Мы обратились в агентство недвижимости.",
+      "theme": "logement",
+      "frequency_rank": null
+    },
+    {
+      "id": "log-031",
+      "fr": "annonce",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "advert",
+        "listing"
+      ],
+      "ru": [
+        "объявление"
+      ],
+      "example_fr": "J'ai trouvé cet appartement grâce à une annonce en ligne.",
+      "example_en": "I found this flat through an online listing.",
+      "example_ru": "Я нашёл эту квартиру по объявлению в интернете.",
+      "theme": "logement",
+      "frequency_rank": 2808
+    },
+    {
+      "id": "log-032",
+      "fr": "chauffage",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "heating"
+      ],
+      "ru": [
+        "отопление"
+      ],
+      "example_fr": "Le chauffage est collectif dans cet immeuble.",
+      "example_en": "The heating is shared across the whole building.",
+      "example_ru": "В этом доме центральное отопление.",
+      "related": [
+        "log-064"
+      ],
+      "theme": "logement",
+      "frequency_rank": 6459
+    },
+    {
+      "id": "log-033",
+      "fr": "colocation",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "flat-sharing"
+      ],
+      "ru": [
+        "совместная аренда"
+      ],
+      "example_fr": "La colocation permet de payer un loyer moins élevé.",
+      "example_en": "Flat-sharing means you pay lower rent.",
+      "example_ru": "Совместная аренда позволяет платить меньше.",
+      "note": "Informal: 'la coloc'.",
+      "related": [
+        "log-034"
+      ],
+      "theme": "logement",
+      "frequency_rank": 28914
+    },
+    {
+      "id": "log-034",
+      "fr": "colocataire",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "feminine": "la colocataire",
+      "en": [
+        "flatmate",
+        "roommate"
+      ],
+      "ru": [
+        "сосед по квартире"
+      ],
+      "example_fr": "Mon colocataire ne fait jamais la vaisselle.",
+      "example_en": "My flatmate never does the dishes.",
+      "example_ru": "Мой сосед по квартире никогда не моет посуду.",
+      "related": [
+        "log-033"
+      ],
+      "theme": "logement",
+      "frequency_rank": 10353
+    },
+    {
+      "id": "log-035",
+      "fr": "meuble",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "piece of furniture"
+      ],
+      "ru": [
+        "предмет мебели"
+      ],
+      "example_fr": "Nous avons acheté des meubles d'occasion.",
+      "example_en": "We bought second-hand furniture.",
+      "example_ru": "Мы купили подержанную мебель.",
+      "note": "Countable: un meuble = one item; des meubles = furniture.",
+      "theme": "logement",
+      "frequency_rank": 1775
+    },
+    {
+      "id": "log-036",
+      "fr": "canapé",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "sofa",
+        "couch"
+      ],
+      "ru": [
+        "диван"
+      ],
+      "example_fr": "Le canapé se transforme en lit.",
+      "example_en": "The sofa turns into a bed.",
+      "example_ru": "Диван раскладывается в кровать.",
+      "theme": "logement",
+      "frequency_rank": 2883
+    },
+    {
+      "id": "log-037",
+      "fr": "armoire",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "wardrobe"
+      ],
+      "ru": [
+        "платяной шкаф"
+      ],
+      "example_fr": "L'armoire est trop grande pour la chambre.",
+      "example_en": "The wardrobe is too big for the bedroom.",
+      "example_ru": "Шкаф слишком большой для спальни.",
+      "theme": "logement",
+      "frequency_rank": 2204
+    },
+    {
+      "id": "log-038",
+      "fr": "étagère",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "shelf"
+      ],
+      "ru": [
+        "полка"
+      ],
+      "example_fr": "J'ai posé mes livres sur l'étagère.",
+      "example_en": "I put my books on the shelf.",
+      "example_ru": "Я поставил книги на полку.",
+      "theme": "logement",
+      "frequency_rank": 4222
+    },
+    {
+      "id": "log-039",
+      "fr": "tiroir",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "drawer"
+      ],
+      "ru": [
+        "выдвижной ящик"
+      ],
+      "example_fr": "Les couverts sont dans le premier tiroir.",
+      "example_en": "The cutlery is in the top drawer.",
+      "example_ru": "Столовые приборы в верхнем ящике.",
+      "theme": "logement",
+      "frequency_rank": 2327
+    },
+    {
+      "id": "log-040",
+      "fr": "rideau",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "plural": "rideaux",
+      "en": [
+        "curtain"
+      ],
+      "ru": [
+        "штора"
+      ],
+      "example_fr": "Ferme les rideaux, il fait trop clair.",
+      "example_en": "Close the curtains, it's too bright.",
+      "example_ru": "Задёрни шторы, слишком светло.",
+      "theme": "logement",
+      "frequency_rank": 1331
+    },
+    {
+      "id": "log-041",
+      "fr": "tapis",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "rug",
+        "carpet"
+      ],
+      "ru": [
+        "ковёр"
+      ],
+      "example_fr": "Le chat dort toujours sur le tapis du salon.",
+      "example_en": "The cat always sleeps on the living-room rug.",
+      "example_ru": "Кот всегда спит на ковре в гостиной.",
+      "note": "Fitted wall-to-wall carpet = la moquette.",
+      "theme": "logement",
+      "frequency_rank": 1638
+    },
+    {
+      "id": "log-042",
+      "fr": "lampe",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "lamp"
+      ],
+      "ru": [
+        "лампа"
+      ],
+      "example_fr": "Allume la lampe, on n'y voit rien.",
+      "example_en": "Turn on the lamp, we can't see a thing.",
+      "example_ru": "Включи лампу, ничего не видно.",
+      "theme": "logement",
+      "frequency_rank": 1203
+    },
+    {
+      "id": "log-043",
+      "fr": "frigo",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "fridge"
+      ],
+      "ru": [
+        "холодильник"
+      ],
+      "example_fr": "Il n'y a plus rien dans le frigo.",
+      "example_en": "There's nothing left in the fridge.",
+      "example_ru": "В холодильнике ничего не осталось.",
+      "note": "Informal; formal = le réfrigérateur.",
+      "theme": "logement",
+      "frequency_rank": 3636
+    },
+    {
+      "id": "log-044",
+      "fr": "lave-linge",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "washing machine"
+      ],
+      "ru": [
+        "стиральная машина"
+      ],
+      "example_fr": "Le lave-linge fait un bruit bizarre.",
+      "example_en": "The washing machine is making a weird noise.",
+      "example_ru": "Стиральная машина странно шумит.",
+      "theme": "logement",
+      "frequency_rank": 22276
+    },
+    {
+      "id": "log-045",
+      "fr": "four",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "oven"
+      ],
+      "ru": [
+        "духовка"
+      ],
+      "example_fr": "Mets le gâteau au four pendant trente minutes.",
+      "example_en": "Put the cake in the oven for thirty minutes.",
+      "example_ru": "Поставь пирог в духовку на тридцать минут.",
+      "note": "Microwave = le (four à) micro-ondes.",
+      "theme": "logement",
+      "frequency_rank": 2624
+    },
+    {
+      "id": "log-046",
+      "fr": "évier",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "kitchen sink"
+      ],
+      "ru": [
+        "кухонная раковина"
+      ],
+      "example_fr": "L'évier est bouché.",
+      "example_en": "The sink is blocked.",
+      "example_ru": "Раковина засорилась.",
+      "note": "Bathroom washbasin = le lavabo.",
+      "theme": "logement",
+      "frequency_rank": 5104
+    },
+    {
+      "id": "log-047",
+      "fr": "fenêtre",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "window"
+      ],
+      "ru": [
+        "окно"
+      ],
+      "example_fr": "Ouvre la fenêtre pour aérer.",
+      "example_en": "Open the window to let some air in.",
+      "example_ru": "Открой окно, чтобы проветрить.",
+      "theme": "logement",
+      "frequency_rank": 437
+    },
+    {
+      "id": "log-048",
+      "fr": "mur",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "wall"
+      ],
+      "ru": [
+        "стена"
+      ],
+      "example_fr": "Les murs sont si fins qu'on entend tout.",
+      "example_en": "The walls are so thin you can hear everything.",
+      "example_ru": "Стены такие тонкие, что всё слышно.",
+      "theme": "logement",
+      "frequency_rank": 410
+    },
+    {
+      "id": "log-049",
+      "fr": "plafond",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "ceiling"
+      ],
+      "ru": [
+        "потолок"
+      ],
+      "example_fr": "Il y a une tache d'humidité au plafond.",
+      "example_en": "There's a damp stain on the ceiling.",
+      "example_ru": "На потолке пятно от сырости.",
+      "theme": "logement",
+      "frequency_rank": 2039
+    },
+    {
+      "id": "log-050",
+      "fr": "sol",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "floor (surface)",
+        "ground"
+      ],
+      "ru": [
+        "пол",
+        "земля"
+      ],
+      "example_fr": "Le sol de la cuisine est en carrelage.",
+      "example_en": "The kitchen floor is tiled.",
+      "example_ru": "Пол на кухне выложен плиткой.",
+      "note": "Floor surface = le sol; storey = l'étage.",
+      "theme": "logement",
+      "frequency_rank": 756
+    },
+    {
+      "id": "log-051",
+      "fr": "clé",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "key"
+      ],
+      "ru": [
+        "ключ"
+      ],
+      "example_fr": "J'ai oublié mes clés chez moi.",
+      "example_en": "I left my keys at home.",
+      "example_ru": "Я забыл ключи дома.",
+      "note": "Also spelled 'clef'.",
+      "theme": "logement",
+      "frequency_rank": 887
+    },
+    {
+      "id": "log-052",
+      "fr": "travaux",
+      "article": "les",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "plural": "plural in this meaning",
+      "en": [
+        "building work",
+        "renovation work"
+      ],
+      "ru": [
+        "ремонт",
+        "ремонтные работы"
+      ],
+      "example_fr": "Les voisins font des travaux depuis un mois.",
+      "example_en": "The neighbours have been doing renovation work for a month.",
+      "example_ru": "Соседи делают ремонт уже месяц.",
+      "note": "Singular 'le travail' = work/job.",
+      "theme": "logement",
+      "frequency_rank": 276
+    },
+    {
+      "id": "log-053",
+      "fr": "habiter",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "habité",
+      "pattern": "habiter (à) + place",
+      "en": [
+        "to live (in)"
+      ],
+      "ru": [
+        "жить",
+        "проживать"
+      ],
+      "example_fr": "Nous habitons en banlieue depuis cinq ans.",
+      "example_en": "We've lived in the suburbs for five years.",
+      "example_ru": "Мы живём в пригороде уже пять лет.",
+      "note": "Can drop 'à': habiter Paris / habiter à Paris.",
+      "related": [
+        "log-071"
+      ],
+      "theme": "logement",
+      "frequency_rank": 634
+    },
+    {
+      "id": "log-054",
+      "fr": "louer",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "loué",
+      "pattern": "louer qqch à qqn",
+      "en": [
+        "to rent",
+        "to rent out"
+      ],
+      "ru": [
+        "снимать",
+        "сдавать в аренду"
+      ],
+      "example_fr": "Ils louent leur studio à des étudiants.",
+      "example_en": "They rent their studio out to students.",
+      "example_ru": "Они сдают свою студию студентам.",
+      "note": "Works in both directions — context decides.",
+      "related": [
+        "log-021"
+      ],
+      "theme": "logement",
+      "frequency_rank": 1693
+    },
+    {
+      "id": "log-055",
+      "fr": "déménager",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "déménagé",
+      "irregular": {
+        "present": "je déménage, nous déménageons, ils déménagent"
+      },
+      "en": [
+        "to move (house)"
+      ],
+      "ru": [
+        "переезжать"
+      ],
+      "example_fr": "Nous avons déménagé l'été dernier.",
+      "example_en": "We moved last summer.",
+      "example_ru": "Мы переехали прошлым летом.",
+      "note": "'nous déménageons' keeps the -e- to keep the soft g.",
+      "related": [
+        "log-027"
+      ],
+      "theme": "logement",
+      "frequency_rank": 2693
+    },
+    {
+      "id": "log-056",
+      "fr": "emménager",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "emménagé",
+      "pattern": "emménager dans",
+      "en": [
+        "to move in"
+      ],
+      "ru": [
+        "въезжать"
+      ],
+      "example_fr": "Ils ont emménagé dans leur nouvel appartement samedi.",
+      "example_en": "They moved into their new flat on Saturday.",
+      "example_ru": "В субботу они въехали в новую квартиру.",
+      "theme": "logement",
+      "frequency_rank": 5097
+    },
+    {
+      "id": "log-057",
+      "fr": "s'installer",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "être",
+      "past_participle": "installé",
+      "pattern": "s'installer à / dans",
+      "en": [
+        "to settle (in)"
+      ],
+      "ru": [
+        "обосноваться",
+        "поселиться"
+      ],
+      "example_fr": "Après ses études, elle s'est installée à Lyon.",
+      "example_en": "After her studies she settled in Lyon.",
+      "example_ru": "После учёбы она обосновалась в Лионе.",
+      "theme": "logement",
+      "frequency_rank": 658
+    },
+    {
+      "id": "log-058",
+      "fr": "ranger",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "rangé",
+      "irregular": {
+        "present": "je range, nous rangeons, ils rangent"
+      },
+      "en": [
+        "to tidy",
+        "to put away"
+      ],
+      "ru": [
+        "убирать (на место)",
+        "прибирать"
+      ],
+      "example_fr": "Range ta chambre avant de sortir.",
+      "example_en": "Tidy your room before you go out.",
+      "example_ru": "Прибери комнату, прежде чем уходить.",
+      "theme": "logement",
+      "frequency_rank": 1230
+    },
+    {
+      "id": "log-059",
+      "fr": "nettoyer",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "nettoyé",
+      "irregular": {
+        "present": "je nettoie, nous nettoyons, ils nettoient",
+        "futur_stem": "nettoier-"
+      },
+      "en": [
+        "to clean"
+      ],
+      "ru": [
+        "чистить",
+        "убирать"
+      ],
+      "example_fr": "Je nettoie la salle de bains le samedi.",
+      "example_en": "I clean the bathroom on Saturdays.",
+      "example_ru": "По субботам я убираю ванную.",
+      "theme": "logement",
+      "frequency_rank": 1500
+    },
+    {
+      "id": "log-060",
+      "fr": "repeindre",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "repeint",
+      "irregular": {
+        "present": "je repeins, nous repeignons, ils repeignent",
+        "futur_stem": "repeindr-",
+        "subj_stem": "repeign-"
+      },
+      "en": [
+        "to repaint"
+      ],
+      "ru": [
+        "перекрашивать"
+      ],
+      "example_fr": "Nous allons repeindre le salon en blanc.",
+      "example_en": "We're going to repaint the living room white.",
+      "example_ru": "Мы перекрасим гостиную в белый цвет.",
+      "theme": "logement",
+      "frequency_rank": 6112
+    },
+    {
+      "id": "log-061",
+      "fr": "réparer",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "réparé",
+      "en": [
+        "to repair",
+        "to fix"
+      ],
+      "ru": [
+        "чинить",
+        "ремонтировать"
+      ],
+      "example_fr": "Le plombier est venu réparer la fuite.",
+      "example_en": "The plumber came to fix the leak.",
+      "example_ru": "Сантехник пришёл устранить протечку.",
+      "theme": "logement",
+      "frequency_rank": 1463
+    },
+    {
+      "id": "log-062",
+      "fr": "aménager",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "aménagé",
+      "pattern": "aménager qqch en qqch",
+      "en": [
+        "to fit out",
+        "to convert (a space)"
+      ],
+      "ru": [
+        "обустраивать",
+        "переоборудовать"
+      ],
+      "example_fr": "Ils ont aménagé le grenier en bureau.",
+      "example_en": "They converted the attic into an office.",
+      "example_ru": "Они обустроили на чердаке кабинет.",
+      "theme": "logement",
+      "frequency_rank": 5393
+    },
+    {
+      "id": "log-063",
+      "fr": "partager",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "partagé",
+      "pattern": "partager qqch avec qqn",
+      "en": [
+        "to share"
+      ],
+      "ru": [
+        "делить",
+        "разделять"
+      ],
+      "example_fr": "Je partage un appartement avec deux amis.",
+      "example_en": "I share a flat with two friends.",
+      "example_ru": "Я снимаю квартиру вместе с двумя друзьями.",
+      "theme": "logement",
+      "frequency_rank": 933
+    },
+    {
+      "id": "log-064",
+      "fr": "chauffer",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "chauffé",
+      "en": [
+        "to heat"
+      ],
+      "ru": [
+        "отапливать",
+        "греть"
+      ],
+      "example_fr": "Cette vieille maison est difficile à chauffer.",
+      "example_en": "This old house is hard to heat.",
+      "example_ru": "Этот старый дом трудно отапливать.",
+      "related": [
+        "log-032"
+      ],
+      "theme": "logement",
+      "frequency_rank": 2334
+    },
+    {
+      "id": "log-065",
+      "fr": "allumer",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "allumé",
+      "en": [
+        "to switch on",
+        "to light"
+      ],
+      "ru": [
+        "включать",
+        "зажигать"
+      ],
+      "example_fr": "Tu peux allumer la lumière ?",
+      "example_en": "Can you switch the light on?",
+      "example_ru": "Можешь включить свет?",
+      "theme": "logement",
+      "frequency_rank": 861
+    },
+    {
+      "id": "log-066",
+      "fr": "éteindre",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "éteint",
+      "irregular": {
+        "present": "j'éteins, nous éteignons, ils éteignent",
+        "futur_stem": "éteindr-",
+        "subj_stem": "éteign-"
+      },
+      "en": [
+        "to switch off",
+        "to put out"
+      ],
+      "ru": [
+        "выключать",
+        "гасить"
+      ],
+      "example_fr": "N'oublie pas d'éteindre le chauffage en partant.",
+      "example_en": "Don't forget to switch off the heating when you leave.",
+      "example_ru": "Не забудь выключить отопление, когда будешь уходить.",
+      "theme": "logement",
+      "frequency_rank": 1074
+    },
+    {
+      "id": "log-067",
+      "fr": "fermer à clé",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "fermé",
+      "en": [
+        "to lock"
+      ],
+      "ru": [
+        "запирать на ключ"
+      ],
+      "example_fr": "Tu as bien fermé la porte à clé ?",
+      "example_en": "Did you definitely lock the door?",
+      "example_ru": "Ты точно запер дверь?",
+      "theme": "logement",
+      "frequency_rank": null
+    },
+    {
+      "id": "log-068",
+      "fr": "visiter",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "visité",
+      "pattern": "visiter + place",
+      "en": [
+        "to view",
+        "to visit (a place)"
+      ],
+      "ru": [
+        "осматривать",
+        "посещать"
+      ],
+      "example_fr": "Nous avons visité trois appartements ce week-end.",
+      "example_en": "We viewed three flats this weekend.",
+      "example_ru": "В эти выходные мы посмотрели три квартиры.",
+      "note": "Places only. For people: rendre visite à qqn.",
+      "theme": "logement",
+      "frequency_rank": 1544
+    },
+    {
+      "id": "log-069",
+      "fr": "signer",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "signé",
+      "en": [
+        "to sign"
+      ],
+      "ru": [
+        "подписывать"
+      ],
+      "example_fr": "Vous pouvez signer le contrat dès demain.",
+      "example_en": "You can sign the contract as early as tomorrow.",
+      "example_ru": "Вы можете подписать договор уже завтра.",
+      "theme": "logement",
+      "frequency_rank": 952
+    },
+    {
+      "id": "log-070",
+      "fr": "payer",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "payé",
+      "irregular": {
+        "present": "je paie (paye), nous payons, ils paient (payent)",
+        "futur_stem": "paier- / payer-"
+      },
+      "pattern": "payer qqch (no preposition)",
+      "en": [
+        "to pay (for)"
+      ],
+      "ru": [
+        "платить"
+      ],
+      "example_fr": "Je paie le loyer le premier de chaque mois.",
+      "example_en": "I pay the rent on the first of each month.",
+      "example_ru": "Я плачу аренду первого числа каждого месяца.",
+      "note": "'Payer le loyer', not 'payer pour le loyer'.",
+      "theme": "logement",
+      "frequency_rank": 313
+    },
+    {
+      "id": "log-071",
+      "fr": "vivre",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "vécu",
+      "irregular": {
+        "present": "je vis, nous vivons, ils vivent",
+        "futur_stem": "vivr-",
+        "subj_stem": "viv-"
+      },
+      "en": [
+        "to live"
+      ],
+      "ru": [
+        "жить"
+      ],
+      "example_fr": "Ils vivent à la campagne depuis leur retraite.",
+      "example_en": "They've lived in the countryside since they retired.",
+      "example_ru": "После выхода на пенсию они живут за городом.",
+      "note": "habiter = to reside somewhere; vivre = to live (more general).",
+      "related": [
+        "log-053"
+      ],
+      "theme": "logement",
+      "frequency_rank": 195
+    },
+    {
+      "id": "log-072",
+      "fr": "se trouver",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "être",
+      "past_participle": "trouvé",
+      "pattern": "se trouver à / dans",
+      "en": [
+        "to be located"
+      ],
+      "ru": [
+        "находиться"
+      ],
+      "example_fr": "La gare se trouve à dix minutes à pied.",
+      "example_en": "The station is a ten-minute walk away.",
+      "example_ru": "Вокзал находится в десяти минутах ходьбы.",
+      "theme": "logement",
+      "frequency_rank": 98
+    },
+    {
+      "id": "log-073",
+      "fr": "donner sur",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "donné",
+      "pattern": "donner sur + place",
+      "en": [
+        "to overlook",
+        "to look onto"
+      ],
+      "ru": [
+        "выходить на (об окнах)"
+      ],
+      "example_fr": "La chambre donne sur la cour.",
+      "example_en": "The bedroom looks onto the courtyard.",
+      "example_ru": "Окна спальни выходят во двор.",
+      "theme": "logement",
+      "frequency_rank": null
+    },
+    {
+      "id": "log-074",
+      "fr": "entretenir",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "entretenu",
+      "irregular": {
+        "present": "j'entretiens, nous entretenons, ils entretiennent",
+        "futur_stem": "entretiendr-",
+        "subj_stem": "entretienn- / entreten-"
+      },
+      "en": [
+        "to maintain",
+        "to look after"
+      ],
+      "ru": [
+        "содержать",
+        "поддерживать в порядке"
+      ],
+      "example_fr": "Le locataire doit entretenir le logement.",
+      "example_en": "The tenant must keep the accommodation in good condition.",
+      "example_ru": "Жилец обязан содержать жильё в порядке.",
+      "note": "Conjugates like 'tenir'.",
+      "theme": "logement",
+      "frequency_rank": 2067
+    },
+    {
+      "id": "log-075",
+      "fr": "faire le ménage",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "fait",
+      "irregular": {
+        "present": "je fais, nous faisons, ils font",
+        "futur_stem": "fer-",
+        "subj_stem": "fass-"
+      },
+      "en": [
+        "to do the housework",
+        "to clean"
+      ],
+      "ru": [
+        "убираться (дома)"
+      ],
+      "example_fr": "On fait le ménage ensemble le dimanche.",
+      "example_en": "We do the housework together on Sundays.",
+      "example_ru": "По воскресеньям мы убираемся вместе.",
+      "note": "Not 'household' — le ménage here = cleaning.",
+      "theme": "logement",
+      "frequency_rank": null
+    },
+    {
+      "id": "log-076",
+      "fr": "accueillir",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "accueilli",
+      "irregular": {
+        "present": "j'accueille, nous accueillons, ils accueillent",
+        "futur_stem": "accueiller-",
+        "subj_stem": "accueill-"
+      },
+      "en": [
+        "to welcome",
+        "to host",
+        "to accommodate"
+      ],
+      "ru": [
+        "принимать (гостей)",
+        "вмещать"
+      ],
+      "example_fr": "Notre appartement peut accueillir six personnes.",
+      "example_en": "Our flat can sleep six people.",
+      "example_ru": "Наша квартира вмещает шесть человек.",
+      "note": "Present tense uses -er endings: j'accueille.",
+      "theme": "logement",
+      "frequency_rank": 1552
+    },
+    {
+      "id": "log-077",
+      "fr": "rénover",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "rénové",
+      "en": [
+        "to renovate"
+      ],
+      "ru": [
+        "ремонтировать",
+        "реконструировать"
+      ],
+      "example_fr": "Ils ont rénové une vieille ferme en Bretagne.",
+      "example_en": "They renovated an old farmhouse in Brittany.",
+      "example_ru": "Они отремонтировали старую ферму в Бретани.",
+      "theme": "logement",
+      "frequency_rank": 10480
+    },
+    {
+      "id": "log-078",
+      "fr": "lumineux",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "lumineuse",
+      "en": [
+        "bright",
+        "light-filled"
+      ],
+      "ru": [
+        "светлый"
+      ],
+      "example_fr": "Je cherche un appartement lumineux et calme.",
+      "example_en": "I'm looking for a bright, quiet flat.",
+      "example_ru": "Я ищу светлую и тихую квартиру.",
+      "related": [
+        "log-079"
+      ],
+      "theme": "logement",
+      "frequency_rank": 2530
+    },
+    {
+      "id": "log-079",
+      "fr": "sombre",
+      "pos": "adj",
+      "level": "B1",
+      "en": [
+        "dark",
+        "gloomy"
+      ],
+      "ru": [
+        "тёмный",
+        "мрачный"
+      ],
+      "example_fr": "Le salon est un peu sombre l'hiver.",
+      "example_en": "The living room is a bit dark in winter.",
+      "example_ru": "Зимой в гостиной темновато.",
+      "related": [
+        "log-078"
+      ],
+      "theme": "logement",
+      "frequency_rank": 936
+    },
+    {
+      "id": "log-080",
+      "fr": "spacieux",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "spacieuse",
+      "en": [
+        "spacious",
+        "roomy"
+      ],
+      "ru": [
+        "просторный"
+      ],
+      "example_fr": "La cuisine est spacieuse et bien équipée.",
+      "example_en": "The kitchen is spacious and well equipped.",
+      "example_ru": "Кухня просторная и хорошо оборудована.",
+      "theme": "logement",
+      "frequency_rank": 9044
+    },
+    {
+      "id": "log-081",
+      "fr": "étroit",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "étroite",
+      "en": [
+        "narrow",
+        "cramped"
+      ],
+      "ru": [
+        "узкий",
+        "тесный"
+      ],
+      "example_fr": "L'escalier est très étroit.",
+      "example_en": "The staircase is very narrow.",
+      "example_ru": "Лестница очень узкая.",
+      "theme": "logement",
+      "frequency_rank": 1554
+    },
+    {
+      "id": "log-082",
+      "fr": "calme",
+      "pos": "adj",
+      "level": "B1",
+      "en": [
+        "quiet",
+        "calm"
+      ],
+      "ru": [
+        "тихий",
+        "спокойный"
+      ],
+      "example_fr": "La rue est calme la nuit.",
+      "example_en": "The street is quiet at night.",
+      "example_ru": "Ночью на улице тихо.",
+      "theme": "logement",
+      "frequency_rank": 1028
+    },
+    {
+      "id": "log-083",
+      "fr": "bruyant",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "bruyante",
+      "en": [
+        "noisy"
+      ],
+      "ru": [
+        "шумный"
+      ],
+      "example_fr": "Nos voisins sont trop bruyants le week-end.",
+      "example_en": "Our neighbours are too noisy at weekends.",
+      "example_ru": "Наши соседи слишком шумят по выходным.",
+      "theme": "logement",
+      "frequency_rank": 4109
+    },
+    {
+      "id": "log-084",
+      "fr": "meublé",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "meublée",
+      "en": [
+        "furnished"
+      ],
+      "ru": [
+        "меблированный",
+        "с мебелью"
+      ],
+      "example_fr": "Ils louent un studio meublé près de l'université.",
+      "example_en": "They rent a furnished studio near the university.",
+      "example_ru": "Они снимают студию с мебелью рядом с университетом.",
+      "note": "Also a noun: un meublé = a furnished flat.",
+      "theme": "logement",
+      "frequency_rank": 9820
+    },
+    {
+      "id": "log-085",
+      "fr": "équipé",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "équipée",
+      "en": [
+        "equipped",
+        "fitted"
+      ],
+      "ru": [
+        "оборудованный"
+      ],
+      "example_fr": "L'appartement a une cuisine équipée.",
+      "example_en": "The flat has a fitted kitchen.",
+      "example_ru": "В квартире оборудованная кухня.",
+      "theme": "logement",
+      "frequency_rank": 13298
+    },
+    {
+      "id": "log-086",
+      "fr": "ancien",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "ancienne",
+      "en": [
+        "old",
+        "former"
+      ],
+      "ru": [
+        "старинный",
+        "бывший"
+      ],
+      "example_fr": "Ils habitent dans une maison ancienne en pierre.",
+      "example_en": "They live in an old stone house.",
+      "example_ru": "Они живут в старинном каменном доме.",
+      "note": "Before the noun = former: mon ancien appartement (my previous flat).",
+      "theme": "logement",
+      "frequency_rank": 672
+    },
+    {
+      "id": "log-087",
+      "fr": "neuf",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "neuve",
+      "en": [
+        "brand new"
+      ],
+      "ru": [
+        "новый (только что построенный)"
+      ],
+      "example_fr": "C'est un immeuble neuf, terminé l'année dernière.",
+      "example_en": "It's a brand-new building, finished last year.",
+      "example_ru": "Это новостройка, её сдали в прошлом году.",
+      "note": "neuf = never used; nouveau = new to me / latest.",
+      "theme": "logement",
+      "frequency_rank": 852
+    },
+    {
+      "id": "log-088",
+      "fr": "confortable",
+      "pos": "adj",
+      "level": "B1",
+      "en": [
+        "comfortable"
+      ],
+      "ru": [
+        "удобный",
+        "комфортный"
+      ],
+      "example_fr": "Ce canapé est très confortable.",
+      "example_en": "This sofa is very comfortable.",
+      "example_ru": "Этот диван очень удобный.",
+      "theme": "logement",
+      "frequency_rank": 3506
+    },
+    {
+      "id": "log-089",
+      "fr": "propre",
+      "pos": "adj",
+      "level": "B1",
+      "en": [
+        "clean",
+        "own"
+      ],
+      "ru": [
+        "чистый",
+        "собственный"
+      ],
+      "example_fr": "Laissez l'appartement propre en partant.",
+      "example_en": "Leave the flat clean when you go.",
+      "example_ru": "Оставьте квартиру чистой, когда будете уезжать.",
+      "note": "Before the noun = own: ma propre chambre (my own room).",
+      "related": [
+        "log-090"
+      ],
+      "theme": "logement",
+      "frequency_rank": 438
+    },
+    {
+      "id": "log-090",
+      "fr": "sale",
+      "pos": "adj",
+      "level": "B1",
+      "en": [
+        "dirty"
+      ],
+      "ru": [
+        "грязный"
+      ],
+      "example_fr": "Les vitres sont sales.",
+      "example_en": "The windows are dirty.",
+      "example_ru": "Окна грязные.",
+      "note": "False friend: not 'sale' (= les soldes).",
+      "related": [
+        "log-089"
+      ],
+      "theme": "logement",
+      "frequency_rank": 615
+    },
+    {
+      "id": "log-091",
+      "fr": "humide",
+      "pos": "adj",
+      "level": "B1",
+      "en": [
+        "damp",
+        "humid"
+      ],
+      "ru": [
+        "сырой",
+        "влажный"
+      ],
+      "example_fr": "La cave est trop humide pour stocker des livres.",
+      "example_en": "The cellar is too damp to store books.",
+      "example_ru": "В подвале слишком сыро, чтобы хранить книги.",
+      "theme": "logement",
+      "frequency_rank": 1946
+    },
+    {
+      "id": "log-092",
+      "fr": "ensoleillé",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "ensoleillée",
+      "en": [
+        "sunny"
+      ],
+      "ru": [
+        "солнечный"
+      ],
+      "example_fr": "Le balcon est ensoleillé tout l'après-midi.",
+      "example_en": "The balcony gets the sun all afternoon.",
+      "example_ru": "На балконе солнце всю вторую половину дня.",
+      "theme": "logement",
+      "frequency_rank": 6694
+    },
+    {
+      "id": "log-093",
+      "fr": "disponible",
+      "pos": "adj",
+      "level": "B1",
+      "en": [
+        "available"
+      ],
+      "ru": [
+        "свободный",
+        "доступный"
+      ],
+      "example_fr": "L'appartement est disponible à partir du 1er janvier.",
+      "example_en": "The flat is available from 1 January.",
+      "example_ru": "Квартира свободна с 1 января.",
+      "theme": "logement",
+      "frequency_rank": 3851
+    },
+    {
+      "id": "log-094",
+      "fr": "bien situé",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "bien située",
+      "en": [
+        "well located"
+      ],
+      "ru": [
+        "удачно расположенный"
+      ],
+      "example_fr": "Le studio est petit mais bien situé.",
+      "example_en": "The studio is small but well located.",
+      "example_ru": "Студия маленькая, но удобно расположена.",
+      "theme": "logement",
+      "frequency_rank": null
+    },
+    {
+      "id": "log-095",
+      "fr": "abordable",
+      "pos": "adj",
+      "level": "B1",
+      "en": [
+        "affordable"
+      ],
+      "ru": [
+        "доступный (по цене)"
+      ],
+      "example_fr": "Il est difficile de trouver un loyer abordable dans le centre.",
+      "example_en": "It's hard to find affordable rent in the centre.",
+      "example_ru": "В центре трудно найти доступную аренду.",
+      "theme": "logement",
+      "frequency_rank": 23791
+    },
+    {
+      "id": "log-096",
+      "fr": "pourtant",
+      "pos": "connector",
+      "level": "B1",
+      "category": "opposition",
+      "en": [
+        "yet",
+        "however"
+      ],
+      "ru": [
+        "однако",
+        "тем не менее"
+      ],
+      "example_fr": "L'appartement est petit ; pourtant, il est très agréable.",
+      "example_en": "The flat is small, yet it's very pleasant.",
+      "example_ru": "Квартира маленькая, но тем не менее очень приятная.",
+      "theme": "logement",
+      "frequency_rank": 357
+    },
+    {
+      "id": "log-097",
+      "fr": "d'ailleurs",
+      "pos": "connector",
+      "level": "B1",
+      "category": "addition",
+      "en": [
+        "besides",
+        "moreover"
+      ],
+      "ru": [
+        "к тому же",
+        "кстати"
+      ],
+      "example_fr": "Le quartier est calme. D'ailleurs, il y a un parc juste à côté.",
+      "example_en": "The neighbourhood is quiet. Besides, there's a park right nearby.",
+      "example_ru": "Район тихий. К тому же рядом есть парк.",
+      "theme": "logement",
+      "frequency_rank": null
+    },
+    {
+      "id": "log-098",
+      "fr": "dès que",
+      "pos": "connector",
+      "level": "B1",
+      "category": "temps",
+      "en": [
+        "as soon as"
+      ],
+      "ru": [
+        "как только"
+      ],
+      "example_fr": "Nous emménagerons dès que les travaux seront finis.",
+      "example_en": "We'll move in as soon as the work is finished.",
+      "example_ru": "Мы въедем, как только закончится ремонт.",
+      "note": "Future after 'dès que' when talking about the future (English uses present).",
+      "theme": "logement",
+      "frequency_rank": null
+    },
+    {
+      "id": "log-099",
+      "fr": "auparavant",
+      "pos": "adv",
+      "level": "B1",
+      "en": [
+        "previously",
+        "before"
+      ],
+      "ru": [
+        "раньше",
+        "прежде"
+      ],
+      "example_fr": "Auparavant, cet immeuble était une usine.",
+      "example_en": "This building used to be a factory.",
+      "example_ru": "Раньше это здание было фабрикой.",
+      "theme": "logement",
+      "frequency_rank": 2186
+    },
+    {
+      "id": "log-100",
+      "fr": "à côté",
+      "pos": "adv",
+      "level": "B1",
+      "en": [
+        "nearby",
+        "next door"
+      ],
+      "ru": [
+        "рядом"
+      ],
+      "example_fr": "Nos amis habitent juste à côté.",
+      "example_en": "Our friends live right next door.",
+      "example_ru": "Наши друзья живут совсем рядом.",
+      "note": "'à côté de' + noun = next to.",
+      "theme": "logement",
+      "frequency_rank": null
+    }
+  ]
+}

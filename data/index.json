@@ -1,0 +1,13 @@
+{
+  "total": 100,
+  "themes": [
+    {
+      "file": "logement.json",
+      "theme": "logement",
+      "theme_en": "Housing & home",
+      "theme_ru": "Жильё и дом",
+      "level": "B1",
+      "count": 100
+    }
+  ]
+}
