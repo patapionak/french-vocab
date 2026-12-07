@@ -1,0 +1,3236 @@
+{
+  "theme": "vie-quotidienne",
+  "theme_en": "Daily life",
+  "theme_ru": "Повседневная жизнь",
+  "level": "B1",
+  "version": 1,
+  "words": [
+    {
+      "id": "vq-001",
+      "fr": "réveil",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "alarm clock",
+        "waking up"
+      ],
+      "ru": [
+        "будильник",
+        "пробуждение"
+      ],
+      "example_fr": "Mon réveil sonne tous les jours à six heures et demie.",
+      "example_en": "My alarm goes off at half past six every day.",
+      "example_ru": "Мой будильник звонит каждый день в половине седьмого.",
+      "related": [
+        "vq-046",
+        "vq-134"
+      ],
+      "theme": "vie-quotidienne",
+      "frequency_rank": 2524
+    },
+    {
+      "id": "vq-002",
+      "fr": "habitude",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "habit"
+      ],
+      "ru": [
+        "привычка"
+      ],
+      "example_fr": "Il a pris l'habitude de lire avant de dormir.",
+      "example_en": "He got into the habit of reading before sleeping.",
+      "example_ru": "У него появилась привычка читать перед сном.",
+      "note": "d'habitude = usually; comme d'habitude = as usual.",
+      "related": [
+        "vq-097",
+        "vq-089",
+        "vq-072"
+      ],
+      "theme": "vie-quotidienne",
+      "frequency_rank": 609
+    },
+    {
+      "id": "vq-003",
+      "fr": "emploi du temps",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "plural": "emplois du temps",
+      "en": [
+        "schedule",
+        "timetable"
+      ],
+      "ru": [
+        "расписание",
+        "распорядок дня"
+      ],
+      "example_fr": "Cette semaine, mon emploi du temps est très chargé.",
+      "example_en": "This week my schedule is very busy.",
+      "example_ru": "На этой неделе у меня очень плотное расписание.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": null
+    },
+    {
+      "id": "vq-004",
+      "fr": "rendez-vous",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "plural": "rendez-vous (invariable)",
+      "en": [
+        "appointment",
+        "meeting",
+        "date"
+      ],
+      "ru": [
+        "встреча",
+        "запись (к врачу)",
+        "свидание"
+      ],
+      "example_fr": "J'ai pris rendez-vous chez le dentiste pour jeudi.",
+      "example_en": "I made an appointment at the dentist's for Thursday.",
+      "example_ru": "Я записался к стоматологу на четверг.",
+      "note": "prendre rendez-vous = to make an appointment; also a romantic date.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 999
+    },
+    {
+      "id": "vq-005",
+      "fr": "horaire",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "schedule",
+        "opening hours",
+        "timetable"
+      ],
+      "ru": [
+        "расписание",
+        "часы работы"
+      ],
+      "example_fr": "Les horaires d'ouverture de la mairie ont changé.",
+      "example_en": "The town hall's opening hours have changed.",
+      "example_ru": "Часы работы мэрии изменились.",
+      "note": "Usually plural: les horaires. Also an adjective: un horaire flexible = flexible hours.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 4947
+    },
+    {
+      "id": "vq-006",
+      "fr": "tâche",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "task",
+        "chore"
+      ],
+      "ru": [
+        "задача",
+        "обязанность"
+      ],
+      "example_fr": "Nous partageons les tâches ménagères à la maison.",
+      "example_en": "We share the household chores at home.",
+      "example_ru": "Мы делим домашние обязанности.",
+      "note": "Don't confuse with 'la tache' (no accent) = stain.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 1736
+    },
+    {
+      "id": "vq-007",
+      "fr": "courses",
+      "article": "les",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "plural": "plural in this meaning",
+      "en": [
+        "shopping",
+        "groceries"
+      ],
+      "ru": [
+        "покупки (продуктов)"
+      ],
+      "example_fr": "Je fais les courses le samedi matin au marché.",
+      "example_en": "I do the shopping on Saturday mornings at the market.",
+      "example_ru": "Я хожу за продуктами по субботам утром на рынок.",
+      "note": "faire les courses = grocery shopping; la course (sing.) = race or errand.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 954
+    },
+    {
+      "id": "vq-008",
+      "fr": "linge",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "laundry",
+        "linen"
+      ],
+      "ru": [
+        "бельё"
+      ],
+      "example_fr": "Il faut étendre le linge avant qu'il pleuve.",
+      "example_en": "We need to hang the laundry out before it rains.",
+      "example_ru": "Нужно развесить бельё, пока не пошёл дождь.",
+      "note": "Not 'language' (= la langue).",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 1950
+    },
+    {
+      "id": "vq-009",
+      "fr": "lessive",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "washing",
+        "laundry detergent"
+      ],
+      "ru": [
+        "стирка",
+        "стиральный порошок"
+      ],
+      "example_fr": "Avec trois enfants, je fais une lessive tous les deux jours.",
+      "example_en": "With three children, I do a wash every other day.",
+      "example_ru": "С тремя детьми я стираю через день.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 4859
+    },
+    {
+      "id": "vq-010",
+      "fr": "vaisselle",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "dishes",
+        "crockery"
+      ],
+      "ru": [
+        "посуда"
+      ],
+      "example_fr": "Ce soir, c'est ton tour de faire la vaisselle.",
+      "example_en": "Tonight it's your turn to do the dishes.",
+      "example_ru": "Сегодня вечером твоя очередь мыть посуду.",
+      "note": "Singular collective noun: faire la vaisselle = to do the washing-up.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 2920
+    },
+    {
+      "id": "vq-011",
+      "fr": "poubelle",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "bin",
+        "rubbish bin",
+        "trash can"
+      ],
+      "ru": [
+        "мусорное ведро"
+      ],
+      "example_fr": "Peux-tu sortir la poubelle avant de partir ?",
+      "example_en": "Can you take the bin out before you leave?",
+      "example_ru": "Можешь вынести мусор перед уходом?",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 2631
+    },
+    {
+      "id": "vq-012",
+      "fr": "aspirateur",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "vacuum cleaner",
+        "hoover"
+      ],
+      "ru": [
+        "пылесос"
+      ],
+      "example_fr": "Je passe l'aspirateur une fois par semaine.",
+      "example_en": "I vacuum once a week.",
+      "example_ru": "Я пылесошу раз в неделю.",
+      "note": "passer l'aspirateur = to vacuum.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 7952
+    },
+    {
+      "id": "vq-013",
+      "fr": "fer à repasser",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "plural": "fers à repasser",
+      "en": [
+        "iron (for clothes)"
+      ],
+      "ru": [
+        "утюг"
+      ],
+      "example_fr": "Attention, le fer à repasser est encore chaud.",
+      "example_en": "Careful, the iron is still hot.",
+      "example_ru": "Осторожно, утюг ещё горячий.",
+      "related": [
+        "vq-065",
+        "vq-119"
+      ],
+      "theme": "vie-quotidienne",
+      "frequency_rank": null
+    },
+    {
+      "id": "vq-014",
+      "fr": "corvée",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "chore",
+        "drudgery"
+      ],
+      "ru": [
+        "нудная обязанность",
+        "повинность"
+      ],
+      "example_fr": "Pour moi, le repassage est une vraie corvée.",
+      "example_en": "For me, ironing is a real chore.",
+      "example_ru": "Для меня глажка — настоящая каторга.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 4070
+    },
+    {
+      "id": "vq-015",
+      "fr": "douche",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "shower"
+      ],
+      "ru": [
+        "душ"
+      ],
+      "example_fr": "Je prends une douche rapide après le sport.",
+      "example_en": "I take a quick shower after sport.",
+      "example_ru": "После спорта я быстро принимаю душ.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 2061
+    },
+    {
+      "id": "vq-016",
+      "fr": "bain",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "bath"
+      ],
+      "ru": [
+        "ванна (купание)"
+      ],
+      "example_fr": "Le dimanche soir, les enfants prennent un bain.",
+      "example_en": "On Sunday evenings the children have a bath.",
+      "example_ru": "По воскресеньям вечером дети принимают ванну.",
+      "note": "prendre un bain = to have a bath; the tub itself = la baignoire.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 937
+    },
+    {
+      "id": "vq-017",
+      "fr": "savon",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "soap"
+      ],
+      "ru": [
+        "мыло"
+      ],
+      "example_fr": "Lave-toi les mains avec du savon.",
+      "example_en": "Wash your hands with soap.",
+      "example_ru": "Помой руки с мылом.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 3109
+    },
+    {
+      "id": "vq-018",
+      "fr": "serviette",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "towel",
+        "napkin"
+      ],
+      "ru": [
+        "полотенце",
+        "салфетка"
+      ],
+      "example_fr": "Les serviettes propres sont dans le placard.",
+      "example_en": "The clean towels are in the cupboard.",
+      "example_ru": "Чистые полотенца в шкафу.",
+      "note": "Also a table napkin and a briefcase, depending on context.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 2038
+    },
+    {
+      "id": "vq-019",
+      "fr": "brosse à dents",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "plural": "brosses à dents",
+      "en": [
+        "toothbrush"
+      ],
+      "ru": [
+        "зубная щётка"
+      ],
+      "example_fr": "N'oublie pas ta brosse à dents pour le week-end.",
+      "example_en": "Don't forget your toothbrush for the weekend.",
+      "example_ru": "Не забудь зубную щётку на выходные.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": null
+    },
+    {
+      "id": "vq-020",
+      "fr": "dentifrice",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "toothpaste"
+      ],
+      "ru": [
+        "зубная паста"
+      ],
+      "example_fr": "Il n'y a plus de dentifrice, il faut en racheter.",
+      "example_en": "There's no toothpaste left, we need to buy more.",
+      "example_ru": "Зубная паста закончилась, нужно купить ещё.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 10139
+    },
+    {
+      "id": "vq-021",
+      "fr": "shampoing",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "shampoo"
+      ],
+      "ru": [
+        "шампунь"
+      ],
+      "example_fr": "Ce shampoing est doux pour les cheveux fragiles.",
+      "example_en": "This shampoo is gentle on fragile hair.",
+      "example_ru": "Этот шампунь мягкий для ломких волос.",
+      "note": "Also spelled 'shampooing'.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 17655
+    },
+    {
+      "id": "vq-022",
+      "fr": "miroir",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "mirror"
+      ],
+      "ru": [
+        "зеркало"
+      ],
+      "example_fr": "Elle se regarde dans le miroir avant de sortir.",
+      "example_en": "She looks at herself in the mirror before going out.",
+      "example_ru": "Перед выходом она смотрится в зеркало.",
+      "note": "In everyday speech also 'la glace'.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 1474
+    },
+    {
+      "id": "vq-023",
+      "fr": "lit",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "bed"
+      ],
+      "ru": [
+        "кровать",
+        "постель"
+      ],
+      "example_fr": "Le matin, je fais mon lit avant le petit-déjeuner.",
+      "example_en": "In the morning I make my bed before breakfast.",
+      "example_ru": "Утром я заправляю постель перед завтраком.",
+      "note": "faire son lit = to make one's bed; aller au lit = to go to bed.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 331
+    },
+    {
+      "id": "vq-024",
+      "fr": "drap",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "sheet (bed)"
+      ],
+      "ru": [
+        "простыня"
+      ],
+      "example_fr": "Je change les draps tous les dimanches.",
+      "example_en": "I change the sheets every Sunday.",
+      "example_ru": "Я меняю простыни каждое воскресенье.",
+      "note": "False friend: not 'drape' (= le rideau).",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 1454
+    },
+    {
+      "id": "vq-025",
+      "fr": "oreiller",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "pillow"
+      ],
+      "ru": [
+        "подушка"
+      ],
+      "example_fr": "Je dors mal avec un oreiller trop haut.",
+      "example_en": "I sleep badly with a pillow that's too high.",
+      "example_ru": "Я плохо сплю на слишком высокой подушке.",
+      "note": "A sofa cushion = un coussin.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 2680
+    },
+    {
+      "id": "vq-026",
+      "fr": "couverture",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "blanket",
+        "cover"
+      ],
+      "ru": [
+        "одеяло",
+        "обложка",
+        "покрытие"
+      ],
+      "example_fr": "Il fait froid, prends une couverture en plus.",
+      "example_en": "It's cold, take an extra blanket.",
+      "example_ru": "Холодно, возьми ещё одно одеяло.",
+      "note": "Also a book cover and insurance/media coverage (la couverture médiatique).",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 1422
+    },
+    {
+      "id": "vq-027",
+      "fr": "sommeil",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "sleep"
+      ],
+      "ru": [
+        "сон"
+      ],
+      "example_fr": "Le manque de sommeil rend irritable.",
+      "example_en": "Lack of sleep makes you irritable.",
+      "example_ru": "Недосып делает человека раздражительным.",
+      "note": "avoir sommeil = to be sleepy. A dream = un rêve (both 'сон' in Russian).",
+      "related": [
+        "vq-050",
+        "vq-049"
+      ],
+      "theme": "vie-quotidienne",
+      "frequency_rank": 924
+    },
+    {
+      "id": "vq-028",
+      "fr": "sieste",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "nap"
+      ],
+      "ru": [
+        "дневной сон"
+      ],
+      "example_fr": "Après le déjeuner, mon grand-père fait la sieste.",
+      "example_en": "After lunch my grandfather has a nap.",
+      "example_ru": "После обеда дедушка ложится вздремнуть.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 3928
+    },
+    {
+      "id": "vq-029",
+      "fr": "rêve",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "dream"
+      ],
+      "ru": [
+        "сон (сновидение)",
+        "мечта"
+      ],
+      "example_fr": "J'ai fait un rêve étrange cette nuit.",
+      "example_en": "I had a strange dream last night.",
+      "example_ru": "Этой ночью мне приснился странный сон.",
+      "note": "faire un rêve = to have a dream. Covers both 'сон' and 'мечта'.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 541
+    },
+    {
+      "id": "vq-030",
+      "fr": "vêtement",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "piece of clothing",
+        "garment"
+      ],
+      "ru": [
+        "предмет одежды"
+      ],
+      "example_fr": "Mets des vêtements chauds, il neige.",
+      "example_en": "Put on warm clothes, it's snowing.",
+      "example_ru": "Надень тёплую одежду, идёт снег.",
+      "note": "Countable: des vêtements = clothes.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 966
+    },
+    {
+      "id": "vq-031",
+      "fr": "pantalon",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "trousers",
+        "pants"
+      ],
+      "ru": [
+        "брюки"
+      ],
+      "example_fr": "Ce pantalon est trop long, il faut le raccourcir.",
+      "example_en": "These trousers are too long, they need shortening.",
+      "example_ru": "Эти брюки слишком длинные, их надо укоротить.",
+      "note": "Singular in French: un pantalon = a pair of trousers (брюки — plural in Russian).",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 1289
+    },
+    {
+      "id": "vq-032",
+      "fr": "chemise",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "shirt"
+      ],
+      "ru": [
+        "рубашка"
+      ],
+      "example_fr": "Il porte une chemise blanche pour l'entretien.",
+      "example_en": "He's wearing a white shirt for the interview.",
+      "example_ru": "На собеседование он надел белую рубашку.",
+      "note": "Not 'chemise' in English (a woman's slip). Also a cardboard folder.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 1064
+    },
+    {
+      "id": "vq-033",
+      "fr": "pull",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "jumper",
+        "sweater"
+      ],
+      "ru": [
+        "свитер"
+      ],
+      "example_fr": "Prends un pull, les soirées sont fraîches.",
+      "example_en": "Take a jumper, the evenings are cool.",
+      "example_ru": "Возьми свитер, вечера прохладные.",
+      "note": "Short for 'le pull-over'.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 4178
+    },
+    {
+      "id": "vq-034",
+      "fr": "veste",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "jacket"
+      ],
+      "ru": [
+        "пиджак",
+        "куртка"
+      ],
+      "example_fr": "Il a laissé sa veste au bureau.",
+      "example_en": "He left his jacket at the office.",
+      "example_ru": "Он оставил пиджак в офисе.",
+      "note": "False friend: an English 'vest' = un maillot de corps (UK) / un gilet (US).",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 1381
+    },
+    {
+      "id": "vq-035",
+      "fr": "manteau",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "plural": "manteaux",
+      "en": [
+        "coat"
+      ],
+      "ru": [
+        "пальто"
+      ],
+      "example_fr": "Accroche ton manteau à l'entrée.",
+      "example_en": "Hang your coat up by the door.",
+      "example_ru": "Повесь пальто в прихожей.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 1296
+    },
+    {
+      "id": "vq-036",
+      "fr": "robe",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "dress"
+      ],
+      "ru": [
+        "платье"
+      ],
+      "example_fr": "Elle a acheté une robe pour le mariage de sa sœur.",
+      "example_en": "She bought a dress for her sister's wedding.",
+      "example_ru": "Она купила платье на свадьбу сестры.",
+      "note": "False friend: a bathrobe = un peignoir.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 659
+    },
+    {
+      "id": "vq-037",
+      "fr": "jupe",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "skirt"
+      ],
+      "ru": [
+        "юбка"
+      ],
+      "example_fr": "Cette jupe va bien avec ton pull gris.",
+      "example_en": "This skirt goes well with your grey jumper.",
+      "example_ru": "Эта юбка хорошо сочетается с твоим серым свитером.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 1998
+    },
+    {
+      "id": "vq-038",
+      "fr": "chaussure",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "shoe"
+      ],
+      "ru": [
+        "ботинок",
+        "туфля"
+      ],
+      "example_fr": "Enlève tes chaussures en entrant, s'il te plaît.",
+      "example_en": "Please take your shoes off when you come in.",
+      "example_ru": "Пожалуйста, снимай обувь, когда заходишь.",
+      "note": "des chaussures = shoes / обувь.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 1105
+    },
+    {
+      "id": "vq-039",
+      "fr": "chaussette",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "sock"
+      ],
+      "ru": [
+        "носок"
+      ],
+      "example_fr": "Je ne trouve jamais deux chaussettes pareilles.",
+      "example_en": "I can never find two matching socks.",
+      "example_ru": "Я никогда не могу найти два одинаковых носка.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 2861
+    },
+    {
+      "id": "vq-040",
+      "fr": "lunettes",
+      "article": "les",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "plural": "plural only",
+      "en": [
+        "glasses",
+        "spectacles"
+      ],
+      "ru": [
+        "очки"
+      ],
+      "example_fr": "Où as-tu mis mes lunettes de soleil ?",
+      "example_en": "Where did you put my sunglasses?",
+      "example_ru": "Куда ты положил мои солнечные очки?",
+      "note": "Always plural, like Russian 'очки'.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 1292
+    },
+    {
+      "id": "vq-041",
+      "fr": "montre",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "watch"
+      ],
+      "ru": [
+        "часы (наручные)"
+      ],
+      "example_fr": "Ma montre retarde de cinq minutes.",
+      "example_en": "My watch is five minutes slow.",
+      "example_ru": "Мои часы отстают на пять минут.",
+      "note": "Singular: une montre. A clock = une horloge / une pendule.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 1424
+    },
+    {
+      "id": "vq-042",
+      "fr": "parapluie",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "umbrella"
+      ],
+      "ru": [
+        "зонт"
+      ],
+      "example_fr": "Prends ton parapluie, ils annoncent de la pluie.",
+      "example_en": "Take your umbrella, they're forecasting rain.",
+      "example_ru": "Возьми зонт, обещают дождь.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 4013
+    },
+    {
+      "id": "vq-043",
+      "fr": "matinée",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "morning (duration)"
+      ],
+      "ru": [
+        "утро (как отрезок времени)"
+      ],
+      "example_fr": "J'ai passé toute la matinée à répondre à des mails.",
+      "example_en": "I spent the whole morning answering emails.",
+      "example_ru": "Я всё утро отвечал на письма.",
+      "note": "matin = a point in time; matinée = the morning as a stretch of time.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 2539
+    },
+    {
+      "id": "vq-044",
+      "fr": "soirée",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "evening",
+        "party"
+      ],
+      "ru": [
+        "вечер",
+        "вечеринка"
+      ],
+      "example_fr": "Nous avons passé une soirée tranquille à la maison.",
+      "example_en": "We spent a quiet evening at home.",
+      "example_ru": "Мы провели тихий вечер дома.",
+      "note": "Bonne soirée ! = Have a nice evening! Also a party: une soirée d'anniversaire.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 815
+    },
+    {
+      "id": "vq-045",
+      "fr": "journée",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "day (duration)"
+      ],
+      "ru": [
+        "день (как отрезок времени)"
+      ],
+      "example_fr": "Quelle journée ! Je suis épuisé.",
+      "example_en": "What a day! I'm exhausted.",
+      "example_ru": "Ну и денёк! Я выжат как лимон.",
+      "note": "jour = unit/date; journée = the day as experienced. Bonne journée !",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 458
+    },
+    {
+      "id": "vq-046",
+      "fr": "se réveiller",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "être",
+      "past_participle": "réveillé",
+      "en": [
+        "to wake up"
+      ],
+      "ru": [
+        "просыпаться"
+      ],
+      "example_fr": "Ce matin, je me suis réveillé avant mon réveil.",
+      "example_en": "This morning I woke up before my alarm.",
+      "example_ru": "Сегодня утром я проснулся раньше будильника.",
+      "note": "réveiller qqn (no 'se') = to wake someone up.",
+      "related": [
+        "vq-001",
+        "vq-134"
+      ],
+      "theme": "vie-quotidienne",
+      "frequency_rank": 520
+    },
+    {
+      "id": "vq-047",
+      "fr": "se lever",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "être",
+      "past_participle": "levé",
+      "irregular": {
+        "present": "je me lève, nous nous levons, ils se lèvent",
+        "futur_stem": "lèver-"
+      },
+      "en": [
+        "to get up"
+      ],
+      "ru": [
+        "вставать"
+      ],
+      "example_fr": "En semaine, je me lève à sept heures.",
+      "example_en": "On weekdays I get up at seven.",
+      "example_ru": "В будни я встаю в семь часов.",
+      "note": "Also 'to rise' (le soleil se lève).",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 298
+    },
+    {
+      "id": "vq-048",
+      "fr": "se coucher",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "être",
+      "past_participle": "couché",
+      "en": [
+        "to go to bed",
+        "to lie down"
+      ],
+      "ru": [
+        "ложиться спать"
+      ],
+      "example_fr": "Les enfants se couchent à huit heures et demie.",
+      "example_en": "The children go to bed at half past eight.",
+      "example_ru": "Дети ложатся спать в половине девятого.",
+      "note": "Also 'to set' (le soleil se couche).",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 429
+    },
+    {
+      "id": "vq-049",
+      "fr": "s'endormir",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "être",
+      "past_participle": "endormi",
+      "irregular": {
+        "present": "je m'endors, nous nous endormons, ils s'endorment",
+        "futur_stem": "endormir-",
+        "subj_stem": "endorm-"
+      },
+      "en": [
+        "to fall asleep"
+      ],
+      "ru": [
+        "засыпать"
+      ],
+      "example_fr": "Je me suis endormi devant la télé.",
+      "example_en": "I fell asleep in front of the TV.",
+      "example_ru": "Я заснул перед телевизором.",
+      "note": "Conjugates like 'dormir'.",
+      "related": [
+        "vq-050",
+        "vq-027"
+      ],
+      "theme": "vie-quotidienne",
+      "frequency_rank": 1177
+    },
+    {
+      "id": "vq-050",
+      "fr": "dormir",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "dormi",
+      "irregular": {
+        "present": "je dors, nous dormons, ils dorment",
+        "futur_stem": "dormir-",
+        "subj_stem": "dorm-"
+      },
+      "en": [
+        "to sleep"
+      ],
+      "ru": [
+        "спать"
+      ],
+      "example_fr": "Je n'ai pas bien dormi à cause du bruit.",
+      "example_en": "I didn't sleep well because of the noise.",
+      "example_ru": "Я плохо спал из-за шума.",
+      "related": [
+        "vq-049",
+        "vq-027"
+      ],
+      "theme": "vie-quotidienne",
+      "frequency_rank": 277
+    },
+    {
+      "id": "vq-051",
+      "fr": "se laver",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "être",
+      "past_participle": "lavé",
+      "pattern": "se laver les mains / les cheveux",
+      "en": [
+        "to wash (oneself)"
+      ],
+      "ru": [
+        "мыться",
+        "умываться"
+      ],
+      "example_fr": "Lave-toi les mains avant de passer à table.",
+      "example_en": "Wash your hands before sitting down to eat.",
+      "example_ru": "Помой руки перед едой.",
+      "note": "No possessive with body parts: je me lave les mains (not 'mes mains').",
+      "related": [
+        "vq-064"
+      ],
+      "theme": "vie-quotidienne",
+      "frequency_rank": 1003
+    },
+    {
+      "id": "vq-052",
+      "fr": "se doucher",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "être",
+      "past_participle": "douché",
+      "en": [
+        "to have a shower"
+      ],
+      "ru": [
+        "принимать душ"
+      ],
+      "example_fr": "Il se douche toujours le soir.",
+      "example_en": "He always showers in the evening.",
+      "example_ru": "Он всегда принимает душ вечером.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 7174
+    },
+    {
+      "id": "vq-053",
+      "fr": "se brosser",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "être",
+      "past_participle": "brossé",
+      "pattern": "se brosser les dents / les cheveux",
+      "en": [
+        "to brush (one's teeth/hair)"
+      ],
+      "ru": [
+        "чистить (зубы)",
+        "расчёсывать (волосы)"
+      ],
+      "example_fr": "Brosse-toi les dents avant d'aller au lit.",
+      "example_en": "Brush your teeth before going to bed.",
+      "example_ru": "Почисти зубы перед сном.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 4772
+    },
+    {
+      "id": "vq-054",
+      "fr": "s'habiller",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "être",
+      "past_participle": "habillé",
+      "en": [
+        "to get dressed",
+        "to dress"
+      ],
+      "ru": [
+        "одеваться"
+      ],
+      "example_fr": "Je m'habille en cinq minutes le matin.",
+      "example_en": "I get dressed in five minutes in the morning.",
+      "example_ru": "Утром я одеваюсь за пять минут.",
+      "note": "s'habiller bien / chic = to dress well.",
+      "related": [
+        "vq-121"
+      ],
+      "theme": "vie-quotidienne",
+      "frequency_rank": 1141
+    },
+    {
+      "id": "vq-055",
+      "fr": "mettre",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "mis",
+      "irregular": {
+        "present": "je mets, nous mettons, ils mettent",
+        "futur_stem": "mettr-",
+        "subj_stem": "mett-"
+      },
+      "en": [
+        "to put",
+        "to put on (clothes)"
+      ],
+      "ru": [
+        "класть",
+        "надевать"
+      ],
+      "example_fr": "Mets ton manteau, il fait froid dehors.",
+      "example_en": "Put your coat on, it's cold outside.",
+      "example_ru": "Надень пальто, на улице холодно.",
+      "note": "mettre du temps à faire qqch = to take time to do sth.",
+      "related": [
+        "vq-056"
+      ],
+      "theme": "vie-quotidienne",
+      "frequency_rank": 105
+    },
+    {
+      "id": "vq-056",
+      "fr": "enlever",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "enlevé",
+      "irregular": {
+        "present": "j'enlève, nous enlevons, ils enlèvent",
+        "futur_stem": "enlèver-"
+      },
+      "en": [
+        "to take off",
+        "to remove"
+      ],
+      "ru": [
+        "снимать",
+        "убирать"
+      ],
+      "example_fr": "Enlève ta veste, tu vas avoir chaud.",
+      "example_en": "Take your jacket off, you'll get hot.",
+      "example_ru": "Сними куртку, тебе будет жарко.",
+      "related": [
+        "vq-055"
+      ],
+      "theme": "vie-quotidienne",
+      "frequency_rank": 611
+    },
+    {
+      "id": "vq-057",
+      "fr": "porter",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "porté",
+      "en": [
+        "to wear",
+        "to carry"
+      ],
+      "ru": [
+        "носить",
+        "нести"
+      ],
+      "example_fr": "Elle porte des lunettes depuis l'enfance.",
+      "example_en": "She has worn glasses since childhood.",
+      "example_ru": "Она носит очки с детства.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 232
+    },
+    {
+      "id": "vq-058",
+      "fr": "se dépêcher",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "être",
+      "past_participle": "dépêché",
+      "pattern": "se dépêcher de + inf.",
+      "en": [
+        "to hurry"
+      ],
+      "ru": [
+        "торопиться",
+        "спешить"
+      ],
+      "example_fr": "Dépêche-toi, on va rater le bus !",
+      "example_en": "Hurry up, we're going to miss the bus!",
+      "example_ru": "Поторопись, мы опоздаем на автобус!",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 1071
+    },
+    {
+      "id": "vq-059",
+      "fr": "se préparer",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "être",
+      "past_participle": "préparé",
+      "pattern": "se préparer à + inf. / pour qqch",
+      "en": [
+        "to get ready",
+        "to prepare (oneself)"
+      ],
+      "ru": [
+        "собираться",
+        "готовиться"
+      ],
+      "example_fr": "Elle met une heure à se préparer le matin.",
+      "example_en": "She takes an hour to get ready in the morning.",
+      "example_ru": "Утром она собирается целый час.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 484
+    },
+    {
+      "id": "vq-060",
+      "fr": "se reposer",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "être",
+      "past_participle": "reposé",
+      "en": [
+        "to rest"
+      ],
+      "ru": [
+        "отдыхать"
+      ],
+      "example_fr": "Ce week-end, j'ai surtout besoin de me reposer.",
+      "example_en": "This weekend I mainly need to rest.",
+      "example_ru": "В эти выходные мне прежде всего нужно отдохнуть.",
+      "note": "Not 'to repose'. reposer qqch = to put sth back down.",
+      "related": [
+        "vq-137"
+      ],
+      "theme": "vie-quotidienne",
+      "frequency_rank": 814
+    },
+    {
+      "id": "vq-061",
+      "fr": "rentrer",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "être",
+      "past_participle": "rentré",
+      "pattern": "rentrer à la maison / chez soi",
+      "en": [
+        "to come home",
+        "to go back"
+      ],
+      "ru": [
+        "возвращаться (домой)"
+      ],
+      "example_fr": "Je rentre du travail vers dix-huit heures.",
+      "example_en": "I get home from work around 6 p.m.",
+      "example_ru": "Я возвращаюсь с работы около шести вечера.",
+      "note": "With a direct object it takes avoir: j'ai rentré le linge (I brought the washing in).",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 225
+    },
+    {
+      "id": "vq-062",
+      "fr": "sortir",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "être",
+      "past_participle": "sorti",
+      "irregular": {
+        "present": "je sors, nous sortons, ils sortent",
+        "futur_stem": "sortir-",
+        "subj_stem": "sort-"
+      },
+      "en": [
+        "to go out",
+        "to take out"
+      ],
+      "ru": [
+        "выходить",
+        "выносить"
+      ],
+      "example_fr": "Nous sortons rarement en semaine.",
+      "example_en": "We rarely go out during the week.",
+      "example_ru": "В будни мы редко куда-то ходим.",
+      "note": "With a direct object it takes avoir: j'ai sorti la poubelle.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 135
+    },
+    {
+      "id": "vq-063",
+      "fr": "oublier",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "oublié",
+      "pattern": "oublier de + inf.",
+      "en": [
+        "to forget"
+      ],
+      "ru": [
+        "забывать"
+      ],
+      "example_fr": "J'ai encore oublié de fermer la fenêtre.",
+      "example_en": "I forgot to close the window again.",
+      "example_ru": "Я опять забыл закрыть окно.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 235
+    },
+    {
+      "id": "vq-064",
+      "fr": "laver",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "lavé",
+      "en": [
+        "to wash"
+      ],
+      "ru": [
+        "мыть",
+        "стирать"
+      ],
+      "example_fr": "Il faut laver ce pull à la main.",
+      "example_en": "This jumper has to be washed by hand.",
+      "example_ru": "Этот свитер нужно стирать вручную.",
+      "note": "laver (qqch) vs se laver (oneself).",
+      "related": [
+        "vq-051"
+      ],
+      "theme": "vie-quotidienne",
+      "frequency_rank": 1003
+    },
+    {
+      "id": "vq-065",
+      "fr": "repasser",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "repassé",
+      "en": [
+        "to iron",
+        "to come by again"
+      ],
+      "ru": [
+        "гладить (утюгом)",
+        "зайти ещё раз"
+      ],
+      "example_fr": "Je repasse mes chemises le dimanche soir.",
+      "example_en": "I iron my shirts on Sunday evenings.",
+      "example_ru": "Я глажу рубашки по воскресеньям вечером.",
+      "note": "Also 'to drop by again' (je repasserai demain; then auxiliary être) and 'to retake an exam'.",
+      "related": [
+        "vq-119",
+        "vq-013"
+      ],
+      "theme": "vie-quotidienne",
+      "frequency_rank": 2029
+    },
+    {
+      "id": "vq-066",
+      "fr": "plier",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "plié",
+      "en": [
+        "to fold"
+      ],
+      "ru": [
+        "складывать"
+      ],
+      "example_fr": "Plie tes vêtements avant de les ranger.",
+      "example_en": "Fold your clothes before putting them away.",
+      "example_ru": "Сложи одежду, прежде чем убирать её.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 1945
+    },
+    {
+      "id": "vq-067",
+      "fr": "sécher",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "séché",
+      "irregular": {
+        "present": "je sèche, nous séchons, ils sèchent",
+        "futur_stem": "sécher- / sècher-"
+      },
+      "en": [
+        "to dry"
+      ],
+      "ru": [
+        "сушить",
+        "сохнуть"
+      ],
+      "example_fr": "Le linge sèche vite au soleil.",
+      "example_en": "The washing dries quickly in the sun.",
+      "example_ru": "На солнце бельё быстро сохнет.",
+      "note": "Informal: sécher un cours = to skip a class.",
+      "related": [
+        "vq-086"
+      ],
+      "theme": "vie-quotidienne",
+      "frequency_rank": 2062
+    },
+    {
+      "id": "vq-068",
+      "fr": "prévoir",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "prévu",
+      "irregular": {
+        "present": "je prévois, nous prévoyons, ils prévoient",
+        "futur_stem": "prévoir-",
+        "subj_stem": "prévoi- / prévoy-"
+      },
+      "pattern": "prévoir de + inf.",
+      "en": [
+        "to plan",
+        "to foresee"
+      ],
+      "ru": [
+        "планировать",
+        "предусматривать"
+      ],
+      "example_fr": "Qu'est-ce que tu as prévu pour ce soir ?",
+      "example_en": "What have you planned for tonight?",
+      "example_ru": "Что ты запланировал на вечер?",
+      "note": "Future: je prévoirai (not like voir → verrai).",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 947
+    },
+    {
+      "id": "vq-069",
+      "fr": "s'occuper",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "être",
+      "past_participle": "occupé",
+      "pattern": "s'occuper de qqn / qqch",
+      "en": [
+        "to take care of",
+        "to deal with"
+      ],
+      "ru": [
+        "заниматься",
+        "заботиться"
+      ],
+      "example_fr": "C'est mon mari qui s'occupe des enfants le mercredi.",
+      "example_en": "It's my husband who looks after the children on Wednesdays.",
+      "example_ru": "По средам с детьми сидит мой муж.",
+      "note": "Je m'en occupe ! = I'll take care of it!",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 305
+    },
+    {
+      "id": "vq-070",
+      "fr": "consacrer",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "consacré",
+      "pattern": "consacrer qqch à qqch / qqn",
+      "en": [
+        "to devote",
+        "to dedicate"
+      ],
+      "ru": [
+        "посвящать",
+        "уделять"
+      ],
+      "example_fr": "Je consacre dix minutes par jour au français.",
+      "example_en": "I devote ten minutes a day to French.",
+      "example_ru": "Я уделяю французскому десять минут в день.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 2160
+    },
+    {
+      "id": "vq-071",
+      "fr": "quotidien",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "quotidienne",
+      "en": [
+        "daily",
+        "everyday"
+      ],
+      "ru": [
+        "ежедневный",
+        "повседневный"
+      ],
+      "example_fr": "La marche fait partie de ma routine quotidienne.",
+      "example_en": "Walking is part of my daily routine.",
+      "example_ru": "Ходьба — часть моего повседневного распорядка.",
+      "note": "Also a noun: le quotidien = daily life; un quotidien = a daily newspaper.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 2509
+    },
+    {
+      "id": "vq-072",
+      "fr": "habituel",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "habituelle",
+      "en": [
+        "usual",
+        "regular"
+      ],
+      "ru": [
+        "обычный",
+        "привычный"
+      ],
+      "example_fr": "On se retrouve à l'endroit habituel ?",
+      "example_en": "Shall we meet at the usual place?",
+      "example_ru": "Встретимся на обычном месте?",
+      "related": [
+        "vq-002",
+        "vq-097",
+        "vq-089"
+      ],
+      "theme": "vie-quotidienne",
+      "frequency_rank": 2190
+    },
+    {
+      "id": "vq-073",
+      "fr": "matinal",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "matinale",
+      "en": [
+        "early-rising",
+        "morning"
+      ],
+      "ru": [
+        "рано встающий",
+        "утренний"
+      ],
+      "example_fr": "Je ne suis pas du tout matinal.",
+      "example_en": "I'm not a morning person at all.",
+      "example_ru": "Я совсем не жаворонок.",
+      "note": "Plural masculine: matinaux. être matinal = to be an early riser.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 4990
+    },
+    {
+      "id": "vq-074",
+      "fr": "fatigué",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "fatiguée",
+      "en": [
+        "tired"
+      ],
+      "ru": [
+        "усталый"
+      ],
+      "example_fr": "Je suis trop fatigué pour sortir ce soir.",
+      "example_en": "I'm too tired to go out tonight.",
+      "example_ru": "Я слишком устал, чтобы куда-то идти вечером.",
+      "related": [
+        "vq-106",
+        "vq-075"
+      ],
+      "theme": "vie-quotidienne",
+      "frequency_rank": 1882
+    },
+    {
+      "id": "vq-075",
+      "fr": "épuisé",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "épuisée",
+      "en": [
+        "exhausted",
+        "sold out"
+      ],
+      "ru": [
+        "измотанный",
+        "распроданный"
+      ],
+      "example_fr": "Après le déménagement, nous étions épuisés.",
+      "example_en": "After the move we were exhausted.",
+      "example_ru": "После переезда мы были совершенно измотаны.",
+      "note": "Of a product or book: sold out / out of print.",
+      "related": [
+        "vq-074",
+        "vq-106"
+      ],
+      "theme": "vie-quotidienne",
+      "frequency_rank": 4775
+    },
+    {
+      "id": "vq-076",
+      "fr": "pressé",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "pressée",
+      "en": [
+        "in a hurry",
+        "urgent"
+      ],
+      "ru": [
+        "торопящийся",
+        "спешный"
+      ],
+      "example_fr": "Désolé, je ne peux pas parler, je suis pressé.",
+      "example_en": "Sorry, I can't talk, I'm in a hurry.",
+      "example_ru": "Извини, не могу говорить, я спешу.",
+      "note": "Also 'squeezed': un citron pressé = fresh lemon juice.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 2157
+    },
+    {
+      "id": "vq-077",
+      "fr": "occupé",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "occupée",
+      "en": [
+        "busy",
+        "taken",
+        "engaged"
+      ],
+      "ru": [
+        "занятой",
+        "занятый"
+      ],
+      "example_fr": "La ligne est occupée, rappelle plus tard.",
+      "example_en": "The line is engaged, call back later.",
+      "example_ru": "Линия занята, перезвони позже.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 3266
+    },
+    {
+      "id": "vq-078",
+      "fr": "libre",
+      "pos": "adj",
+      "level": "B1",
+      "en": [
+        "free",
+        "available",
+        "vacant"
+      ],
+      "ru": [
+        "свободный"
+      ],
+      "example_fr": "Tu es libre jeudi soir ?",
+      "example_en": "Are you free on Thursday evening?",
+      "example_ru": "Ты свободен в четверг вечером?",
+      "note": "Free of charge = gratuit, not libre.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 518
+    },
+    {
+      "id": "vq-079",
+      "fr": "chargé",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "chargée",
+      "en": [
+        "busy (day)",
+        "loaded",
+        "in charge of"
+      ],
+      "ru": [
+        "загруженный",
+        "нагруженный"
+      ],
+      "example_fr": "J'ai eu une journée très chargée.",
+      "example_en": "I had a very busy day.",
+      "example_ru": "У меня был очень загруженный день.",
+      "note": "chargé de = responsible for: chargé de la communication.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 4703
+    },
+    {
+      "id": "vq-080",
+      "fr": "ponctuel",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "ponctuelle",
+      "en": [
+        "punctual",
+        "one-off"
+      ],
+      "ru": [
+        "пунктуальный",
+        "разовый"
+      ],
+      "example_fr": "Il est toujours ponctuel à ses rendez-vous.",
+      "example_en": "He is always on time for his appointments.",
+      "example_ru": "Он всегда приходит на встречи вовремя.",
+      "note": "In formal French also 'occasional, one-off': une aide ponctuelle.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 9895
+    },
+    {
+      "id": "vq-081",
+      "fr": "régulier",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "régulière",
+      "en": [
+        "regular",
+        "steady"
+      ],
+      "ru": [
+        "регулярный",
+        "равномерный"
+      ],
+      "example_fr": "Un sommeil régulier est bon pour la santé.",
+      "example_en": "Regular sleep is good for your health.",
+      "example_ru": "Регулярный сон полезен для здоровья.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 2416
+    },
+    {
+      "id": "vq-082",
+      "fr": "tranquille",
+      "pos": "adj",
+      "level": "B1",
+      "en": [
+        "quiet",
+        "peaceful",
+        "calm"
+      ],
+      "ru": [
+        "спокойный",
+        "тихий"
+      ],
+      "example_fr": "J'aime les dimanches tranquilles en famille.",
+      "example_en": "I like quiet Sundays with the family.",
+      "example_ru": "Я люблю спокойные воскресенья в кругу семьи.",
+      "note": "Laisse-moi tranquille ! = Leave me alone!",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 718
+    },
+    {
+      "id": "vq-083",
+      "fr": "pratique",
+      "pos": "adj",
+      "level": "B1",
+      "en": [
+        "practical",
+        "handy",
+        "convenient"
+      ],
+      "ru": [
+        "практичный",
+        "удобный"
+      ],
+      "example_fr": "Ce sac est petit mais très pratique.",
+      "example_en": "This bag is small but very handy.",
+      "example_ru": "Эта сумка маленькая, но очень удобная.",
+      "note": "Also a noun: la pratique = practice.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 3424
+    },
+    {
+      "id": "vq-084",
+      "fr": "indispensable",
+      "pos": "adj",
+      "level": "B1",
+      "en": [
+        "essential",
+        "indispensable"
+      ],
+      "ru": [
+        "необходимый",
+        "незаменимый"
+      ],
+      "example_fr": "Le café du matin est indispensable pour moi.",
+      "example_en": "My morning coffee is essential for me.",
+      "example_ru": "Утренний кофе для меня просто необходим.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 3347
+    },
+    {
+      "id": "vq-085",
+      "fr": "mouillé",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "mouillée",
+      "en": [
+        "wet"
+      ],
+      "ru": [
+        "мокрый"
+      ],
+      "example_fr": "Ne mets pas tes chaussures mouillées sur le tapis.",
+      "example_en": "Don't put your wet shoes on the rug.",
+      "example_ru": "Не ставь мокрую обувь на ковёр.",
+      "related": [
+        "vq-086"
+      ],
+      "theme": "vie-quotidienne",
+      "frequency_rank": 2548
+    },
+    {
+      "id": "vq-086",
+      "fr": "sec",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "sèche",
+      "en": [
+        "dry"
+      ],
+      "ru": [
+        "сухой"
+      ],
+      "example_fr": "Le linge est enfin sec.",
+      "example_en": "The washing is finally dry.",
+      "example_ru": "Бельё наконец высохло.",
+      "note": "Also 'curt': une réponse sèche = a curt reply.",
+      "related": [
+        "vq-085",
+        "vq-067"
+      ],
+      "theme": "vie-quotidienne",
+      "frequency_rank": 793
+    },
+    {
+      "id": "vq-087",
+      "fr": "décontracté",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "décontractée",
+      "en": [
+        "casual",
+        "relaxed"
+      ],
+      "ru": [
+        "непринуждённый",
+        "расслабленный"
+      ],
+      "example_fr": "Au bureau, le vendredi, la tenue est décontractée.",
+      "example_en": "At the office, dress is casual on Fridays.",
+      "example_ru": "По пятницам в офисе можно одеваться свободно.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 16016
+    },
+    {
+      "id": "vq-088",
+      "fr": "élégant",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "élégante",
+      "en": [
+        "elegant",
+        "smart"
+      ],
+      "ru": [
+        "элегантный"
+      ],
+      "example_fr": "Elle est toujours très élégante, même le week-end.",
+      "example_en": "She's always very elegant, even at weekends.",
+      "example_ru": "Она всегда элегантна, даже в выходные.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 2874
+    },
+    {
+      "id": "vq-089",
+      "fr": "d'habitude",
+      "pos": "adv",
+      "level": "B1",
+      "en": [
+        "usually"
+      ],
+      "ru": [
+        "обычно"
+      ],
+      "example_fr": "D'habitude, je prends le métro, mais aujourd'hui je marche.",
+      "example_en": "I usually take the metro, but today I'm walking.",
+      "example_ru": "Обычно я езжу на метро, но сегодня иду пешком.",
+      "note": "comme d'habitude = as usual.",
+      "related": [
+        "vq-002",
+        "vq-097",
+        "vq-072"
+      ],
+      "theme": "vie-quotidienne",
+      "frequency_rank": null
+    },
+    {
+      "id": "vq-090",
+      "fr": "tôt",
+      "pos": "adv",
+      "level": "B1",
+      "en": [
+        "early"
+      ],
+      "ru": [
+        "рано"
+      ],
+      "example_fr": "Je préfère me coucher tôt en semaine.",
+      "example_en": "I prefer to go to bed early during the week.",
+      "example_ru": "В будни я предпочитаю ложиться рано.",
+      "note": "Early for an appointment = en avance.",
+      "related": [
+        "vq-091"
+      ],
+      "theme": "vie-quotidienne",
+      "frequency_rank": 597
+    },
+    {
+      "id": "vq-091",
+      "fr": "tard",
+      "pos": "adv",
+      "level": "B1",
+      "en": [
+        "late"
+      ],
+      "ru": [
+        "поздно"
+      ],
+      "example_fr": "Il rentre souvent tard le soir.",
+      "example_en": "He often gets home late in the evening.",
+      "example_ru": "Он часто поздно возвращается вечером.",
+      "note": "tard = late in the day; late for something = en retard.",
+      "related": [
+        "vq-090"
+      ],
+      "theme": "vie-quotidienne",
+      "frequency_rank": 265
+    },
+    {
+      "id": "vq-092",
+      "fr": "tout de suite",
+      "pos": "adv",
+      "level": "B1",
+      "en": [
+        "right away",
+        "immediately"
+      ],
+      "ru": [
+        "сразу",
+        "немедленно"
+      ],
+      "example_fr": "J'arrive tout de suite, je finis mon café.",
+      "example_en": "I'll be right there, I'm finishing my coffee.",
+      "example_ru": "Сейчас приду, только допью кофе.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": null
+    },
+    {
+      "id": "vq-093",
+      "fr": "de temps en temps",
+      "pos": "adv",
+      "level": "B1",
+      "en": [
+        "from time to time",
+        "now and then"
+      ],
+      "ru": [
+        "время от времени"
+      ],
+      "example_fr": "De temps en temps, on dîne au restaurant.",
+      "example_en": "Now and then we have dinner at a restaurant.",
+      "example_ru": "Время от времени мы ужинаем в ресторане.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": null
+    },
+    {
+      "id": "vq-094",
+      "fr": "d'abord",
+      "pos": "connector",
+      "level": "B1",
+      "category": "temps",
+      "en": [
+        "first",
+        "first of all"
+      ],
+      "ru": [
+        "сначала",
+        "прежде всего"
+      ],
+      "example_fr": "D'abord je prends un café, ensuite je lis mes messages.",
+      "example_en": "First I have a coffee, then I read my messages.",
+      "example_ru": "Сначала я пью кофе, потом читаю сообщения.",
+      "note": "Sequence: d'abord … ensuite / puis … enfin.",
+      "related": [
+        "vq-095"
+      ],
+      "theme": "vie-quotidienne",
+      "frequency_rank": 468
+    },
+    {
+      "id": "vq-095",
+      "fr": "ensuite",
+      "pos": "connector",
+      "level": "B1",
+      "category": "temps",
+      "en": [
+        "then",
+        "next",
+        "afterwards"
+      ],
+      "ru": [
+        "затем",
+        "потом"
+      ],
+      "example_fr": "On fait les courses, et ensuite on rentre déjeuner.",
+      "example_en": "We'll do the shopping and then go home for lunch.",
+      "example_ru": "Мы сходим за продуктами, а потом вернёмся домой обедать.",
+      "related": [
+        "vq-094"
+      ],
+      "theme": "vie-quotidienne",
+      "frequency_rank": 528
+    },
+    {
+      "id": "vq-096",
+      "fr": "pendant que",
+      "pos": "connector",
+      "level": "B1",
+      "category": "temps",
+      "en": [
+        "while"
+      ],
+      "ru": [
+        "пока",
+        "в то время как"
+      ],
+      "example_fr": "J'écoute la radio pendant que je fais la cuisine.",
+      "example_en": "I listen to the radio while I'm cooking.",
+      "example_ru": "Я слушаю радио, пока готовлю.",
+      "note": "pendant que + verb; pendant + noun (pendant le repas).",
+      "theme": "vie-quotidienne",
+      "frequency_rank": null
+    },
+    {
+      "id": "vq-097",
+      "fr": "avoir l'habitude de",
+      "pos": "expression",
+      "level": "B1",
+      "pattern": "avoir l'habitude de + inf.",
+      "en": [
+        "to be used to",
+        "to usually do"
+      ],
+      "ru": [
+        "иметь привычку",
+        "привыкнуть"
+      ],
+      "example_fr": "J'ai l'habitude de me lever tôt, même le dimanche.",
+      "example_en": "I'm used to getting up early, even on Sundays.",
+      "example_ru": "Я привык вставать рано, даже по воскресеньям.",
+      "related": [
+        "vq-002",
+        "vq-089",
+        "vq-072"
+      ],
+      "theme": "vie-quotidienne",
+      "frequency_rank": null
+    },
+    {
+      "id": "vq-098",
+      "fr": "être en retard",
+      "pos": "expression",
+      "level": "B1",
+      "en": [
+        "to be late"
+      ],
+      "ru": [
+        "опаздывать"
+      ],
+      "example_fr": "Excusez-moi, je suis en retard à cause des embouteillages.",
+      "example_en": "Sorry I'm late, it's because of the traffic jams.",
+      "example_ru": "Извините за опоздание, были пробки.",
+      "note": "Opposite: être en avance (early) / être à l'heure (on time).",
+      "related": [
+        "vq-107",
+        "vq-148"
+      ],
+      "theme": "vie-quotidienne",
+      "frequency_rank": null
+    },
+    {
+      "id": "vq-099",
+      "fr": "faire la grasse matinée",
+      "pos": "expression",
+      "level": "B1",
+      "en": [
+        "to sleep in",
+        "to have a lie-in"
+      ],
+      "ru": [
+        "поспать подольше (утром)"
+      ],
+      "example_fr": "Le dimanche, j'adore faire la grasse matinée.",
+      "example_en": "On Sundays I love having a lie-in.",
+      "example_ru": "По воскресеньям я обожаю поспать подольше.",
+      "register": "familier",
+      "theme": "vie-quotidienne",
+      "frequency_rank": null
+    },
+    {
+      "id": "vq-100",
+      "fr": "avoir du mal à",
+      "pos": "expression",
+      "level": "B1",
+      "pattern": "avoir du mal à + inf.",
+      "en": [
+        "to have trouble (doing)",
+        "to struggle to"
+      ],
+      "ru": [
+        "с трудом (делать что-то)"
+      ],
+      "example_fr": "J'ai du mal à me concentrer le soir.",
+      "example_en": "I find it hard to concentrate in the evening.",
+      "example_ru": "Вечером мне трудно сосредоточиться.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": null
+    },
+    {
+      "id": "vq-101",
+      "fr": "agenda",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "diary",
+        "planner"
+      ],
+      "ru": [
+        "ежедневник",
+        "график"
+      ],
+      "example_fr": "Je note tous mes rendez-vous dans mon agenda.",
+      "example_en": "I write all my appointments in my diary.",
+      "example_ru": "Я записываю все встречи в ежедневник.",
+      "note": "False friend: an English 'agenda' (of a meeting) = l'ordre du jour.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 6147
+    },
+    {
+      "id": "vq-102",
+      "fr": "rappel",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "reminder",
+        "booster (vaccine)"
+      ],
+      "ru": [
+        "напоминание"
+      ],
+      "example_fr": "J'ai mis un rappel sur mon téléphone pour l'anniversaire de ma mère.",
+      "example_en": "I set a reminder on my phone for my mother's birthday.",
+      "example_ru": "Я поставил напоминание в телефоне о дне рождения мамы.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 5379
+    },
+    {
+      "id": "vq-103",
+      "fr": "imprévu",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "something unexpected",
+        "unforeseen event"
+      ],
+      "ru": [
+        "непредвиденное обстоятельство"
+      ],
+      "example_fr": "Sauf imprévu, j'arriverai vers vingt heures.",
+      "example_en": "Barring the unexpected, I'll arrive around 8 p.m.",
+      "example_ru": "Если ничего не случится, я приеду около восьми вечера.",
+      "note": "Also an adjective: un événement imprévu.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 7456
+    },
+    {
+      "id": "vq-104",
+      "fr": "détente",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "relaxation",
+        "easing"
+      ],
+      "ru": [
+        "отдых",
+        "разрядка"
+      ],
+      "example_fr": "Le yoga est mon moment de détente de la semaine.",
+      "example_en": "Yoga is my moment of relaxation in the week.",
+      "example_ru": "Йога — моё время для отдыха на неделе.",
+      "related": [
+        "vq-128"
+      ],
+      "theme": "vie-quotidienne",
+      "frequency_rank": 5077
+    },
+    {
+      "id": "vq-105",
+      "fr": "routine",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "routine"
+      ],
+      "ru": [
+        "распорядок",
+        "рутина"
+      ],
+      "example_fr": "Les vacances cassent la routine.",
+      "example_en": "Holidays break the routine.",
+      "example_ru": "Отпуск нарушает привычный распорядок.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 3880
+    },
+    {
+      "id": "vq-106",
+      "fr": "fatigue",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "tiredness",
+        "fatigue"
+      ],
+      "ru": [
+        "усталость"
+      ],
+      "example_fr": "Avec la fatigue, je fais plus d'erreurs.",
+      "example_en": "When I'm tired I make more mistakes.",
+      "example_ru": "От усталости я делаю больше ошибок.",
+      "related": [
+        "vq-074",
+        "vq-075"
+      ],
+      "theme": "vie-quotidienne",
+      "frequency_rank": 1672
+    },
+    {
+      "id": "vq-107",
+      "fr": "retard",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "delay",
+        "lateness"
+      ],
+      "ru": [
+        "опоздание",
+        "задержка"
+      ],
+      "example_fr": "Le train a vingt minutes de retard.",
+      "example_en": "The train is twenty minutes late.",
+      "example_ru": "Поезд опаздывает на двадцать минут.",
+      "related": [
+        "vq-098"
+      ],
+      "theme": "vie-quotidienne",
+      "frequency_rank": 847
+    },
+    {
+      "id": "vq-108",
+      "fr": "pause",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "break",
+        "pause"
+      ],
+      "ru": [
+        "перерыв",
+        "пауза"
+      ],
+      "example_fr": "On fait une pause de dix minutes ?",
+      "example_en": "Shall we take a ten-minute break?",
+      "example_ru": "Сделаем перерыв на десять минут?",
+      "note": "la pause déjeuner = lunch break.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 2821
+    },
+    {
+      "id": "vq-109",
+      "fr": "poche",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "pocket"
+      ],
+      "ru": [
+        "карман"
+      ],
+      "example_fr": "J'ai toujours mes clés dans la poche de mon manteau.",
+      "example_en": "I always keep my keys in my coat pocket.",
+      "example_ru": "Ключи у меня всегда в кармане пальто.",
+      "note": "un livre de poche = a paperback.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 760
+    },
+    {
+      "id": "vq-110",
+      "fr": "ceinture",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "belt"
+      ],
+      "ru": [
+        "ремень",
+        "пояс"
+      ],
+      "example_fr": "Ce pantalon est trop grand sans ceinture.",
+      "example_en": "These trousers are too big without a belt.",
+      "example_ru": "Эти брюки без ремня велики.",
+      "note": "la ceinture de sécurité = seat belt.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 2123
+    },
+    {
+      "id": "vq-111",
+      "fr": "écharpe",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "scarf"
+      ],
+      "ru": [
+        "шарф"
+      ],
+      "example_fr": "Mets ton écharpe, il y a du vent.",
+      "example_en": "Put your scarf on, it's windy.",
+      "example_ru": "Надень шарф, на улице ветер.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 4592
+    },
+    {
+      "id": "vq-112",
+      "fr": "gant",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "glove"
+      ],
+      "ru": [
+        "перчатка"
+      ],
+      "example_fr": "J'ai perdu un gant dans le bus.",
+      "example_en": "I lost a glove on the bus.",
+      "example_ru": "Я потерял перчатку в автобусе.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 2030
+    },
+    {
+      "id": "vq-113",
+      "fr": "bonnet",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "woolly hat",
+        "beanie"
+      ],
+      "ru": [
+        "шапка"
+      ],
+      "example_fr": "En hiver, les enfants portent un bonnet et des gants.",
+      "example_en": "In winter the children wear a woolly hat and gloves.",
+      "example_ru": "Зимой дети носят шапку и перчатки.",
+      "note": "False friend: a car bonnet = le capot. A hat with a brim = un chapeau.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 3656
+    },
+    {
+      "id": "vq-114",
+      "fr": "tenue",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "outfit",
+        "dress (code)"
+      ],
+      "ru": [
+        "одежда",
+        "наряд"
+      ],
+      "example_fr": "Une tenue correcte est exigée dans ce restaurant.",
+      "example_en": "Smart dress is required in this restaurant.",
+      "example_ru": "В этом ресторане требуется приличная одежда.",
+      "note": "Also 'keeping, running': la tenue d'un registre.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 2260
+    },
+    {
+      "id": "vq-115",
+      "fr": "maquillage",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "make-up"
+      ],
+      "ru": [
+        "макияж"
+      ],
+      "example_fr": "Elle ne met presque pas de maquillage.",
+      "example_en": "She hardly wears any make-up.",
+      "example_ru": "Она почти не пользуется косметикой.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 4080
+    },
+    {
+      "id": "vq-116",
+      "fr": "rasoir",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "razor",
+        "shaver"
+      ],
+      "ru": [
+        "бритва"
+      ],
+      "example_fr": "J'ai oublié mon rasoir à l'hôtel.",
+      "example_en": "I left my razor at the hotel.",
+      "example_ru": "Я забыл бритву в гостинице.",
+      "note": "Informal: c'est rasoir = it's boring.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 3796
+    },
+    {
+      "id": "vq-117",
+      "fr": "pyjama",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "pyjamas"
+      ],
+      "ru": [
+        "пижама"
+      ],
+      "example_fr": "Le dimanche, je reste en pyjama jusqu'à midi.",
+      "example_en": "On Sundays I stay in my pyjamas until noon.",
+      "example_ru": "По воскресеньям я до полудня хожу в пижаме.",
+      "note": "Singular in French: un pyjama, like un pantalon.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 3806
+    },
+    {
+      "id": "vq-118",
+      "fr": "sac",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "bag"
+      ],
+      "ru": [
+        "сумка",
+        "пакет",
+        "мешок"
+      ],
+      "example_fr": "Elle a oublié son sac à main dans le taxi.",
+      "example_en": "She left her handbag in the taxi.",
+      "example_ru": "Она забыла сумочку в такси.",
+      "note": "un sac à dos = a backpack; un sac en plastique = a plastic bag.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 523
+    },
+    {
+      "id": "vq-119",
+      "fr": "repassage",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "ironing"
+      ],
+      "ru": [
+        "глажка"
+      ],
+      "example_fr": "Le repassage me prend une heure par semaine.",
+      "example_en": "Ironing takes me an hour a week.",
+      "example_ru": "Глажка отнимает у меня час в неделю.",
+      "related": [
+        "vq-065",
+        "vq-013"
+      ],
+      "theme": "vie-quotidienne",
+      "frequency_rank": 13298
+    },
+    {
+      "id": "vq-120",
+      "fr": "week-end",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "plural": "week-ends",
+      "en": [
+        "weekend"
+      ],
+      "ru": [
+        "выходные"
+      ],
+      "example_fr": "Qu'est-ce que tu fais ce week-end ?",
+      "example_en": "What are you doing this weekend?",
+      "example_ru": "Что ты делаешь в эти выходные?",
+      "note": "Singular in French: le week-end = выходные. Quebec: la fin de semaine.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 2089
+    },
+    {
+      "id": "vq-121",
+      "fr": "se déshabiller",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "être",
+      "past_participle": "déshabillé",
+      "en": [
+        "to get undressed"
+      ],
+      "ru": [
+        "раздеваться"
+      ],
+      "example_fr": "Il s'est déshabillé et s'est couché tout de suite.",
+      "example_en": "He got undressed and went straight to bed.",
+      "example_ru": "Он разделся и сразу лёг спать.",
+      "related": [
+        "vq-054"
+      ],
+      "theme": "vie-quotidienne",
+      "frequency_rank": 2435
+    },
+    {
+      "id": "vq-122",
+      "fr": "se maquiller",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "être",
+      "past_participle": "maquillé",
+      "en": [
+        "to put on make-up"
+      ],
+      "ru": [
+        "краситься",
+        "делать макияж"
+      ],
+      "example_fr": "Elle se maquille dans le train pour gagner du temps.",
+      "example_en": "She does her make-up on the train to save time.",
+      "example_ru": "Она красится в поезде, чтобы сэкономить время.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 3655
+    },
+    {
+      "id": "vq-123",
+      "fr": "se raser",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "être",
+      "past_participle": "rasé",
+      "en": [
+        "to shave"
+      ],
+      "ru": [
+        "бриться"
+      ],
+      "example_fr": "Il ne se rase pas pendant les vacances.",
+      "example_en": "He doesn't shave during the holidays.",
+      "example_ru": "В отпуске он не бреется.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 1793
+    },
+    {
+      "id": "vq-124",
+      "fr": "se coiffer",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "être",
+      "past_participle": "coiffé",
+      "en": [
+        "to do one's hair"
+      ],
+      "ru": [
+        "причёсываться"
+      ],
+      "example_fr": "Attends, je me coiffe et j'arrive.",
+      "example_en": "Hang on, I'll do my hair and I'm coming.",
+      "example_ru": "Подожди, я причешусь и приду.",
+      "note": "le coiffeur = the hairdresser.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 2366
+    },
+    {
+      "id": "vq-125",
+      "fr": "se changer",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "être",
+      "past_participle": "changé",
+      "irregular": {
+        "present": "je me change, nous nous changeons, ils se changent"
+      },
+      "en": [
+        "to get changed"
+      ],
+      "ru": [
+        "переодеваться"
+      ],
+      "example_fr": "Je me change en rentrant du bureau.",
+      "example_en": "I get changed when I get home from the office.",
+      "example_ru": "Вернувшись из офиса, я переодеваюсь.",
+      "note": "'nous nous changeons' keeps the -e- to keep the soft g.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 275
+    },
+    {
+      "id": "vq-126",
+      "fr": "traîner",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "traîné",
+      "en": [
+        "to dawdle",
+        "to hang around",
+        "to lie around"
+      ],
+      "ru": [
+        "копаться",
+        "слоняться",
+        "валяться"
+      ],
+      "example_fr": "Ne traîne pas, l'école commence dans dix minutes !",
+      "example_en": "Don't dawdle, school starts in ten minutes!",
+      "example_ru": "Не копайся, школа начинается через десять минут!",
+      "note": "Things can 'traîner' too: tes affaires traînent partout = your stuff is lying around everywhere.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 785
+    },
+    {
+      "id": "vq-127",
+      "fr": "attendre",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "attendu",
+      "pattern": "attendre qqn / qqch (no preposition)",
+      "en": [
+        "to wait (for)"
+      ],
+      "ru": [
+        "ждать"
+      ],
+      "example_fr": "Je t'attends devant la boulangerie.",
+      "example_en": "I'll wait for you outside the bakery.",
+      "example_ru": "Я жду тебя у булочной.",
+      "note": "No 'pour': attendre le bus. s'attendre à = to expect.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 106
+    },
+    {
+      "id": "vq-128",
+      "fr": "se détendre",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "être",
+      "past_participle": "détendu",
+      "en": [
+        "to relax",
+        "to unwind"
+      ],
+      "ru": [
+        "расслабляться"
+      ],
+      "example_fr": "Le soir, je lis pour me détendre.",
+      "example_en": "In the evening I read to unwind.",
+      "example_ru": "Вечером я читаю, чтобы расслабиться.",
+      "related": [
+        "vq-104"
+      ],
+      "theme": "vie-quotidienne",
+      "frequency_rank": 1868
+    },
+    {
+      "id": "vq-129",
+      "fr": "tarder",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "tardé",
+      "pattern": "tarder à + inf.",
+      "en": [
+        "to be long (in doing)",
+        "to delay"
+      ],
+      "ru": [
+        "медлить",
+        "задерживаться"
+      ],
+      "example_fr": "Il est déjà huit heures, elle ne va pas tarder à arriver.",
+      "example_en": "It's already eight, she won't be long.",
+      "example_ru": "Уже восемь, она вот-вот придёт.",
+      "note": "ne pas tarder à = to do sth soon. Sans tarder = without delay.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 1983
+    },
+    {
+      "id": "vq-130",
+      "fr": "vider",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "vidé",
+      "en": [
+        "to empty"
+      ],
+      "ru": [
+        "опустошать",
+        "разгружать"
+      ],
+      "example_fr": "Tu peux vider le lave-vaisselle ?",
+      "example_en": "Can you empty the dishwasher?",
+      "example_ru": "Можешь разгрузить посудомойку?",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 1356
+    },
+    {
+      "id": "vq-131",
+      "fr": "remplir",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "rempli",
+      "pattern": "remplir qqch de qqch",
+      "en": [
+        "to fill",
+        "to fill in (a form)"
+      ],
+      "ru": [
+        "наполнять",
+        "заполнять"
+      ],
+      "example_fr": "Remplis la bouteille d'eau avant de partir.",
+      "example_en": "Fill the bottle with water before you leave.",
+      "example_ru": "Наполни бутылку водой перед уходом.",
+      "note": "remplir un formulaire = to fill in a form.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 1010
+    },
+    {
+      "id": "vq-132",
+      "fr": "se débrouiller",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "être",
+      "past_participle": "débrouillé",
+      "en": [
+        "to manage",
+        "to cope",
+        "to get by"
+      ],
+      "ru": [
+        "справляться",
+        "выкручиваться"
+      ],
+      "example_fr": "Je me débrouille bien en français, mais j'ai encore un accent.",
+      "example_en": "I get by well in French, but I still have an accent.",
+      "example_ru": "Я неплохо справляюсь с французским, но акцент ещё есть.",
+      "note": "Very common; Débrouille-toi ! = Sort it out yourself!",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 1881
+    },
+    {
+      "id": "vq-133",
+      "fr": "s'organiser",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "être",
+      "past_participle": "organisé",
+      "en": [
+        "to get organised"
+      ],
+      "ru": [
+        "организовываться",
+        "распределять время"
+      ],
+      "example_fr": "Avec deux enfants, il faut bien s'organiser.",
+      "example_en": "With two children you have to be well organised.",
+      "example_ru": "С двумя детьми нужно хорошо всё планировать.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 1437
+    },
+    {
+      "id": "vq-134",
+      "fr": "réveillé",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "réveillée",
+      "en": [
+        "awake"
+      ],
+      "ru": [
+        "проснувшийся",
+        "бодрствующий"
+      ],
+      "example_fr": "Tu es déjà réveillé ? Il est cinq heures !",
+      "example_en": "You're already awake? It's five o'clock!",
+      "example_ru": "Ты уже проснулся? Пять часов утра!",
+      "related": [
+        "vq-046",
+        "vq-001"
+      ],
+      "theme": "vie-quotidienne",
+      "frequency_rank": 520
+    },
+    {
+      "id": "vq-135",
+      "fr": "prêt",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "prête",
+      "en": [
+        "ready"
+      ],
+      "ru": [
+        "готовый"
+      ],
+      "example_fr": "Je suis prête, on peut y aller.",
+      "example_en": "I'm ready, we can go.",
+      "example_ru": "Я готова, можем идти.",
+      "note": "prêt à + inf. (ready to); not 'prêt de'. Also a noun: un prêt = a loan.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 381
+    },
+    {
+      "id": "vq-136",
+      "fr": "débordé",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "débordée",
+      "en": [
+        "swamped",
+        "snowed under"
+      ],
+      "ru": [
+        "заваленный работой",
+        "перегруженный"
+      ],
+      "example_fr": "Je suis débordé en ce moment, rappelle-moi la semaine prochaine.",
+      "example_en": "I'm snowed under at the moment, call me back next week.",
+      "example_ru": "Я сейчас завален делами, перезвони мне на следующей неделе.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 2516
+    },
+    {
+      "id": "vq-137",
+      "fr": "reposé",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "reposée",
+      "en": [
+        "rested"
+      ],
+      "ru": [
+        "отдохнувший"
+      ],
+      "example_fr": "Tu as l'air reposé après tes vacances.",
+      "example_en": "You look rested after your holiday.",
+      "example_ru": "После отпуска ты выглядишь отдохнувшим.",
+      "related": [
+        "vq-060"
+      ],
+      "theme": "vie-quotidienne",
+      "frequency_rank": 15452
+    },
+    {
+      "id": "vq-138",
+      "fr": "paresseux",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "paresseuse",
+      "en": [
+        "lazy"
+      ],
+      "ru": [
+        "ленивый"
+      ],
+      "example_fr": "Le dimanche, je suis un peu paresseux.",
+      "example_en": "On Sundays I'm a bit lazy.",
+      "example_ru": "По воскресеньям я немного ленюсь.",
+      "note": "Informal synonym: flemmard.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 5149
+    },
+    {
+      "id": "vq-139",
+      "fr": "lent",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "lente",
+      "en": [
+        "slow"
+      ],
+      "ru": [
+        "медленный"
+      ],
+      "example_fr": "Mon ordinateur est très lent le matin.",
+      "example_en": "My computer is very slow in the morning.",
+      "example_ru": "Утром мой компьютер очень медленно работает.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 1641
+    },
+    {
+      "id": "vq-140",
+      "fr": "efficace",
+      "pos": "adj",
+      "level": "B1",
+      "en": [
+        "efficient",
+        "effective"
+      ],
+      "ru": [
+        "эффективный",
+        "действенный"
+      ],
+      "example_fr": "Faire une liste, c'est la méthode la plus efficace.",
+      "example_en": "Making a list is the most effective method.",
+      "example_ru": "Составить список — самый действенный способ.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 3430
+    },
+    {
+      "id": "vq-141",
+      "fr": "privé",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "privée",
+      "en": [
+        "private"
+      ],
+      "ru": [
+        "частный",
+        "личный"
+      ],
+      "example_fr": "Il sépare bien sa vie privée et sa vie professionnelle.",
+      "example_en": "He keeps his private and professional life well apart.",
+      "example_ru": "Он чётко разделяет личную и профессиональную жизнь.",
+      "note": "Opposite: public / publique.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 2104
+    },
+    {
+      "id": "vq-142",
+      "fr": "actif",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "active",
+      "en": [
+        "active",
+        "working"
+      ],
+      "ru": [
+        "активный",
+        "работающий"
+      ],
+      "example_fr": "Ma grand-mère reste très active malgré son âge.",
+      "example_en": "My grandmother stays very active despite her age.",
+      "example_ru": "Бабушка остаётся очень активной, несмотря на возраст.",
+      "note": "la population active = the working population.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 3996
+    },
+    {
+      "id": "vq-143",
+      "fr": "désormais",
+      "pos": "adv",
+      "level": "B1",
+      "en": [
+        "from now on",
+        "henceforth"
+      ],
+      "ru": [
+        "отныне",
+        "теперь"
+      ],
+      "example_fr": "Désormais, je me couche avant vingt-trois heures.",
+      "example_en": "From now on, I go to bed before 11 p.m.",
+      "example_ru": "Отныне я ложусь спать до одиннадцати вечера.",
+      "note": "Slightly formal. Can also refer to the past: il était désormais seul = he was now alone.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 1124
+    },
+    {
+      "id": "vq-144",
+      "fr": "rarement",
+      "pos": "adv",
+      "level": "B1",
+      "en": [
+        "rarely",
+        "seldom"
+      ],
+      "ru": [
+        "редко"
+      ],
+      "example_fr": "Je regarde rarement la télévision.",
+      "example_en": "I rarely watch television.",
+      "example_ru": "Я редко смотрю телевизор.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": 2577
+    },
+    {
+      "id": "vq-145",
+      "fr": "à peine",
+      "pos": "adv",
+      "level": "B2",
+      "en": [
+        "barely",
+        "hardly",
+        "just"
+      ],
+      "ru": [
+        "едва",
+        "чуть"
+      ],
+      "example_fr": "J'étais à peine rentré que le téléphone a sonné.",
+      "example_en": "I had barely got home when the phone rang.",
+      "example_ru": "Едва я вернулся домой, как зазвонил телефон.",
+      "note": "Formal inversion at the start: À peine était-il rentré que…",
+      "theme": "vie-quotidienne",
+      "frequency_rank": null
+    },
+    {
+      "id": "vq-146",
+      "fr": "avant de",
+      "pos": "connector",
+      "level": "B1",
+      "category": "temps",
+      "pattern": "avant de + inf. / avant que + subj.",
+      "en": [
+        "before (doing)"
+      ],
+      "ru": [
+        "перед тем как",
+        "прежде чем"
+      ],
+      "example_fr": "Lis bien la notice avant de commencer.",
+      "example_en": "Read the instructions carefully before you start.",
+      "example_ru": "Внимательно прочитай инструкцию, прежде чем начинать.",
+      "note": "Same subject → avant de + inf.; different subject → avant que + subjonctif.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": null
+    },
+    {
+      "id": "vq-147",
+      "fr": "une fois que",
+      "pos": "connector",
+      "level": "B1",
+      "category": "temps",
+      "en": [
+        "once"
+      ],
+      "ru": [
+        "как только",
+        "после того как"
+      ],
+      "example_fr": "Une fois que les enfants sont couchés, la maison est calme.",
+      "example_en": "Once the children are in bed, the house is quiet.",
+      "example_ru": "Как только дети уложены, в доме становится тихо.",
+      "note": "Followed by the indicative, often a compound tense: une fois qu'il aura fini…",
+      "theme": "vie-quotidienne",
+      "frequency_rank": null
+    },
+    {
+      "id": "vq-148",
+      "fr": "être à l'heure",
+      "pos": "expression",
+      "level": "B1",
+      "en": [
+        "to be on time"
+      ],
+      "ru": [
+        "приходить вовремя"
+      ],
+      "example_fr": "Pour une fois, le train était à l'heure.",
+      "example_en": "For once the train was on time.",
+      "example_ru": "В кои-то веки поезд пришёл вовремя.",
+      "related": [
+        "vq-098"
+      ],
+      "theme": "vie-quotidienne",
+      "frequency_rank": null
+    },
+    {
+      "id": "vq-149",
+      "fr": "mettre la table",
+      "pos": "expression",
+      "level": "B1",
+      "en": [
+        "to set the table",
+        "to lay the table"
+      ],
+      "ru": [
+        "накрывать на стол"
+      ],
+      "example_fr": "Les enfants mettent la table pendant que je cuisine.",
+      "example_en": "The children set the table while I cook.",
+      "example_ru": "Дети накрывают на стол, пока я готовлю.",
+      "note": "Opposite: débarrasser la table = to clear the table.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": null
+    },
+    {
+      "id": "vq-150",
+      "fr": "il est temps de",
+      "pos": "expression",
+      "level": "B1",
+      "pattern": "il est temps de + inf. / que + subj.",
+      "en": [
+        "it's time to"
+      ],
+      "ru": [
+        "пора"
+      ],
+      "example_fr": "Il est temps de partir, sinon on va rater le train.",
+      "example_en": "It's time to go, or we'll miss the train.",
+      "example_ru": "Пора выходить, иначе опоздаем на поезд.",
+      "theme": "vie-quotidienne",
+      "frequency_rank": null
+    }
+  ]
+}

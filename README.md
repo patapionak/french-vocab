@@ -188,7 +188,10 @@ it in `note`. Nominalisations are normal entries linked both ways with
 
 ### Add a new theme file
 
-1. Save it as `data/themes/<theme>.json`.
+1. Save it as `data/themes/<theme>.json`, or write entries without
+   ids into a batch file and append them with
+   `node scripts/add-batch.mjs batch.json` (see the comment at the
+   top of that script). It numbers the ids and orders the fields.
 2. Fill in the frequency ranks:
    ```bash
    npm run freq

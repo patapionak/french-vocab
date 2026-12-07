@@ -24,6 +24,7 @@ test('validator catches common mistakes', () => {
     { ...base, id: 'tst-001', fr: 'porte' }, // duplicate id
     { ...base, id: 'tst-006', fr: 'aller', pos: 'verb', article: undefined, gender: undefined },
     { ...base, id: 'tst-007', fr: 'arbre', article: "l'", gender: 'm', related: ['nope-001'] },
+    { ...base, id: 'tst-009', fr: 'la maison' }, // article in lemma
     { ...base, id: 'tst-008', fr: 'se lever', pos: 'verb', auxiliary: 'avoir', past_participle: 'levé', article: undefined, gender: undefined },
   ].map((w) => JSON.parse(JSON.stringify(w)));
   const { errors } = validateFiles(file([base, ...bad]));
@@ -36,4 +37,8 @@ test('validator catches common mistakes', () => {
   has('auxiliary must be avoir or être');
   has("related id 'nope-001' not found");
   has('reflexive verb must use être');
+  has('fr must be a lemma without article');
+  const ok = { ...base, id: 'tst-010', fr: 'une fois que', pos: 'connector', article: undefined, gender: undefined };
+  const r2 = validateFiles(file([JSON.parse(JSON.stringify(ok))]));
+  assert.deepEqual(r2.errors, []);
 });

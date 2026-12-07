@@ -1,5 +1,5 @@
 {
-  "total": 100,
+  "total": 250,
   "themes": [
     {
       "file": "logement.json",
@@ -8,6 +8,14 @@
       "theme_ru": "Жильё и дом",
       "level": "B1",
       "count": 100
+    },
+    {
+      "file": "vie-quotidienne.json",
+      "theme": "vie-quotidienne",
+      "theme_en": "Daily life",
+      "theme_ru": "Повседневная жизнь",
+      "level": "B1",
+      "count": 150
     }
   ]
 }

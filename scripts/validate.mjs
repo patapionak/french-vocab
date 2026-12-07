@@ -67,7 +67,7 @@ export function validateEntry(w, file, err, warn) {
   if (!S.LEVELS.includes(level)) err(`bad or missing level '${level}'`);
   if (w.level === undefined) warn('level not set on entry (inherited from file)');
   if (w.theme !== file.theme) err(`theme '${w.theme}' ≠ file theme '${file.theme}'`);
-  if (isStr(w.fr) && S.LEADING_ARTICLE_RE.test(w.fr)) err('fr must be a lemma without article');
+  if (isStr(w.fr) && w.pos === 'noun' && S.LEADING_ARTICLE_RE.test(w.fr)) err('fr must be a lemma without article');
   if (isStr(w.fr) && /^l'/i.test(w.fr) && w.pos === 'noun') err("fr must not start with l'");
   checkTranslations(w, 'en', err);
   checkTranslations(w, 'ru', err);
