@@ -1,0 +1,2146 @@
+{
+  "theme": "alimentation",
+  "theme_en": "Food & meals",
+  "theme_ru": "Еда и питание",
+  "level": "B1",
+  "version": 1,
+  "words": [
+    {
+      "id": "ali-001",
+      "fr": "repas",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "plural": "repas (invariable)",
+      "en": [
+        "meal"
+      ],
+      "ru": [
+        "еда",
+        "приём пищи"
+      ],
+      "example_fr": "En France, le repas du dimanche dure souvent longtemps.",
+      "example_en": "In France, Sunday lunch often goes on for a long time.",
+      "example_ru": "Во Франции воскресная трапеза часто длится долго.",
+      "related": [
+        "ali-048"
+      ],
+      "theme": "alimentation",
+      "frequency_rank": 1145
+    },
+    {
+      "id": "ali-002",
+      "fr": "petit-déjeuner",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "plural": "petits-déjeuners",
+      "en": [
+        "breakfast"
+      ],
+      "ru": [
+        "завтрак"
+      ],
+      "example_fr": "Au petit-déjeuner, je prends juste un café et une tartine.",
+      "example_en": "For breakfast I just have a coffee and a slice of bread and butter.",
+      "example_ru": "На завтрак я ем только бутерброд и пью кофе.",
+      "note": "In Belgium, Switzerland and Quebec: le déjeuner = breakfast, le dîner = lunch.",
+      "related": [
+        "vq-047"
+      ],
+      "theme": "alimentation",
+      "frequency_rank": 5642
+    },
+    {
+      "id": "ali-003",
+      "fr": "déjeuner",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "lunch"
+      ],
+      "ru": [
+        "обед"
+      ],
+      "example_fr": "On a une heure pour le déjeuner.",
+      "example_en": "We have an hour for lunch.",
+      "example_ru": "На обед у нас час.",
+      "note": "Also a verb: déjeuner = to have lunch.",
+      "theme": "alimentation",
+      "frequency_rank": 1269
+    },
+    {
+      "id": "ali-004",
+      "fr": "dîner",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "dinner",
+        "evening meal"
+      ],
+      "ru": [
+        "ужин"
+      ],
+      "example_fr": "Le dîner est prêt, à table !",
+      "example_en": "Dinner's ready, come and eat!",
+      "example_ru": "Ужин готов, все к столу!",
+      "note": "Also a verb: dîner = to have dinner.",
+      "theme": "alimentation",
+      "frequency_rank": 940
+    },
+    {
+      "id": "ali-005",
+      "fr": "goûter",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "afternoon snack"
+      ],
+      "ru": [
+        "полдник"
+      ],
+      "example_fr": "Les enfants prennent un goûter en sortant de l'école.",
+      "example_en": "The children have a snack when they come out of school.",
+      "example_ru": "После школы дети едят полдник.",
+      "note": "Typically around 4 p.m. Also a verb: goûter = to taste.",
+      "theme": "alimentation",
+      "frequency_rank": 6830
+    },
+    {
+      "id": "ali-006",
+      "fr": "entrée",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "starter",
+        "entrance"
+      ],
+      "ru": [
+        "закуска",
+        "вход"
+      ],
+      "example_fr": "En entrée, je vais prendre la soupe de poisson.",
+      "example_en": "For my starter I'll have the fish soup.",
+      "example_ru": "На закуску я возьму рыбный суп.",
+      "note": "False friend: an 'entrée' in US English (main course) = le plat principal.",
+      "theme": "alimentation",
+      "frequency_rank": 886
+    },
+    {
+      "id": "ali-007",
+      "fr": "plat",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "dish",
+        "main course"
+      ],
+      "ru": [
+        "блюдо",
+        "основное блюдо"
+      ],
+      "example_fr": "Le plat du jour est un poulet aux légumes.",
+      "example_en": "Today's special is chicken with vegetables.",
+      "example_ru": "Блюдо дня — курица с овощами.",
+      "note": "Also an adjective: plat = flat.",
+      "theme": "alimentation",
+      "frequency_rank": 1482
+    },
+    {
+      "id": "ali-008",
+      "fr": "dessert",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "dessert",
+        "pudding"
+      ],
+      "ru": [
+        "десерт"
+      ],
+      "example_fr": "Tu as encore de la place pour un dessert ?",
+      "example_en": "Have you still got room for dessert?",
+      "example_ru": "У тебя ещё осталось место для десерта?",
+      "theme": "alimentation",
+      "frequency_rank": 3763
+    },
+    {
+      "id": "ali-009",
+      "fr": "viande",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "meat"
+      ],
+      "ru": [
+        "мясо"
+      ],
+      "example_fr": "Je mange de moins en moins de viande.",
+      "example_en": "I'm eating less and less meat.",
+      "example_ru": "Я ем всё меньше мяса.",
+      "theme": "alimentation",
+      "frequency_rank": 1508
+    },
+    {
+      "id": "ali-010",
+      "fr": "poisson",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "fish"
+      ],
+      "ru": [
+        "рыба"
+      ],
+      "example_fr": "Le vendredi, la cantine sert du poisson.",
+      "example_en": "On Fridays the canteen serves fish.",
+      "example_ru": "По пятницам в столовой дают рыбу.",
+      "note": "Careful: poison (one s) = poison.",
+      "theme": "alimentation",
+      "frequency_rank": 1057
+    },
+    {
+      "id": "ali-011",
+      "fr": "poulet",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "chicken"
+      ],
+      "ru": [
+        "курица (мясо)"
+      ],
+      "example_fr": "Le dimanche, on mange souvent un poulet rôti.",
+      "example_en": "On Sundays we often have roast chicken.",
+      "example_ru": "По воскресеньям мы часто едим жареную курицу.",
+      "note": "The live hen = la poule.",
+      "theme": "alimentation",
+      "frequency_rank": 1902
+    },
+    {
+      "id": "ali-012",
+      "fr": "légume",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "vegetable"
+      ],
+      "ru": [
+        "овощ"
+      ],
+      "example_fr": "Il faut manger cinq fruits et légumes par jour.",
+      "example_en": "You should eat five portions of fruit and vegetables a day.",
+      "example_ru": "Нужно съедать пять порций фруктов и овощей в день.",
+      "note": "Masculine despite the -e: un légume.",
+      "theme": "alimentation",
+      "frequency_rank": 2892
+    },
+    {
+      "id": "ali-013",
+      "fr": "fruit",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "fruit"
+      ],
+      "ru": [
+        "фрукт",
+        "плод"
+      ],
+      "example_fr": "J'achète mes fruits au marché.",
+      "example_en": "I buy my fruit at the market.",
+      "example_ru": "Фрукты я покупаю на рынке.",
+      "note": "Countable in French: des fruits. les fruits de mer = seafood.",
+      "theme": "alimentation",
+      "frequency_rank": 1333
+    },
+    {
+      "id": "ali-014",
+      "fr": "pain",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "bread"
+      ],
+      "ru": [
+        "хлеб"
+      ],
+      "example_fr": "Tu peux passer à la boulangerie acheter du pain ?",
+      "example_en": "Can you stop at the bakery and buy some bread?",
+      "example_ru": "Можешь зайти в булочную за хлебом?",
+      "theme": "alimentation",
+      "frequency_rank": 848
+    },
+    {
+      "id": "ali-015",
+      "fr": "beurre",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "butter"
+      ],
+      "ru": [
+        "сливочное масло"
+      ],
+      "example_fr": "Faites fondre le beurre dans une poêle.",
+      "example_en": "Melt the butter in a frying pan.",
+      "example_ru": "Растопите сливочное масло на сковороде.",
+      "note": "Oil = l'huile; both are 'масло' in Russian.",
+      "theme": "alimentation",
+      "frequency_rank": 2675
+    },
+    {
+      "id": "ali-016",
+      "fr": "fromage",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "cheese"
+      ],
+      "ru": [
+        "сыр"
+      ],
+      "example_fr": "En France, on sert le fromage avant le dessert.",
+      "example_en": "In France, cheese is served before dessert.",
+      "example_ru": "Во Франции сыр подают перед десертом.",
+      "theme": "alimentation",
+      "frequency_rank": 2247
+    },
+    {
+      "id": "ali-017",
+      "fr": "œuf",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "egg"
+      ],
+      "ru": [
+        "яйцо"
+      ],
+      "example_fr": "Il faut trois œufs pour cette recette.",
+      "example_en": "You need three eggs for this recipe.",
+      "example_ru": "Для этого рецепта нужно три яйца.",
+      "note": "Pronunciation: un œuf [œf], des œufs [ø] — the f is silent in the plural.",
+      "theme": "alimentation",
+      "frequency_rank": 1504
+    },
+    {
+      "id": "ali-018",
+      "fr": "lait",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "milk"
+      ],
+      "ru": [
+        "молоко"
+      ],
+      "example_fr": "Je prends mon café avec un peu de lait.",
+      "example_en": "I take my coffee with a little milk.",
+      "example_ru": "Я пью кофе с капелькой молока.",
+      "theme": "alimentation",
+      "frequency_rank": 1168
+    },
+    {
+      "id": "ali-019",
+      "fr": "sucre",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "sugar"
+      ],
+      "ru": [
+        "сахар"
+      ],
+      "example_fr": "Tu veux du sucre dans ton thé ?",
+      "example_en": "Do you want sugar in your tea?",
+      "example_ru": "Тебе положить сахар в чай?",
+      "related": [
+        "ali-072"
+      ],
+      "theme": "alimentation",
+      "frequency_rank": 1941
+    },
+    {
+      "id": "ali-020",
+      "fr": "sel",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "salt"
+      ],
+      "ru": [
+        "соль"
+      ],
+      "example_fr": "Tu peux me passer le sel, s'il te plaît ?",
+      "example_en": "Can you pass me the salt, please?",
+      "example_ru": "Передай, пожалуйста, соль.",
+      "note": "Masculine in French, feminine in Russian.",
+      "related": [
+        "ali-073"
+      ],
+      "theme": "alimentation",
+      "frequency_rank": 2213
+    },
+    {
+      "id": "ali-021",
+      "fr": "huile",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "oil"
+      ],
+      "ru": [
+        "растительное масло"
+      ],
+      "example_fr": "Je cuisine surtout à l'huile d'olive.",
+      "example_en": "I mostly cook with olive oil.",
+      "example_ru": "Я готовлю в основном на оливковом масле.",
+      "theme": "alimentation",
+      "frequency_rank": 2037
+    },
+    {
+      "id": "ali-022",
+      "fr": "farine",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "flour"
+      ],
+      "ru": [
+        "мука"
+      ],
+      "example_fr": "Ajoutez la farine petit à petit.",
+      "example_en": "Add the flour little by little.",
+      "example_ru": "Добавляйте муку понемногу.",
+      "theme": "alimentation",
+      "frequency_rank": 4237
+    },
+    {
+      "id": "ali-023",
+      "fr": "riz",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "plural": "riz (invariable)",
+      "en": [
+        "rice"
+      ],
+      "ru": [
+        "рис"
+      ],
+      "example_fr": "Le riz doit cuire quinze minutes.",
+      "example_en": "The rice needs to cook for fifteen minutes.",
+      "example_ru": "Рис должен вариться пятнадцать минут.",
+      "theme": "alimentation",
+      "frequency_rank": 3022
+    },
+    {
+      "id": "ali-024",
+      "fr": "pâtes",
+      "article": "les",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "plural": "plural in this meaning",
+      "en": [
+        "pasta"
+      ],
+      "ru": [
+        "макароны",
+        "паста"
+      ],
+      "example_fr": "Ce soir, on mange des pâtes à la tomate.",
+      "example_en": "Tonight we're having pasta with tomato sauce.",
+      "example_ru": "Сегодня на ужин макароны с томатным соусом.",
+      "note": "Plural in French: des pâtes. Singular la pâte = dough / pastry.",
+      "theme": "alimentation",
+      "frequency_rank": 2765
+    },
+    {
+      "id": "ali-025",
+      "fr": "pomme de terre",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "plural": "pommes de terre",
+      "en": [
+        "potato"
+      ],
+      "ru": [
+        "картофель",
+        "картошка"
+      ],
+      "example_fr": "Épluchez les pommes de terre et coupez-les en morceaux.",
+      "example_en": "Peel the potatoes and cut them into pieces.",
+      "example_ru": "Почистите картофель и нарежьте кусочками.",
+      "note": "Informal: la patate. Chips (UK) / fries = les frites.",
+      "theme": "alimentation",
+      "frequency_rank": null
+    },
+    {
+      "id": "ali-026",
+      "fr": "soupe",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "soup"
+      ],
+      "ru": [
+        "суп"
+      ],
+      "example_fr": "En hiver, je fais souvent une soupe de légumes.",
+      "example_en": "In winter I often make vegetable soup.",
+      "example_ru": "Зимой я часто варю овощной суп.",
+      "theme": "alimentation",
+      "frequency_rank": 1822
+    },
+    {
+      "id": "ali-027",
+      "fr": "gâteau",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "plural": "gâteaux",
+      "en": [
+        "cake"
+      ],
+      "ru": [
+        "торт",
+        "пирожное"
+      ],
+      "example_fr": "Ma fille a fait un gâteau au chocolat pour mon anniversaire.",
+      "example_en": "My daughter made a chocolate cake for my birthday.",
+      "example_ru": "Дочь испекла шоколадный торт мне на день рождения.",
+      "note": "un gâteau sec = a biscuit.",
+      "theme": "alimentation",
+      "frequency_rank": 1540
+    },
+    {
+      "id": "ali-028",
+      "fr": "boisson",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "drink",
+        "beverage"
+      ],
+      "ru": [
+        "напиток"
+      ],
+      "example_fr": "Les boissons ne sont pas comprises dans le menu.",
+      "example_en": "Drinks aren't included in the set menu.",
+      "example_ru": "Напитки в комплексное меню не входят.",
+      "related": [
+        "ali-047",
+        "ali-098"
+      ],
+      "theme": "alimentation",
+      "frequency_rank": 3279
+    },
+    {
+      "id": "ali-029",
+      "fr": "eau",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "plural": "eaux",
+      "en": [
+        "water"
+      ],
+      "ru": [
+        "вода"
+      ],
+      "example_fr": "Une carafe d'eau, s'il vous plaît.",
+      "example_en": "A jug of tap water, please.",
+      "example_ru": "Графин воды, пожалуйста.",
+      "note": "In restaurants, une carafe d'eau (tap water) is free. eau gazeuse = sparkling water.",
+      "theme": "alimentation",
+      "frequency_rank": 238
+    },
+    {
+      "id": "ali-030",
+      "fr": "vin",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "wine"
+      ],
+      "ru": [
+        "вино"
+      ],
+      "example_fr": "Il a apporté une bouteille de vin rouge.",
+      "example_en": "He brought a bottle of red wine.",
+      "example_ru": "Он принёс бутылку красного вина.",
+      "theme": "alimentation",
+      "frequency_rank": 758
+    },
+    {
+      "id": "ali-031",
+      "fr": "recette",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "recipe",
+        "takings (money)"
+      ],
+      "ru": [
+        "рецепт",
+        "выручка"
+      ],
+      "example_fr": "Tu me donnes la recette de ta tarte aux pommes ?",
+      "example_en": "Will you give me the recipe for your apple tart?",
+      "example_ru": "Дашь мне рецепт твоего яблочного пирога?",
+      "note": "False friend: a receipt = un ticket de caisse / un reçu. Doctor's prescription = une ordonnance.",
+      "related": [
+        "ali-048",
+        "ali-032"
+      ],
+      "theme": "alimentation",
+      "frequency_rank": 3769
+    },
+    {
+      "id": "ali-032",
+      "fr": "ingrédient",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "ingredient"
+      ],
+      "ru": [
+        "ингредиент"
+      ],
+      "example_fr": "Cette recette demande peu d'ingrédients.",
+      "example_en": "This recipe needs few ingredients.",
+      "example_ru": "Для этого рецепта нужно немного ингредиентов.",
+      "related": [
+        "ali-048",
+        "ali-031"
+      ],
+      "theme": "alimentation",
+      "frequency_rank": 9253
+    },
+    {
+      "id": "ali-033",
+      "fr": "casserole",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "saucepan"
+      ],
+      "ru": [
+        "кастрюля"
+      ],
+      "example_fr": "Faites chauffer le lait dans une petite casserole.",
+      "example_en": "Heat the milk in a small saucepan.",
+      "example_ru": "Подогрейте молоко в маленькой кастрюльке.",
+      "note": "False friend: a casserole dish = une cocotte; the stew = un ragoût.",
+      "theme": "alimentation",
+      "frequency_rank": 3596
+    },
+    {
+      "id": "ali-034",
+      "fr": "poêle",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "frying pan"
+      ],
+      "ru": [
+        "сковорода"
+      ],
+      "example_fr": "Faites revenir les oignons dans une poêle.",
+      "example_en": "Fry the onions in a frying pan.",
+      "example_ru": "Обжарьте лук на сковороде.",
+      "note": "Masculine 'le poêle' = a stove (heater). Pronounced like 'poil' [pwal].",
+      "theme": "alimentation",
+      "frequency_rank": 3866
+    },
+    {
+      "id": "ali-035",
+      "fr": "assiette",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "plate"
+      ],
+      "ru": [
+        "тарелка"
+      ],
+      "example_fr": "Il a fini son assiette en deux minutes.",
+      "example_en": "He cleared his plate in two minutes.",
+      "example_ru": "Он съел всё с тарелки за две минуты.",
+      "note": "ne pas être dans son assiette = to feel out of sorts.",
+      "theme": "alimentation",
+      "frequency_rank": 1686
+    },
+    {
+      "id": "ali-036",
+      "fr": "verre",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "glass"
+      ],
+      "ru": [
+        "стакан",
+        "бокал",
+        "стекло"
+      ],
+      "example_fr": "On prend un verre après le travail ?",
+      "example_en": "Shall we have a drink after work?",
+      "example_ru": "Выпьем по бокалу после работы?",
+      "note": "prendre un verre = to have a drink. Don't confuse with vert (green) and vers (towards).",
+      "theme": "alimentation",
+      "frequency_rank": 411
+    },
+    {
+      "id": "ali-037",
+      "fr": "couteau",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "plural": "couteaux",
+      "en": [
+        "knife"
+      ],
+      "ru": [
+        "нож"
+      ],
+      "example_fr": "Ce couteau ne coupe plus du tout.",
+      "example_en": "This knife doesn't cut at all any more.",
+      "example_ru": "Этот нож совсем не режет.",
+      "theme": "alimentation",
+      "frequency_rank": 1272
+    },
+    {
+      "id": "ali-038",
+      "fr": "fourchette",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "fork",
+        "range (of values)"
+      ],
+      "ru": [
+        "вилка",
+        "диапазон"
+      ],
+      "example_fr": "Il manque une fourchette à cette table.",
+      "example_en": "There's a fork missing from this table.",
+      "example_ru": "На этом столе не хватает вилки.",
+      "note": "Figurative: une fourchette de prix = a price range.",
+      "theme": "alimentation",
+      "frequency_rank": 4428
+    },
+    {
+      "id": "ali-039",
+      "fr": "cuillère",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "spoon"
+      ],
+      "ru": [
+        "ложка"
+      ],
+      "example_fr": "Ajoutez une cuillère à soupe de sucre.",
+      "example_en": "Add a tablespoon of sugar.",
+      "example_ru": "Добавьте столовую ложку сахара.",
+      "note": "cuillère à soupe = tablespoon; cuillère à café = teaspoon. Also spelled cuiller.",
+      "theme": "alimentation",
+      "frequency_rank": 4567
+    },
+    {
+      "id": "ali-040",
+      "fr": "tasse",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "cup"
+      ],
+      "ru": [
+        "чашка"
+      ],
+      "example_fr": "Je bois une tasse de thé chaque après-midi.",
+      "example_en": "I drink a cup of tea every afternoon.",
+      "example_ru": "Каждый день после обеда я выпиваю чашку чая.",
+      "theme": "alimentation",
+      "frequency_rank": 2179
+    },
+    {
+      "id": "ali-041",
+      "fr": "nourriture",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "food"
+      ],
+      "ru": [
+        "еда",
+        "пища"
+      ],
+      "example_fr": "La nourriture de la cantine s'est beaucoup améliorée.",
+      "example_en": "The canteen food has improved a lot.",
+      "example_ru": "Еда в столовой стала намного лучше.",
+      "note": "Uncountable. Food as a topic or sector = l'alimentation.",
+      "related": [
+        "ali-064"
+      ],
+      "theme": "alimentation",
+      "frequency_rank": 1727
+    },
+    {
+      "id": "ali-042",
+      "fr": "goût",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "taste",
+        "flavour"
+      ],
+      "ru": [
+        "вкус"
+      ],
+      "example_fr": "Cette soupe n'a pas beaucoup de goût.",
+      "example_en": "This soup doesn't have much flavour.",
+      "example_ru": "У этого супа мало вкуса.",
+      "note": "Also personal taste: avoir bon goût.",
+      "related": [
+        "ali-056"
+      ],
+      "theme": "alimentation",
+      "frequency_rank": 745
+    },
+    {
+      "id": "ali-043",
+      "fr": "régime",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "diet",
+        "regime"
+      ],
+      "ru": [
+        "диета",
+        "режим"
+      ],
+      "example_fr": "Mon médecin m'a mis au régime sans sel.",
+      "example_en": "My doctor put me on a salt-free diet.",
+      "example_ru": "Врач посадил меня на бессолевую диету.",
+      "note": "être au régime = to be on a diet. Also a political regime.",
+      "theme": "alimentation",
+      "frequency_rank": 2080
+    },
+    {
+      "id": "ali-044",
+      "fr": "morceau",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "plural": "morceaux",
+      "en": [
+        "piece",
+        "bit",
+        "lump"
+      ],
+      "ru": [
+        "кусок",
+        "кусочек"
+      ],
+      "example_fr": "Je reprendrais bien un morceau de gâteau.",
+      "example_en": "I wouldn't say no to another piece of cake.",
+      "example_ru": "Я бы съел ещё кусочек торта.",
+      "note": "Also a piece of music: un morceau de piano.",
+      "theme": "alimentation",
+      "frequency_rank": 906
+    },
+    {
+      "id": "ali-045",
+      "fr": "tranche",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "slice"
+      ],
+      "ru": [
+        "ломтик",
+        "кусок"
+      ],
+      "example_fr": "Je voudrais quatre tranches de jambon, s'il vous plaît.",
+      "example_en": "I'd like four slices of ham, please.",
+      "example_ru": "Мне, пожалуйста, четыре ломтика ветчины.",
+      "note": "Also a bracket: une tranche d'âge = an age bracket.",
+      "theme": "alimentation",
+      "frequency_rank": 3524
+    },
+    {
+      "id": "ali-046",
+      "fr": "manger",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "mangé",
+      "irregular": {
+        "present": "je mange, nous mangeons, ils mangent"
+      },
+      "en": [
+        "to eat"
+      ],
+      "ru": [
+        "есть",
+        "кушать"
+      ],
+      "example_fr": "Nous mangeons rarement devant la télé.",
+      "example_en": "We rarely eat in front of the TV.",
+      "example_ru": "Мы редко едим перед телевизором.",
+      "theme": "alimentation",
+      "frequency_rank": 242
+    },
+    {
+      "id": "ali-047",
+      "fr": "boire",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "bu",
+      "irregular": {
+        "present": "je bois, nous buvons, ils boivent",
+        "futur_stem": "boir-",
+        "subj_stem": "boiv- / buv-"
+      },
+      "en": [
+        "to drink"
+      ],
+      "ru": [
+        "пить"
+      ],
+      "example_fr": "Buvez beaucoup d'eau quand il fait chaud.",
+      "example_en": "Drink lots of water when it's hot.",
+      "example_ru": "В жару пейте много воды.",
+      "related": [
+        "ali-028",
+        "ali-098"
+      ],
+      "theme": "alimentation",
+      "frequency_rank": 295
+    },
+    {
+      "id": "ali-048",
+      "fr": "cuisiner",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "cuisiné",
+      "en": [
+        "to cook"
+      ],
+      "ru": [
+        "готовить (еду)"
+      ],
+      "example_fr": "Mon mari cuisine beaucoup mieux que moi.",
+      "example_en": "My husband cooks much better than I do.",
+      "example_ru": "Мой муж готовит гораздо лучше меня.",
+      "note": "Synonym: faire la cuisine.",
+      "related": [
+        "ali-031",
+        "ali-032",
+        "ali-001"
+      ],
+      "theme": "alimentation",
+      "frequency_rank": 3198
+    },
+    {
+      "id": "ali-049",
+      "fr": "préparer",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "préparé",
+      "en": [
+        "to prepare",
+        "to make (a meal)"
+      ],
+      "ru": [
+        "готовить",
+        "приготавливать"
+      ],
+      "example_fr": "Je prépare le dîner pendant que tu mets la table.",
+      "example_en": "I'll make dinner while you set the table.",
+      "example_ru": "Я приготовлю ужин, пока ты накрываешь на стол.",
+      "note": "préparer un examen = to study for an exam.",
+      "theme": "alimentation",
+      "frequency_rank": 484
+    },
+    {
+      "id": "ali-050",
+      "fr": "cuire",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "cuit",
+      "irregular": {
+        "present": "je cuis, nous cuisons, ils cuisent",
+        "futur_stem": "cuir-",
+        "subj_stem": "cuis-"
+      },
+      "en": [
+        "to cook (food)",
+        "to bake"
+      ],
+      "ru": [
+        "вариться",
+        "печься",
+        "готовиться"
+      ],
+      "example_fr": "Laissez cuire vingt minutes à feu doux.",
+      "example_en": "Leave to cook for twenty minutes on a low heat.",
+      "example_ru": "Готовьте двадцать минут на слабом огне.",
+      "note": "The food cuit; the cook fait cuire: je fais cuire les pâtes.",
+      "related": [
+        "ali-079"
+      ],
+      "theme": "alimentation",
+      "frequency_rank": 2724
+    },
+    {
+      "id": "ali-051",
+      "fr": "couper",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "coupé",
+      "en": [
+        "to cut"
+      ],
+      "ru": [
+        "резать"
+      ],
+      "example_fr": "Coupe le pain en tranches, s'il te plaît.",
+      "example_en": "Cut the bread into slices, please.",
+      "example_ru": "Нарежь, пожалуйста, хлеб ломтиками.",
+      "note": "se couper = to cut oneself; couper l'eau = to turn off the water.",
+      "theme": "alimentation",
+      "frequency_rank": 530
+    },
+    {
+      "id": "ali-052",
+      "fr": "éplucher",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "épluché",
+      "en": [
+        "to peel"
+      ],
+      "ru": [
+        "чистить (овощи)"
+      ],
+      "example_fr": "Je déteste éplucher les pommes de terre.",
+      "example_en": "I hate peeling potatoes.",
+      "example_ru": "Ненавижу чистить картошку.",
+      "theme": "alimentation",
+      "frequency_rank": 5975
+    },
+    {
+      "id": "ali-053",
+      "fr": "mélanger",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "mélangé",
+      "irregular": {
+        "present": "je mélange, nous mélangeons, ils mélangent"
+      },
+      "en": [
+        "to mix",
+        "to stir"
+      ],
+      "ru": [
+        "смешивать",
+        "мешать"
+      ],
+      "example_fr": "Mélangez la farine et les œufs.",
+      "example_en": "Mix the flour and the eggs.",
+      "example_ru": "Смешайте муку с яйцами.",
+      "note": "Also 'to mix up': je mélange toujours leurs prénoms.",
+      "theme": "alimentation",
+      "frequency_rank": 2972
+    },
+    {
+      "id": "ali-054",
+      "fr": "ajouter",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "ajouté",
+      "pattern": "ajouter qqch à qqch",
+      "en": [
+        "to add"
+      ],
+      "ru": [
+        "добавлять"
+      ],
+      "example_fr": "Ajoutez une pincée de sel à la sauce.",
+      "example_en": "Add a pinch of salt to the sauce.",
+      "example_ru": "Добавьте в соус щепотку соли.",
+      "theme": "alimentation",
+      "frequency_rank": 582
+    },
+    {
+      "id": "ali-055",
+      "fr": "verser",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "versé",
+      "en": [
+        "to pour",
+        "to pay (money)"
+      ],
+      "ru": [
+        "наливать",
+        "выплачивать"
+      ],
+      "example_fr": "Versez le lait doucement sur le mélange.",
+      "example_en": "Pour the milk slowly over the mixture.",
+      "example_ru": "Медленно влейте молоко в смесь.",
+      "note": "Also to pay a sum: verser un salaire / un acompte.",
+      "theme": "alimentation",
+      "frequency_rank": 1576
+    },
+    {
+      "id": "ali-056",
+      "fr": "goûter",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "goûté",
+      "pattern": "goûter qqch / goûter à qqch",
+      "en": [
+        "to taste",
+        "to try (food)"
+      ],
+      "ru": [
+        "пробовать (на вкус)"
+      ],
+      "example_fr": "Goûte la sauce et dis-moi s'il manque du sel.",
+      "example_en": "Taste the sauce and tell me if it needs salt.",
+      "example_ru": "Попробуй соус и скажи, хватает ли соли.",
+      "note": "Also: to have an afternoon snack (les enfants goûtent à 16 h).",
+      "related": [
+        "ali-042"
+      ],
+      "theme": "alimentation",
+      "frequency_rank": 1619
+    },
+    {
+      "id": "ali-057",
+      "fr": "servir",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "servi",
+      "irregular": {
+        "present": "je sers, nous servons, ils servent",
+        "futur_stem": "servir-",
+        "subj_stem": "serv-"
+      },
+      "en": [
+        "to serve"
+      ],
+      "ru": [
+        "подавать",
+        "обслуживать"
+      ],
+      "example_fr": "Servez le gâteau bien froid.",
+      "example_en": "Serve the cake well chilled.",
+      "example_ru": "Подавайте торт хорошо охлаждённым.",
+      "note": "se servir = to help oneself; servir à = to be used for: ça sert à quoi ?",
+      "theme": "alimentation",
+      "frequency_rank": 302
+    },
+    {
+      "id": "ali-058",
+      "fr": "réchauffer",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "réchauffé",
+      "en": [
+        "to heat up",
+        "to warm up"
+      ],
+      "ru": [
+        "разогревать"
+      ],
+      "example_fr": "Je réchauffe les restes au micro-ondes.",
+      "example_en": "I'm heating up the leftovers in the microwave.",
+      "example_ru": "Я разогреваю остатки в микроволновке.",
+      "note": "le réchauffement climatique = global warming.",
+      "theme": "alimentation",
+      "frequency_rank": 2902
+    },
+    {
+      "id": "ali-059",
+      "fr": "griller",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "grillé",
+      "en": [
+        "to grill",
+        "to toast"
+      ],
+      "ru": [
+        "жарить на гриле",
+        "поджаривать"
+      ],
+      "example_fr": "On fait griller des saucisses dans le jardin.",
+      "example_en": "We're grilling sausages in the garden.",
+      "example_ru": "Мы жарим сосиски в саду.",
+      "note": "du pain grillé = toast. Informal: griller un feu rouge = to run a red light.",
+      "theme": "alimentation",
+      "frequency_rank": 3663
+    },
+    {
+      "id": "ali-060",
+      "fr": "bouillir",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "bouilli",
+      "irregular": {
+        "present": "je bous, nous bouillons, ils bouillent",
+        "futur_stem": "bouillir-",
+        "subj_stem": "bouill-"
+      },
+      "en": [
+        "to boil"
+      ],
+      "ru": [
+        "кипеть",
+        "кипятить"
+      ],
+      "example_fr": "Attends que l'eau bouille pour mettre les pâtes.",
+      "example_en": "Wait until the water boils before putting the pasta in.",
+      "example_ru": "Подожди, пока вода закипит, и тогда клади макароны.",
+      "note": "faire bouillir de l'eau = to boil water.",
+      "theme": "alimentation",
+      "frequency_rank": 4283
+    },
+    {
+      "id": "ali-061",
+      "fr": "avaler",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "avalé",
+      "en": [
+        "to swallow"
+      ],
+      "ru": [
+        "глотать"
+      ],
+      "example_fr": "Il a avalé son sandwich en deux minutes.",
+      "example_en": "He wolfed down his sandwich in two minutes.",
+      "example_ru": "Он проглотил бутерброд за две минуты.",
+      "theme": "alimentation",
+      "frequency_rank": 1358
+    },
+    {
+      "id": "ali-062",
+      "fr": "grignoter",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "grignoté",
+      "en": [
+        "to snack",
+        "to nibble"
+      ],
+      "ru": [
+        "перекусывать",
+        "грызть"
+      ],
+      "example_fr": "J'essaie de ne pas grignoter entre les repas.",
+      "example_en": "I try not to snack between meals.",
+      "example_ru": "Я стараюсь не перекусывать между приёмами пищи.",
+      "theme": "alimentation",
+      "frequency_rank": 5578
+    },
+    {
+      "id": "ali-063",
+      "fr": "digérer",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "digéré",
+      "irregular": {
+        "present": "je digère, nous digérons, ils digèrent",
+        "futur_stem": "digérer- / digèrer-"
+      },
+      "en": [
+        "to digest"
+      ],
+      "ru": [
+        "переваривать"
+      ],
+      "example_fr": "Je digère mal les plats trop gras.",
+      "example_en": "I don't digest very fatty food well.",
+      "example_ru": "Я плохо перевариваю слишком жирную пищу.",
+      "note": "Figurative: to get over / accept something (j'ai du mal à digérer cette nouvelle).",
+      "theme": "alimentation",
+      "frequency_rank": 5246
+    },
+    {
+      "id": "ali-064",
+      "fr": "nourrir",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "nourri",
+      "en": [
+        "to feed"
+      ],
+      "ru": [
+        "кормить"
+      ],
+      "example_fr": "Qui va nourrir le chat pendant les vacances ?",
+      "example_en": "Who's going to feed the cat during the holidays?",
+      "example_ru": "Кто будет кормить кота во время отпуска?",
+      "note": "se nourrir de = to live on / eat.",
+      "related": [
+        "ali-041"
+      ],
+      "theme": "alimentation",
+      "frequency_rank": 1219
+    },
+    {
+      "id": "ali-065",
+      "fr": "se régaler",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "être",
+      "past_participle": "régalé",
+      "en": [
+        "to enjoy one's meal",
+        "to have a great time"
+      ],
+      "ru": [
+        "наслаждаться (едой)",
+        "лакомиться"
+      ],
+      "example_fr": "Merci pour ce dîner, on s'est régalés !",
+      "example_en": "Thanks for dinner, it was delicious!",
+      "example_ru": "Спасибо за ужин, было очень вкусно!",
+      "note": "Very common way to compliment a meal.",
+      "theme": "alimentation",
+      "frequency_rank": 4539
+    },
+    {
+      "id": "ali-066",
+      "fr": "conserver",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "conservé",
+      "en": [
+        "to keep",
+        "to store",
+        "to preserve"
+      ],
+      "ru": [
+        "хранить",
+        "сохранять"
+      ],
+      "example_fr": "À conserver au réfrigérateur après ouverture.",
+      "example_en": "Keep refrigerated after opening.",
+      "example_ru": "После вскрытия хранить в холодильнике.",
+      "note": "les conserves = tinned food. Not 'to conserve' energy (= économiser).",
+      "theme": "alimentation",
+      "frequency_rank": 1825
+    },
+    {
+      "id": "ali-067",
+      "fr": "décongeler",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "décongelé",
+      "irregular": {
+        "present": "je décongèle, nous décongelons, ils décongèlent",
+        "futur_stem": "décongèler-"
+      },
+      "en": [
+        "to defrost",
+        "to thaw"
+      ],
+      "ru": [
+        "размораживать"
+      ],
+      "example_fr": "Sors le poisson du congélateur pour le faire décongeler.",
+      "example_en": "Take the fish out of the freezer to defrost it.",
+      "example_ru": "Достань рыбу из морозилки, чтобы она разморозилась.",
+      "related": [
+        "ali-080"
+      ],
+      "theme": "alimentation",
+      "frequency_rank": 22022
+    },
+    {
+      "id": "ali-068",
+      "fr": "réserver",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "réservé",
+      "en": [
+        "to book",
+        "to reserve"
+      ],
+      "ru": [
+        "бронировать",
+        "заказывать"
+      ],
+      "example_fr": "J'ai réservé une table pour quatre à vingt heures.",
+      "example_en": "I've booked a table for four at 8 p.m.",
+      "example_ru": "Я забронировал столик на четверых на восемь вечера.",
+      "related": [
+        "ach-097"
+      ],
+      "theme": "alimentation",
+      "frequency_rank": 1624
+    },
+    {
+      "id": "ali-069",
+      "fr": "renverser",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "renversé",
+      "en": [
+        "to spill",
+        "to knock over"
+      ],
+      "ru": [
+        "проливать",
+        "опрокидывать"
+      ],
+      "example_fr": "Le petit a renversé son verre de jus sur la nappe.",
+      "example_en": "The little one spilled his glass of juice on the tablecloth.",
+      "example_ru": "Малыш опрокинул стакан сока на скатерть.",
+      "note": "se faire renverser par une voiture = to be knocked down by a car.",
+      "theme": "alimentation",
+      "frequency_rank": 1970
+    },
+    {
+      "id": "ali-070",
+      "fr": "trinquer",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "trinqué",
+      "en": [
+        "to clink glasses",
+        "to drink a toast"
+      ],
+      "ru": [
+        "чокаться"
+      ],
+      "example_fr": "Trinquons à la santé des jeunes mariés !",
+      "example_en": "Let's drink to the health of the newlyweds!",
+      "example_ru": "Выпьем за здоровье молодожёнов!",
+      "note": "Toast word: Santé ! / À la vôtre !",
+      "theme": "alimentation",
+      "frequency_rank": 4267
+    },
+    {
+      "id": "ali-071",
+      "fr": "délicieux",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "délicieuse",
+      "en": [
+        "delicious"
+      ],
+      "ru": [
+        "вкусный",
+        "восхитительный"
+      ],
+      "example_fr": "Ta tarte est délicieuse, tu me donnes la recette ?",
+      "example_en": "Your tart is delicious, will you give me the recipe?",
+      "example_ru": "Твой пирог восхитительный, дашь рецепт?",
+      "theme": "alimentation",
+      "frequency_rank": 2119
+    },
+    {
+      "id": "ali-072",
+      "fr": "sucré",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "sucrée",
+      "en": [
+        "sweet",
+        "sweetened"
+      ],
+      "ru": [
+        "сладкий"
+      ],
+      "example_fr": "Je préfère le salé au sucré.",
+      "example_en": "I prefer savoury things to sweet ones.",
+      "example_ru": "Я предпочитаю солёное сладкому.",
+      "related": [
+        "ali-019"
+      ],
+      "theme": "alimentation",
+      "frequency_rank": 5890
+    },
+    {
+      "id": "ali-073",
+      "fr": "salé",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "salée",
+      "en": [
+        "salty",
+        "savoury"
+      ],
+      "ru": [
+        "солёный"
+      ],
+      "example_fr": "La soupe est beaucoup trop salée.",
+      "example_en": "The soup is far too salty.",
+      "example_ru": "Суп слишком пересолен.",
+      "note": "Informal: l'addition est salée = the bill is steep.",
+      "related": [
+        "ali-020"
+      ],
+      "theme": "alimentation",
+      "frequency_rank": 5213
+    },
+    {
+      "id": "ali-074",
+      "fr": "épicé",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "épicée",
+      "en": [
+        "spicy",
+        "hot"
+      ],
+      "ru": [
+        "острый",
+        "пряный"
+      ],
+      "example_fr": "Attention, ce plat est très épicé.",
+      "example_en": "Careful, this dish is very spicy.",
+      "example_ru": "Осторожно, это блюдо очень острое.",
+      "note": "Also: relevé, piquant.",
+      "theme": "alimentation",
+      "frequency_rank": 14203
+    },
+    {
+      "id": "ali-075",
+      "fr": "amer",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "amère",
+      "en": [
+        "bitter"
+      ],
+      "ru": [
+        "горький"
+      ],
+      "example_fr": "Ce café est trop amer pour moi.",
+      "example_en": "This coffee is too bitter for me.",
+      "example_ru": "Этот кофе для меня слишком горький.",
+      "note": "Pronounced [amɛʁ], the r is sounded.",
+      "theme": "alimentation",
+      "frequency_rank": 2728
+    },
+    {
+      "id": "ali-076",
+      "fr": "acide",
+      "pos": "adj",
+      "level": "B1",
+      "en": [
+        "sour",
+        "acidic"
+      ],
+      "ru": [
+        "кислый"
+      ],
+      "example_fr": "Ces pommes vertes sont un peu acides.",
+      "example_en": "These green apples are a bit sour.",
+      "example_ru": "Эти зелёные яблоки кисловатые.",
+      "theme": "alimentation",
+      "frequency_rank": 6541
+    },
+    {
+      "id": "ali-077",
+      "fr": "frais",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "fraîche",
+      "en": [
+        "fresh",
+        "cool"
+      ],
+      "ru": [
+        "свежий",
+        "прохладный"
+      ],
+      "example_fr": "Le poissonnier vend du poisson très frais.",
+      "example_en": "The fishmonger sells very fresh fish.",
+      "example_ru": "Рыбный магазин продаёт очень свежую рыбу.",
+      "note": "Also cool weather: il fait frais. Noun les frais = costs.",
+      "theme": "alimentation",
+      "frequency_rank": 932
+    },
+    {
+      "id": "ali-078",
+      "fr": "cru",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "crue",
+      "en": [
+        "raw"
+      ],
+      "ru": [
+        "сырой"
+      ],
+      "example_fr": "Les enfants adorent les carottes crues.",
+      "example_en": "The children love raw carrots.",
+      "example_ru": "Дети обожают сырую морковку.",
+      "note": "Also the past participle of croire (to believe).",
+      "theme": "alimentation",
+      "frequency_rank": 4306
+    },
+    {
+      "id": "ali-079",
+      "fr": "cuit",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "cuite",
+      "en": [
+        "cooked",
+        "done"
+      ],
+      "ru": [
+        "приготовленный",
+        "сваренный"
+      ],
+      "example_fr": "La viande est bien cuite, comme vous l'avez demandé.",
+      "example_en": "The meat is well done, as you asked.",
+      "example_ru": "Мясо хорошо прожарено, как вы просили.",
+      "note": "Steak: bleu, saignant, à point, bien cuit.",
+      "related": [
+        "ali-050"
+      ],
+      "theme": "alimentation",
+      "frequency_rank": 3996
+    },
+    {
+      "id": "ali-080",
+      "fr": "surgelé",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "surgelée",
+      "en": [
+        "frozen"
+      ],
+      "ru": [
+        "замороженный"
+      ],
+      "example_fr": "En semaine, j'utilise souvent des légumes surgelés.",
+      "example_en": "During the week I often use frozen vegetables.",
+      "example_ru": "В будни я часто использую замороженные овощи.",
+      "note": "Also a noun: les surgelés = frozen food.",
+      "related": [
+        "ali-067"
+      ],
+      "theme": "alimentation",
+      "frequency_rank": 19903
+    },
+    {
+      "id": "ali-081",
+      "fr": "bio",
+      "pos": "adj",
+      "level": "B1",
+      "en": [
+        "organic"
+      ],
+      "ru": [
+        "органический",
+        "эко"
+      ],
+      "example_fr": "On achète des œufs bio au marché.",
+      "example_en": "We buy organic eggs at the market.",
+      "example_ru": "На рынке мы покупаем органические яйца.",
+      "note": "Invariable: des produits bio. Short for biologique.",
+      "theme": "alimentation",
+      "frequency_rank": 12079
+    },
+    {
+      "id": "ali-082",
+      "fr": "végétarien",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "végétarienne",
+      "en": [
+        "vegetarian"
+      ],
+      "ru": [
+        "вегетарианский"
+      ],
+      "example_fr": "Il y a toujours un plat végétarien à la cantine.",
+      "example_en": "There's always a vegetarian dish at the canteen.",
+      "example_ru": "В столовой всегда есть вегетарианское блюдо.",
+      "note": "Vegan = végan / végétalien.",
+      "theme": "alimentation",
+      "frequency_rank": 9502
+    },
+    {
+      "id": "ali-083",
+      "fr": "copieux",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "copieuse",
+      "en": [
+        "hearty",
+        "generous (portion)"
+      ],
+      "ru": [
+        "обильный",
+        "сытный"
+      ],
+      "example_fr": "Le petit-déjeuner de l'hôtel était très copieux.",
+      "example_en": "The hotel breakfast was very generous.",
+      "example_ru": "Завтрак в гостинице был очень обильным.",
+      "theme": "alimentation",
+      "frequency_rank": 15293
+    },
+    {
+      "id": "ali-084",
+      "fr": "léger",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "légère",
+      "en": [
+        "light"
+      ],
+      "ru": [
+        "лёгкий"
+      ],
+      "example_fr": "Ce soir, je vais manger quelque chose de léger.",
+      "example_en": "Tonight I'll have something light.",
+      "example_ru": "Сегодня вечером я съем что-нибудь лёгкое.",
+      "theme": "alimentation",
+      "frequency_rank": 783
+    },
+    {
+      "id": "ali-085",
+      "fr": "gras",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "grasse",
+      "en": [
+        "fatty",
+        "greasy"
+      ],
+      "ru": [
+        "жирный"
+      ],
+      "example_fr": "Évitez les aliments trop gras et trop sucrés.",
+      "example_en": "Avoid food that is too fatty or too sugary.",
+      "example_ru": "Избегайте слишком жирной и сладкой пищи.",
+      "note": "la matière grasse = fat content; faire la grasse matinée = to sleep in.",
+      "theme": "alimentation",
+      "frequency_rank": 1978
+    },
+    {
+      "id": "ali-086",
+      "fr": "allergique",
+      "pos": "adj",
+      "level": "B1",
+      "en": [
+        "allergic"
+      ],
+      "ru": [
+        "аллергический",
+        "страдающий аллергией"
+      ],
+      "example_fr": "Je suis allergique aux arachides.",
+      "example_en": "I'm allergic to peanuts.",
+      "example_ru": "У меня аллергия на арахис.",
+      "note": "allergique à + noun.",
+      "theme": "alimentation",
+      "frequency_rank": 7353
+    },
+    {
+      "id": "ali-087",
+      "fr": "affamé",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "affamée",
+      "en": [
+        "starving",
+        "famished"
+      ],
+      "ru": [
+        "голодный",
+        "изголодавшийся"
+      ],
+      "example_fr": "Après la randonnée, nous étions affamés.",
+      "example_en": "After the hike we were starving.",
+      "example_ru": "После похода мы были страшно голодны.",
+      "related": [
+        "ali-097"
+      ],
+      "theme": "alimentation",
+      "frequency_rank": 6213
+    },
+    {
+      "id": "ali-088",
+      "fr": "mûr",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "mûre",
+      "en": [
+        "ripe",
+        "mature"
+      ],
+      "ru": [
+        "спелый",
+        "зрелый"
+      ],
+      "example_fr": "Ces bananes ne sont pas encore mûres.",
+      "example_en": "These bananas aren't ripe yet.",
+      "example_ru": "Эти бананы ещё не спелые.",
+      "note": "Also of a person: mature. Without accent: un mur = a wall.",
+      "theme": "alimentation",
+      "frequency_rank": 3452
+    },
+    {
+      "id": "ali-089",
+      "fr": "sur place",
+      "pos": "adv",
+      "level": "B1",
+      "en": [
+        "on the spot",
+        "to eat in",
+        "on site"
+      ],
+      "ru": [
+        "на месте"
+      ],
+      "example_fr": "C'est pour manger sur place ou à emporter ?",
+      "example_en": "Is that to eat in or to take away?",
+      "example_ru": "Вы будете есть здесь или с собой?",
+      "theme": "alimentation",
+      "frequency_rank": null
+    },
+    {
+      "id": "ali-090",
+      "fr": "à emporter",
+      "pos": "adv",
+      "level": "B1",
+      "en": [
+        "to take away",
+        "to go"
+      ],
+      "ru": [
+        "на вынос",
+        "с собой"
+      ],
+      "example_fr": "Deux cafés à emporter, s'il vous plaît.",
+      "example_en": "Two coffees to go, please.",
+      "example_ru": "Два кофе с собой, пожалуйста.",
+      "theme": "alimentation",
+      "frequency_rank": null
+    },
+    {
+      "id": "ali-091",
+      "fr": "à volonté",
+      "pos": "adv",
+      "level": "B1",
+      "en": [
+        "as much as you like",
+        "unlimited"
+      ],
+      "ru": [
+        "сколько угодно",
+        "без ограничений"
+      ],
+      "example_fr": "Dans ce restaurant, les frites sont à volonté.",
+      "example_en": "In this restaurant you get as many chips as you like.",
+      "example_ru": "В этом ресторане картошка фри без ограничений.",
+      "theme": "alimentation",
+      "frequency_rank": null
+    },
+    {
+      "id": "ali-092",
+      "fr": "à point",
+      "pos": "adv",
+      "level": "B1",
+      "en": [
+        "medium (steak)",
+        "just right"
+      ],
+      "ru": [
+        "средней прожарки",
+        "в самый раз"
+      ],
+      "example_fr": "Je voudrais mon steak à point, s'il vous plaît.",
+      "example_en": "I'd like my steak medium, please.",
+      "example_ru": "Мне стейк средней прожарки, пожалуйста.",
+      "note": "Also figurative: arriver à point = to arrive just at the right time.",
+      "theme": "alimentation",
+      "frequency_rank": null
+    },
+    {
+      "id": "ali-093",
+      "fr": "à jeun",
+      "pos": "adv",
+      "level": "B2",
+      "en": [
+        "on an empty stomach",
+        "fasting"
+      ],
+      "ru": [
+        "натощак"
+      ],
+      "example_fr": "Pour la prise de sang, il faut venir à jeun.",
+      "example_en": "For the blood test you need to come without having eaten.",
+      "example_ru": "На анализ крови нужно прийти натощак.",
+      "theme": "alimentation",
+      "frequency_rank": null
+    },
+    {
+      "id": "ali-094",
+      "fr": "puis",
+      "pos": "connector",
+      "level": "B1",
+      "category": "temps",
+      "en": [
+        "then",
+        "next"
+      ],
+      "ru": [
+        "потом",
+        "затем"
+      ],
+      "example_fr": "Faites fondre le beurre, puis ajoutez la farine.",
+      "example_en": "Melt the butter, then add the flour.",
+      "example_ru": "Растопите масло, затем добавьте муку.",
+      "note": "Very common in recipes and instructions; close to 'ensuite'.",
+      "theme": "alimentation",
+      "frequency_rank": 175
+    },
+    {
+      "id": "ali-095",
+      "fr": "en plus",
+      "pos": "connector",
+      "level": "B1",
+      "category": "addition",
+      "en": [
+        "what's more",
+        "on top of that",
+        "besides"
+      ],
+      "ru": [
+        "к тому же",
+        "вдобавок"
+      ],
+      "example_fr": "Ce restaurant est bon et, en plus, il n'est pas cher.",
+      "example_en": "This restaurant is good and, what's more, it isn't expensive.",
+      "example_ru": "Этот ресторан хороший, к тому же недорогой.",
+      "note": "Spoken; in writing prefer de plus / en outre.",
+      "related": [
+        "ent-095"
+      ],
+      "theme": "alimentation",
+      "frequency_rank": null
+    },
+    {
+      "id": "ali-096",
+      "fr": "c'est pourquoi",
+      "pos": "connector",
+      "level": "B1",
+      "category": "conséquence",
+      "en": [
+        "that's why",
+        "which is why"
+      ],
+      "ru": [
+        "вот почему",
+        "поэтому"
+      ],
+      "example_fr": "Je suis allergique au lait, c'est pourquoi je bois du café noir.",
+      "example_en": "I'm allergic to milk, which is why I drink black coffee.",
+      "example_ru": "У меня аллергия на молоко, поэтому я пью чёрный кофе.",
+      "theme": "alimentation",
+      "frequency_rank": null
+    },
+    {
+      "id": "ali-097",
+      "fr": "avoir faim",
+      "pos": "expression",
+      "level": "B1",
+      "en": [
+        "to be hungry"
+      ],
+      "ru": [
+        "хотеть есть",
+        "быть голодным"
+      ],
+      "example_fr": "Tu as faim ? Je peux te faire un sandwich.",
+      "example_en": "Are you hungry? I can make you a sandwich.",
+      "example_ru": "Ты голоден? Могу сделать тебе бутерброд.",
+      "note": "avoir + noun, not 'être faim'. Very hungry = avoir très faim.",
+      "related": [
+        "ali-087"
+      ],
+      "theme": "alimentation",
+      "frequency_rank": null
+    },
+    {
+      "id": "ali-098",
+      "fr": "avoir soif",
+      "pos": "expression",
+      "level": "B1",
+      "en": [
+        "to be thirsty"
+      ],
+      "ru": [
+        "хотеть пить"
+      ],
+      "example_fr": "J'ai soif, il reste de l'eau ?",
+      "example_en": "I'm thirsty, is there any water left?",
+      "example_ru": "Хочу пить, вода ещё осталась?",
+      "related": [
+        "ali-047",
+        "ali-028"
+      ],
+      "theme": "alimentation",
+      "frequency_rank": null
+    },
+    {
+      "id": "ali-099",
+      "fr": "bon appétit",
+      "pos": "expression",
+      "level": "B1",
+      "en": [
+        "enjoy your meal"
+      ],
+      "ru": [
+        "приятного аппетита"
+      ],
+      "example_fr": "Le repas est servi, bon appétit à tous !",
+      "example_en": "The meal is served, enjoy your meal, everyone!",
+      "example_ru": "Еда на столе, всем приятного аппетита!",
+      "theme": "alimentation",
+      "frequency_rank": null
+    },
+    {
+      "id": "ali-100",
+      "fr": "mettre l'eau à la bouche",
+      "pos": "expression",
+      "level": "B2",
+      "en": [
+        "to make one's mouth water"
+      ],
+      "ru": [
+        "вызывать слюнки",
+        "дразнить аппетит"
+      ],
+      "example_fr": "Cette odeur de pain chaud me met l'eau à la bouche.",
+      "example_en": "That smell of warm bread makes my mouth water.",
+      "example_ru": "От запаха тёплого хлеба у меня текут слюнки.",
+      "note": "Figurative too: to make something sound tempting.",
+      "theme": "alimentation",
+      "frequency_rank": null
+    }
+  ]
+}

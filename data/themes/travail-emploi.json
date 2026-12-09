@@ -1,0 +1,2251 @@
+{
+  "theme": "travail-emploi",
+  "theme_en": "Work & jobs",
+  "theme_ru": "Работа и занятость",
+  "level": "B1",
+  "version": 1,
+  "words": [
+    {
+      "id": "tr-001",
+      "fr": "travail",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "plural": "travaux",
+      "en": [
+        "work",
+        "job"
+      ],
+      "ru": [
+        "работа",
+        "труд"
+      ],
+      "example_fr": "Je mets quarante minutes pour aller au travail.",
+      "example_en": "It takes me forty minutes to get to work.",
+      "example_ru": "Дорога на работу занимает у меня сорок минут.",
+      "note": "Plural 'les travaux' usually means building work, not 'jobs'.",
+      "theme": "travail-emploi",
+      "frequency_rank": 276
+    },
+    {
+      "id": "tr-002",
+      "fr": "emploi",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "job",
+        "employment"
+      ],
+      "ru": [
+        "работа",
+        "занятость",
+        "должность"
+      ],
+      "example_fr": "Elle a trouvé un emploi dans une banque.",
+      "example_en": "She found a job in a bank.",
+      "example_ru": "Она нашла работу в банке.",
+      "note": "Pôle emploi / France Travail = the public employment agency.",
+      "theme": "travail-emploi",
+      "frequency_rank": 2051
+    },
+    {
+      "id": "tr-003",
+      "fr": "poste",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "position",
+        "post",
+        "job"
+      ],
+      "ru": [
+        "должность",
+        "пост"
+      ],
+      "example_fr": "Le poste de comptable est encore vacant.",
+      "example_en": "The accountant's position is still vacant.",
+      "example_ru": "Должность бухгалтера всё ещё вакантна.",
+      "note": "Masculine = job; feminine 'la poste' = the post office.",
+      "theme": "travail-emploi",
+      "frequency_rank": 845
+    },
+    {
+      "id": "tr-004",
+      "fr": "métier",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "trade",
+        "profession",
+        "occupation"
+      ],
+      "ru": [
+        "профессия",
+        "ремесло"
+      ],
+      "example_fr": "Infirmier, c'est un métier difficile mais utile.",
+      "example_en": "Being a nurse is a hard but useful job.",
+      "example_ru": "Медбрат — трудная, но полезная профессия.",
+      "note": "Quel est votre métier ? = What do you do for a living?",
+      "theme": "travail-emploi",
+      "frequency_rank": 1036
+    },
+    {
+      "id": "tr-005",
+      "fr": "profession",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "profession",
+        "occupation"
+      ],
+      "ru": [
+        "профессия",
+        "род занятий"
+      ],
+      "example_fr": "Indiquez votre nom et votre profession sur le formulaire.",
+      "example_en": "Give your name and occupation on the form.",
+      "example_ru": "Укажите в анкете своё имя и род занятий.",
+      "note": "More formal than 'métier'; used on forms.",
+      "theme": "travail-emploi",
+      "frequency_rank": 3796
+    },
+    {
+      "id": "tr-006",
+      "fr": "entreprise",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "company",
+        "business",
+        "firm"
+      ],
+      "ru": [
+        "компания",
+        "предприятие"
+      ],
+      "example_fr": "Il travaille dans une petite entreprise de transport.",
+      "example_en": "He works for a small transport company.",
+      "example_ru": "Он работает в небольшой транспортной компании.",
+      "note": "Not 'enterprise' in the sense of initiative (= l'esprit d'entreprise).",
+      "theme": "travail-emploi",
+      "frequency_rank": 1900
+    },
+    {
+      "id": "tr-007",
+      "fr": "bureau",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "plural": "bureaux",
+      "en": [
+        "office",
+        "desk"
+      ],
+      "ru": [
+        "офис",
+        "кабинет",
+        "письменный стол"
+      ],
+      "example_fr": "Je suis au bureau jusqu'à dix-huit heures.",
+      "example_en": "I'm at the office until 6 p.m.",
+      "example_ru": "Я в офисе до шести вечера.",
+      "theme": "travail-emploi",
+      "frequency_rank": 497
+    },
+    {
+      "id": "tr-008",
+      "fr": "collègue",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "feminine": "la collègue",
+      "en": [
+        "colleague",
+        "co-worker"
+      ],
+      "ru": [
+        "коллега"
+      ],
+      "example_fr": "Je déjeune souvent avec mes collègues.",
+      "example_en": "I often have lunch with my colleagues.",
+      "example_ru": "Я часто обедаю с коллегами.",
+      "theme": "travail-emploi",
+      "frequency_rank": 1814
+    },
+    {
+      "id": "tr-009",
+      "fr": "patron",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "feminine": "la patronne",
+      "en": [
+        "boss",
+        "owner"
+      ],
+      "ru": [
+        "начальник",
+        "хозяин"
+      ],
+      "example_fr": "Mon patron m'a accordé une journée de congé.",
+      "example_en": "My boss gave me a day off.",
+      "example_ru": "Начальник дал мне выходной.",
+      "note": "Slightly informal. False friend: not 'patron' (= sponsor, mécène).",
+      "theme": "travail-emploi",
+      "frequency_rank": 564
+    },
+    {
+      "id": "tr-010",
+      "fr": "chef",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "feminine": "la cheffe",
+      "en": [
+        "boss",
+        "head",
+        "chef"
+      ],
+      "ru": [
+        "руководитель",
+        "шеф"
+      ],
+      "example_fr": "La cheffe de projet organise une réunion lundi.",
+      "example_en": "The project manager is holding a meeting on Monday.",
+      "example_ru": "Руководитель проекта проводит совещание в понедельник.",
+      "note": "chef de projet = project manager; chef d'entreprise = business owner. 'La cheffe' is the modern feminine; 'la chef' is also used.",
+      "theme": "travail-emploi",
+      "frequency_rank": 406
+    },
+    {
+      "id": "tr-011",
+      "fr": "employé",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "feminine": "l'employée",
+      "en": [
+        "employee",
+        "clerk"
+      ],
+      "ru": [
+        "служащий",
+        "сотрудник"
+      ],
+      "example_fr": "L'entreprise compte une centaine d'employés.",
+      "example_en": "The company has about a hundred employees.",
+      "example_ru": "В компании около сотни сотрудников.",
+      "theme": "travail-emploi",
+      "frequency_rank": 2149
+    },
+    {
+      "id": "tr-012",
+      "fr": "salarié",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "feminine": "la salariée",
+      "en": [
+        "employee",
+        "wage earner"
+      ],
+      "ru": [
+        "наёмный работник"
+      ],
+      "example_fr": "Les salariés ont droit à cinq semaines de congés payés.",
+      "example_en": "Employees are entitled to five weeks of paid holiday.",
+      "example_ru": "Наёмные работники имеют право на пять недель оплачиваемого отпуска.",
+      "note": "Legal/administrative term for anyone on a work contract.",
+      "related": [
+        "ent-022"
+      ],
+      "theme": "travail-emploi",
+      "frequency_rank": 18438
+    },
+    {
+      "id": "tr-013",
+      "fr": "salaire",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "salary",
+        "wages",
+        "pay"
+      ],
+      "ru": [
+        "зарплата"
+      ],
+      "example_fr": "Le salaire est versé à la fin du mois.",
+      "example_en": "The salary is paid at the end of the month.",
+      "example_ru": "Зарплату выплачивают в конце месяца.",
+      "note": "salaire brut / net = gross / net pay.",
+      "related": [
+        "tr-045",
+        "tr-037"
+      ],
+      "theme": "travail-emploi",
+      "frequency_rank": 2877
+    },
+    {
+      "id": "tr-014",
+      "fr": "contrat",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "contract"
+      ],
+      "ru": [
+        "договор",
+        "контракт"
+      ],
+      "example_fr": "Mon contrat se termine en juin.",
+      "example_en": "My contract ends in June.",
+      "example_ru": "Мой контракт заканчивается в июне.",
+      "theme": "travail-emploi",
+      "frequency_rank": 1863
+    },
+    {
+      "id": "tr-015",
+      "fr": "CDI",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "plural": "CDI (invariable)",
+      "en": [
+        "permanent contract"
+      ],
+      "ru": [
+        "бессрочный трудовой договор"
+      ],
+      "example_fr": "Après deux ans en CDD, elle a enfin obtenu un CDI.",
+      "example_en": "After two years on fixed-term contracts, she finally got a permanent one.",
+      "example_ru": "После двух лет срочных контрактов она наконец получила бессрочный.",
+      "note": "contrat à durée indéterminée. CDD = contrat à durée déterminée (fixed-term).",
+      "theme": "travail-emploi",
+      "frequency_rank": null
+    },
+    {
+      "id": "tr-016",
+      "fr": "stage",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "internship",
+        "work placement",
+        "course"
+      ],
+      "ru": [
+        "стажировка",
+        "практика"
+      ],
+      "example_fr": "Il fait un stage de six mois dans une agence de pub.",
+      "example_en": "He's doing a six-month internship at an ad agency.",
+      "example_ru": "Он проходит полугодовую стажировку в рекламном агентстве.",
+      "note": "False friend: a theatre stage = la scène; a stage of a process = une étape.",
+      "related": [
+        "tr-017"
+      ],
+      "theme": "travail-emploi",
+      "frequency_rank": 6235
+    },
+    {
+      "id": "tr-017",
+      "fr": "stagiaire",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "feminine": "la stagiaire",
+      "en": [
+        "intern",
+        "trainee"
+      ],
+      "ru": [
+        "стажёр",
+        "практикант"
+      ],
+      "example_fr": "Nous accueillons deux stagiaires cet été.",
+      "example_en": "We're taking on two interns this summer.",
+      "example_ru": "Этим летом к нам придут два стажёра.",
+      "related": [
+        "tr-016"
+      ],
+      "theme": "travail-emploi",
+      "frequency_rank": 11587
+    },
+    {
+      "id": "tr-018",
+      "fr": "candidature",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "application",
+        "candidacy"
+      ],
+      "ru": [
+        "заявка",
+        "кандидатура"
+      ],
+      "example_fr": "J'ai envoyé ma candidature par mail hier soir.",
+      "example_en": "I sent my application by email last night.",
+      "example_ru": "Вчера вечером я отправил резюме по почте.",
+      "note": "poser sa candidature = to apply. The person = le / la candidat(e).",
+      "related": [
+        "tr-051",
+        "tr-019",
+        "tr-020"
+      ],
+      "theme": "travail-emploi",
+      "frequency_rank": 10948
+    },
+    {
+      "id": "tr-019",
+      "fr": "CV",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "plural": "CV (invariable)",
+      "en": [
+        "CV",
+        "résumé"
+      ],
+      "ru": [
+        "резюме"
+      ],
+      "example_fr": "Mettez votre CV à jour avant de postuler.",
+      "example_en": "Update your CV before applying.",
+      "example_ru": "Обновите резюме, прежде чем откликаться на вакансию.",
+      "note": "curriculum vitae. False friend: un résumé = a summary.",
+      "related": [
+        "tr-018",
+        "tr-051",
+        "tr-020"
+      ],
+      "theme": "travail-emploi",
+      "frequency_rank": null
+    },
+    {
+      "id": "tr-020",
+      "fr": "lettre de motivation",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "plural": "lettres de motivation",
+      "en": [
+        "cover letter"
+      ],
+      "ru": [
+        "сопроводительное письмо"
+      ],
+      "example_fr": "Une bonne lettre de motivation fait souvent la différence.",
+      "example_en": "A good cover letter often makes the difference.",
+      "example_ru": "Хорошее сопроводительное письмо часто решает дело.",
+      "related": [
+        "tr-018",
+        "tr-051",
+        "tr-019"
+      ],
+      "theme": "travail-emploi",
+      "frequency_rank": null
+    },
+    {
+      "id": "tr-021",
+      "fr": "entretien",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "interview",
+        "maintenance"
+      ],
+      "ru": [
+        "собеседование",
+        "уход",
+        "обслуживание"
+      ],
+      "example_fr": "J'ai un entretien d'embauche demain à dix heures.",
+      "example_en": "I have a job interview tomorrow at ten.",
+      "example_ru": "Завтра в десять у меня собеседование.",
+      "note": "entretien d'embauche = job interview; l'entretien d'une maison = upkeep.",
+      "theme": "travail-emploi",
+      "frequency_rank": 2535
+    },
+    {
+      "id": "tr-022",
+      "fr": "recrutement",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "recruitment",
+        "hiring"
+      ],
+      "ru": [
+        "набор персонала",
+        "подбор кадров"
+      ],
+      "example_fr": "Le recrutement prend en moyenne deux mois.",
+      "example_en": "Recruitment takes two months on average.",
+      "example_ru": "Подбор персонала занимает в среднем два месяца.",
+      "related": [
+        "tr-047",
+        "tr-048"
+      ],
+      "theme": "travail-emploi",
+      "frequency_rank": 10115
+    },
+    {
+      "id": "tr-023",
+      "fr": "chômage",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "unemployment",
+        "unemployment benefit"
+      ],
+      "ru": [
+        "безработица",
+        "пособие по безработице"
+      ],
+      "example_fr": "Le chômage a baissé dans la région.",
+      "example_en": "Unemployment has fallen in the region.",
+      "example_ru": "Безработица в регионе снизилась.",
+      "note": "toucher le chômage = to receive unemployment benefit.",
+      "related": [
+        "tr-024",
+        "tr-097"
+      ],
+      "theme": "travail-emploi",
+      "frequency_rank": 4752
+    },
+    {
+      "id": "tr-024",
+      "fr": "chômeur",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "feminine": "la chômeuse",
+      "en": [
+        "unemployed person"
+      ],
+      "ru": [
+        "безработный"
+      ],
+      "example_fr": "Les chômeurs de longue durée ont besoin d'un accompagnement.",
+      "example_en": "The long-term unemployed need support.",
+      "example_ru": "Долговременным безработным нужна поддержка.",
+      "note": "More neutral today: demandeur d'emploi (jobseeker).",
+      "related": [
+        "tr-023",
+        "tr-097"
+      ],
+      "theme": "travail-emploi",
+      "frequency_rank": 7333
+    },
+    {
+      "id": "tr-025",
+      "fr": "retraite",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "retirement",
+        "pension"
+      ],
+      "ru": [
+        "пенсия",
+        "выход на пенсию"
+      ],
+      "example_fr": "Mon père est à la retraite depuis l'année dernière.",
+      "example_en": "My father has been retired since last year.",
+      "example_ru": "Мой отец на пенсии с прошлого года.",
+      "note": "être à la retraite = to be retired; un retraité = a pensioner.",
+      "related": [
+        "tr-098"
+      ],
+      "theme": "travail-emploi",
+      "frequency_rank": 1657
+    },
+    {
+      "id": "tr-026",
+      "fr": "congé",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "leave",
+        "time off",
+        "holiday"
+      ],
+      "ru": [
+        "отпуск",
+        "выходной"
+      ],
+      "example_fr": "Je prends trois jours de congé la semaine prochaine.",
+      "example_en": "I'm taking three days off next week.",
+      "example_ru": "На следующей неделе я беру три дня отпуска.",
+      "note": "congés payés = paid holiday; congé maternité / parental.",
+      "theme": "travail-emploi",
+      "frequency_rank": 2712
+    },
+    {
+      "id": "tr-027",
+      "fr": "réunion",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "meeting"
+      ],
+      "ru": [
+        "совещание",
+        "собрание"
+      ],
+      "example_fr": "La réunion d'équipe a lieu tous les lundis à neuf heures.",
+      "example_en": "The team meeting is every Monday at nine.",
+      "example_ru": "Совещание команды проходит каждый понедельник в девять.",
+      "note": "Not 'reunion' (= les retrouvailles).",
+      "related": [
+        "ent-025",
+        "ent-026"
+      ],
+      "theme": "travail-emploi",
+      "frequency_rank": 1581
+    },
+    {
+      "id": "tr-028",
+      "fr": "mission",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "assignment",
+        "task",
+        "mission"
+      ],
+      "ru": [
+        "задание",
+        "командировка",
+        "миссия"
+      ],
+      "example_fr": "Elle part en mission à Bruxelles pour une semaine.",
+      "example_en": "She's going to Brussels on assignment for a week.",
+      "example_ru": "Она едет в командировку в Брюссель на неделю.",
+      "note": "en mission = on a business trip; also a temp assignment (mission d'intérim).",
+      "theme": "travail-emploi",
+      "frequency_rank": 1078
+    },
+    {
+      "id": "tr-029",
+      "fr": "dossier",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "file",
+        "case",
+        "application"
+      ],
+      "ru": [
+        "папка",
+        "дело",
+        "досье"
+      ],
+      "example_fr": "Je dois finir ce dossier avant vendredi.",
+      "example_en": "I have to finish this file before Friday.",
+      "example_ru": "Мне нужно закончить это дело до пятницы.",
+      "note": "Also a folder on a computer, and a set of application documents.",
+      "theme": "travail-emploi",
+      "frequency_rank": 1121
+    },
+    {
+      "id": "tr-030",
+      "fr": "équipe",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "team",
+        "shift"
+      ],
+      "ru": [
+        "команда",
+        "смена"
+      ],
+      "example_fr": "Notre équipe est petite mais très soudée.",
+      "example_en": "Our team is small but very close-knit.",
+      "example_ru": "Наша команда небольшая, но очень сплочённая.",
+      "note": "travailler en équipe = to work in a team; l'équipe de nuit = the night shift.",
+      "theme": "travail-emploi",
+      "frequency_rank": 904
+    },
+    {
+      "id": "tr-031",
+      "fr": "responsable",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "feminine": "la responsable",
+      "en": [
+        "manager",
+        "person in charge"
+      ],
+      "ru": [
+        "ответственный",
+        "руководитель"
+      ],
+      "example_fr": "Adressez-vous au responsable du service client.",
+      "example_en": "Speak to the customer service manager.",
+      "example_ru": "Обратитесь к руководителю отдела обслуживания клиентов.",
+      "note": "Also an adjective: responsable de = responsible for.",
+      "theme": "travail-emploi",
+      "frequency_rank": 2899
+    },
+    {
+      "id": "tr-032",
+      "fr": "directeur",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "feminine": "la directrice",
+      "en": [
+        "director",
+        "manager",
+        "head"
+      ],
+      "ru": [
+        "директор",
+        "руководитель"
+      ],
+      "example_fr": "La directrice des ventes présente les résultats.",
+      "example_en": "The sales director is presenting the results.",
+      "example_ru": "Директор по продажам представляет результаты.",
+      "related": [
+        "ent-021"
+      ],
+      "theme": "travail-emploi",
+      "frequency_rank": 1336
+    },
+    {
+      "id": "tr-033",
+      "fr": "client",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "feminine": "la cliente",
+      "en": [
+        "customer",
+        "client"
+      ],
+      "ru": [
+        "клиент",
+        "покупатель"
+      ],
+      "example_fr": "Il passe ses journées au téléphone avec des clients.",
+      "example_en": "He spends his days on the phone with clients.",
+      "example_ru": "Он целыми днями говорит по телефону с клиентами.",
+      "theme": "travail-emploi",
+      "frequency_rank": 764
+    },
+    {
+      "id": "tr-034",
+      "fr": "compétence",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "skill",
+        "competence"
+      ],
+      "ru": [
+        "навык",
+        "компетенция"
+      ],
+      "example_fr": "Ce poste demande des compétences en informatique.",
+      "example_en": "This job requires IT skills.",
+      "example_ru": "Эта должность требует компьютерных навыков.",
+      "related": [
+        "tr-072"
+      ],
+      "theme": "travail-emploi",
+      "frequency_rank": 6454
+    },
+    {
+      "id": "tr-035",
+      "fr": "expérience",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "experience",
+        "experiment"
+      ],
+      "ru": [
+        "опыт",
+        "эксперимент"
+      ],
+      "example_fr": "Je n'ai pas encore d'expérience dans ce domaine.",
+      "example_en": "I don't have any experience in this field yet.",
+      "example_ru": "У меня пока нет опыта в этой области.",
+      "note": "Also a scientific experiment.",
+      "related": [
+        "tr-074"
+      ],
+      "theme": "travail-emploi",
+      "frequency_rank": 1096
+    },
+    {
+      "id": "tr-036",
+      "fr": "carrière",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "career",
+        "quarry"
+      ],
+      "ru": [
+        "карьера"
+      ],
+      "example_fr": "Elle a fait toute sa carrière dans la même entreprise.",
+      "example_en": "She spent her whole career at the same company.",
+      "example_ru": "Она всю карьеру проработала в одной компании.",
+      "theme": "travail-emploi",
+      "frequency_rank": 1783
+    },
+    {
+      "id": "tr-037",
+      "fr": "augmentation",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "pay rise",
+        "increase"
+      ],
+      "ru": [
+        "повышение зарплаты",
+        "рост"
+      ],
+      "example_fr": "Il va demander une augmentation à son patron.",
+      "example_en": "He's going to ask his boss for a pay rise.",
+      "example_ru": "Он собирается попросить у начальника прибавку.",
+      "note": "Also 'increase' in general: l'augmentation des prix (from augmenter).",
+      "related": [
+        "tr-013",
+        "tr-045"
+      ],
+      "theme": "travail-emploi",
+      "frequency_rank": 6531
+    },
+    {
+      "id": "tr-038",
+      "fr": "promotion",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "promotion",
+        "special offer"
+      ],
+      "ru": [
+        "повышение (в должности)",
+        "акция (скидка)"
+      ],
+      "example_fr": "Après trois ans, elle a obtenu une promotion.",
+      "example_en": "After three years she got a promotion.",
+      "example_ru": "Через три года её повысили в должности.",
+      "note": "In shops: en promotion = on special offer.",
+      "theme": "travail-emploi",
+      "frequency_rank": 4143
+    },
+    {
+      "id": "tr-039",
+      "fr": "heures supplémentaires",
+      "article": "les",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "plural": "plural in this meaning",
+      "en": [
+        "overtime"
+      ],
+      "ru": [
+        "сверхурочные"
+      ],
+      "example_fr": "Ce mois-ci, j'ai fait beaucoup d'heures supplémentaires.",
+      "example_en": "This month I've done a lot of overtime.",
+      "example_ru": "В этом месяце я много работал сверхурочно.",
+      "note": "Informal: les heures sup.",
+      "theme": "travail-emploi",
+      "frequency_rank": null
+    },
+    {
+      "id": "tr-040",
+      "fr": "télétravail",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "remote work",
+        "working from home"
+      ],
+      "ru": [
+        "удалённая работа"
+      ],
+      "example_fr": "Je suis en télétravail deux jours par semaine.",
+      "example_en": "I work from home two days a week.",
+      "example_ru": "Я работаю удалённо два дня в неделю.",
+      "note": "être en télétravail; télétravailler (verb).",
+      "theme": "travail-emploi",
+      "frequency_rank": 44499
+    },
+    {
+      "id": "tr-041",
+      "fr": "syndicat",
+      "article": "le",
+      "pos": "noun",
+      "level": "B2",
+      "gender": "m",
+      "en": [
+        "trade union"
+      ],
+      "ru": [
+        "профсоюз"
+      ],
+      "example_fr": "Les syndicats appellent à la grève jeudi prochain.",
+      "example_en": "The unions are calling a strike next Thursday.",
+      "example_ru": "Профсоюзы призывают к забастовке в следующий четверг.",
+      "note": "Not 'syndicate' (= un consortium / un réseau criminel).",
+      "related": [
+        "tr-042"
+      ],
+      "theme": "travail-emploi",
+      "frequency_rank": 4109
+    },
+    {
+      "id": "tr-042",
+      "fr": "grève",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "strike"
+      ],
+      "ru": [
+        "забастовка"
+      ],
+      "example_fr": "À cause de la grève, il n'y a pas de métro aujourd'hui.",
+      "example_en": "Because of the strike there's no metro today.",
+      "example_ru": "Из-за забастовки сегодня не ходит метро.",
+      "note": "faire grève / être en grève = to be on strike.",
+      "related": [
+        "tr-041"
+      ],
+      "theme": "travail-emploi",
+      "frequency_rank": 2709
+    },
+    {
+      "id": "tr-043",
+      "fr": "démission",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "resignation"
+      ],
+      "ru": [
+        "увольнение по собственному желанию",
+        "отставка"
+      ],
+      "example_fr": "Il a donné sa démission après dix ans de service.",
+      "example_en": "He handed in his resignation after ten years of service.",
+      "example_ru": "Он уволился по собственному желанию после десяти лет работы.",
+      "related": [
+        "tr-050"
+      ],
+      "theme": "travail-emploi",
+      "frequency_rank": 5779
+    },
+    {
+      "id": "tr-044",
+      "fr": "licenciement",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "dismissal",
+        "redundancy",
+        "layoff"
+      ],
+      "ru": [
+        "увольнение (работодателем)",
+        "сокращение"
+      ],
+      "example_fr": "L'usine annonce deux cents licenciements.",
+      "example_en": "The factory is announcing two hundred redundancies.",
+      "example_ru": "Завод объявляет о двухстах сокращениях.",
+      "note": "Initiated by the employer; resigning = la démission.",
+      "related": [
+        "tr-049"
+      ],
+      "theme": "travail-emploi",
+      "frequency_rank": 11124
+    },
+    {
+      "id": "tr-045",
+      "fr": "fiche de paie",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "plural": "fiches de paie",
+      "en": [
+        "payslip",
+        "pay stub"
+      ],
+      "ru": [
+        "расчётный листок"
+      ],
+      "example_fr": "Le propriétaire demande vos trois dernières fiches de paie.",
+      "example_en": "The landlord wants your last three payslips.",
+      "example_ru": "Арендодатель просит три последних расчётных листка.",
+      "note": "Also 'bulletin de salaire'.",
+      "related": [
+        "tr-013",
+        "tr-037",
+        "ent-082"
+      ],
+      "theme": "travail-emploi",
+      "frequency_rank": null
+    },
+    {
+      "id": "tr-046",
+      "fr": "travailler",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "travaillé",
+      "pattern": "travailler dans / chez / pour",
+      "en": [
+        "to work"
+      ],
+      "ru": [
+        "работать"
+      ],
+      "example_fr": "Je travaille chez un éditeur depuis cinq ans.",
+      "example_en": "I've been working for a publisher for five years.",
+      "example_ru": "Я пять лет работаю в издательстве.",
+      "note": "chez + company/person; dans + sector: travailler dans l'informatique.",
+      "theme": "travail-emploi",
+      "frequency_rank": 269
+    },
+    {
+      "id": "tr-047",
+      "fr": "embaucher",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "embauché",
+      "en": [
+        "to hire",
+        "to take on"
+      ],
+      "ru": [
+        "нанимать",
+        "брать на работу"
+      ],
+      "example_fr": "Le restaurant embauche des serveurs pour l'été.",
+      "example_en": "The restaurant is hiring waiters for the summer.",
+      "example_ru": "Ресторан набирает официантов на лето.",
+      "related": [
+        "tr-048",
+        "tr-022"
+      ],
+      "theme": "travail-emploi",
+      "frequency_rank": 4592
+    },
+    {
+      "id": "tr-048",
+      "fr": "recruter",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "recruté",
+      "en": [
+        "to recruit"
+      ],
+      "ru": [
+        "набирать (персонал)"
+      ],
+      "example_fr": "Nous recrutons un développeur expérimenté.",
+      "example_en": "We're recruiting an experienced developer.",
+      "example_ru": "Мы ищем опытного разработчика.",
+      "related": [
+        "tr-047",
+        "tr-022"
+      ],
+      "theme": "travail-emploi",
+      "frequency_rank": 5637
+    },
+    {
+      "id": "tr-049",
+      "fr": "licencier",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "licencié",
+      "en": [
+        "to dismiss",
+        "to make redundant",
+        "to fire"
+      ],
+      "ru": [
+        "увольнять"
+      ],
+      "example_fr": "Il a été licencié pour raisons économiques.",
+      "example_en": "He was made redundant for economic reasons.",
+      "example_ru": "Его уволили по экономическим причинам.",
+      "note": "Informal: virer.",
+      "related": [
+        "tr-044"
+      ],
+      "theme": "travail-emploi",
+      "frequency_rank": 8192
+    },
+    {
+      "id": "tr-050",
+      "fr": "démissionner",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "démissionné",
+      "en": [
+        "to resign",
+        "to quit"
+      ],
+      "ru": [
+        "уволиться по собственному желанию"
+      ],
+      "example_fr": "Elle a démissionné pour créer sa propre entreprise.",
+      "example_en": "She resigned to start her own company.",
+      "example_ru": "Она уволилась, чтобы открыть своё дело.",
+      "related": [
+        "tr-043"
+      ],
+      "theme": "travail-emploi",
+      "frequency_rank": 4489
+    },
+    {
+      "id": "tr-051",
+      "fr": "postuler",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "postulé",
+      "pattern": "postuler à / pour un poste",
+      "en": [
+        "to apply (for a job)"
+      ],
+      "ru": [
+        "претендовать (на должность)",
+        "откликаться на вакансию"
+      ],
+      "example_fr": "J'ai postulé à trois offres cette semaine.",
+      "example_en": "I applied for three jobs this week.",
+      "example_ru": "На этой неделе я откликнулся на три вакансии.",
+      "note": "Not 'to postulate'.",
+      "related": [
+        "tr-018",
+        "tr-019",
+        "tr-020"
+      ],
+      "theme": "travail-emploi",
+      "frequency_rank": 11740
+    },
+    {
+      "id": "tr-052",
+      "fr": "gagner",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "gagné",
+      "en": [
+        "to earn",
+        "to win"
+      ],
+      "ru": [
+        "зарабатывать",
+        "выигрывать"
+      ],
+      "example_fr": "Il gagne bien sa vie comme ingénieur.",
+      "example_en": "He makes a good living as an engineer.",
+      "example_ru": "Он хорошо зарабатывает инженером.",
+      "note": "gagner sa vie = to earn a living; gagner du temps = to save time.",
+      "related": [
+        "ent-003"
+      ],
+      "theme": "travail-emploi",
+      "frequency_rank": 354
+    },
+    {
+      "id": "tr-053",
+      "fr": "diriger",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "dirigé",
+      "irregular": {
+        "present": "je dirige, nous dirigeons, ils dirigent"
+      },
+      "en": [
+        "to run",
+        "to manage",
+        "to direct"
+      ],
+      "ru": [
+        "руководить",
+        "направлять"
+      ],
+      "example_fr": "Elle dirige une équipe de quinze personnes.",
+      "example_en": "She runs a team of fifteen people.",
+      "example_ru": "Она руководит командой из пятнадцати человек.",
+      "theme": "travail-emploi",
+      "frequency_rank": 918
+    },
+    {
+      "id": "tr-054",
+      "fr": "gérer",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "géré",
+      "irregular": {
+        "present": "je gère, nous gérons, ils gèrent",
+        "futur_stem": "gérer- / gèrer-"
+      },
+      "en": [
+        "to manage",
+        "to handle"
+      ],
+      "ru": [
+        "управлять",
+        "справляться"
+      ],
+      "example_fr": "Il gère très bien le stress.",
+      "example_en": "He handles stress very well.",
+      "example_ru": "Он отлично справляется со стрессом.",
+      "note": "Informal: Je gère ! = I've got it under control!",
+      "theme": "travail-emploi",
+      "frequency_rank": 3354
+    },
+    {
+      "id": "tr-055",
+      "fr": "remplacer",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "remplacé",
+      "irregular": {
+        "present": "je remplace, nous remplaçons, ils remplacent"
+      },
+      "pattern": "remplacer qqn / qqch par qqch",
+      "en": [
+        "to replace",
+        "to stand in for"
+      ],
+      "ru": [
+        "заменять",
+        "замещать"
+      ],
+      "example_fr": "Je remplace ma collègue pendant son congé.",
+      "example_en": "I'm covering for my colleague while she's on leave.",
+      "example_ru": "Я замещаю коллегу, пока она в отпуске.",
+      "theme": "travail-emploi",
+      "frequency_rank": 1252
+    },
+    {
+      "id": "tr-056",
+      "fr": "se reconvertir",
+      "pos": "verb",
+      "level": "B2",
+      "auxiliary": "être",
+      "past_participle": "reconverti",
+      "pattern": "se reconvertir dans qqch",
+      "en": [
+        "to retrain",
+        "to change careers"
+      ],
+      "ru": [
+        "сменить профессию",
+        "переквалифицироваться"
+      ],
+      "example_fr": "À quarante ans, il s'est reconverti dans la boulangerie.",
+      "example_en": "At forty he retrained as a baker.",
+      "example_ru": "В сорок лет он сменил профессию и стал пекарем.",
+      "note": "la reconversion professionnelle = career change.",
+      "theme": "travail-emploi",
+      "frequency_rank": 14224
+    },
+    {
+      "id": "tr-057",
+      "fr": "former",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "formé",
+      "en": [
+        "to train",
+        "to form"
+      ],
+      "ru": [
+        "обучать",
+        "формировать"
+      ],
+      "example_fr": "L'entreprise forme ses nouveaux employés pendant un mois.",
+      "example_en": "The company trains its new staff for a month.",
+      "example_ru": "Компания месяц обучает новых сотрудников.",
+      "note": "la formation = training.",
+      "theme": "travail-emploi",
+      "frequency_rank": 980
+    },
+    {
+      "id": "tr-058",
+      "fr": "collaborer",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "collaboré",
+      "pattern": "collaborer avec qqn / à qqch",
+      "en": [
+        "to collaborate",
+        "to work together"
+      ],
+      "ru": [
+        "сотрудничать"
+      ],
+      "example_fr": "Nous collaborons avec une agence italienne.",
+      "example_en": "We work with an Italian agency.",
+      "example_ru": "Мы сотрудничаем с итальянским агентством.",
+      "theme": "travail-emploi",
+      "frequency_rank": 5823
+    },
+    {
+      "id": "tr-059",
+      "fr": "réussir",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "réussi",
+      "pattern": "réussir qqch / réussir à + inf.",
+      "en": [
+        "to succeed",
+        "to pass (an exam)"
+      ],
+      "ru": [
+        "добиться успеха",
+        "удаваться",
+        "сдать"
+      ],
+      "example_fr": "Elle a réussi à convaincre le client.",
+      "example_en": "She managed to convince the client.",
+      "example_ru": "Ей удалось убедить клиента.",
+      "note": "réussir un examen = to pass an exam (passer un examen = to sit it).",
+      "theme": "travail-emploi",
+      "frequency_rank": 605
+    },
+    {
+      "id": "tr-060",
+      "fr": "terminer",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "terminé",
+      "en": [
+        "to finish",
+        "to end"
+      ],
+      "ru": [
+        "заканчивать"
+      ],
+      "example_fr": "Je termine à dix-sept heures le vendredi.",
+      "example_en": "I finish at 5 p.m. on Fridays.",
+      "example_ru": "По пятницам я заканчиваю в пять.",
+      "theme": "travail-emploi",
+      "frequency_rank": 631
+    },
+    {
+      "id": "tr-061",
+      "fr": "convoquer",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "convoqué",
+      "en": [
+        "to summon",
+        "to call in",
+        "to invite (officially)"
+      ],
+      "ru": [
+        "вызывать",
+        "приглашать (официально)"
+      ],
+      "example_fr": "J'ai été convoqué à un deuxième entretien.",
+      "example_en": "I've been called in for a second interview.",
+      "example_ru": "Меня пригласили на второе собеседование.",
+      "theme": "travail-emploi",
+      "frequency_rank": 3400
+    },
+    {
+      "id": "tr-062",
+      "fr": "engager",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "engagé",
+      "irregular": {
+        "present": "j'engage, nous engageons, ils engagent"
+      },
+      "en": [
+        "to hire",
+        "to commit",
+        "to start"
+      ],
+      "ru": [
+        "нанимать",
+        "начинать"
+      ],
+      "example_fr": "Le club a engagé un nouvel entraîneur.",
+      "example_en": "The club has hired a new coach.",
+      "example_ru": "Клуб нанял нового тренера.",
+      "note": "s'engager à = to commit to; engager une discussion = to start a discussion.",
+      "theme": "travail-emploi",
+      "frequency_rank": 911
+    },
+    {
+      "id": "tr-063",
+      "fr": "quitter",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "quitté",
+      "pattern": "quitter qqn / qqch (direct object)",
+      "en": [
+        "to leave"
+      ],
+      "ru": [
+        "покидать",
+        "уходить (с)"
+      ],
+      "example_fr": "Il a quitté son poste pour s'occuper de ses enfants.",
+      "example_en": "He left his job to look after his children.",
+      "example_ru": "Он ушёл с работы, чтобы заниматься детьми.",
+      "note": "Always needs an object: Je quitte le bureau (not just 'je quitte'). Ne quittez pas = hold the line.",
+      "theme": "travail-emploi",
+      "frequency_rank": 304
+    },
+    {
+      "id": "tr-064",
+      "fr": "déléguer",
+      "pos": "verb",
+      "level": "B2",
+      "auxiliary": "avoir",
+      "past_participle": "délégué",
+      "irregular": {
+        "present": "je délègue, nous déléguons, ils délèguent",
+        "futur_stem": "déléguer- / délèguer-"
+      },
+      "en": [
+        "to delegate"
+      ],
+      "ru": [
+        "делегировать",
+        "поручать"
+      ],
+      "example_fr": "Un bon manager sait déléguer.",
+      "example_en": "A good manager knows how to delegate.",
+      "example_ru": "Хороший руководитель умеет делегировать.",
+      "theme": "travail-emploi",
+      "frequency_rank": 7553
+    },
+    {
+      "id": "tr-065",
+      "fr": "assister",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "assisté",
+      "pattern": "assister à qqch",
+      "en": [
+        "to attend",
+        "to witness"
+      ],
+      "ru": [
+        "присутствовать",
+        "посещать"
+      ],
+      "example_fr": "Tous les chefs d'équipe doivent assister à la réunion.",
+      "example_en": "All team leaders must attend the meeting.",
+      "example_ru": "Все руководители групп должны присутствовать на совещании.",
+      "note": "False friend: assister à = to attend. To assist = aider.",
+      "theme": "travail-emploi",
+      "frequency_rank": 1465
+    },
+    {
+      "id": "tr-066",
+      "fr": "participer",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "participé",
+      "pattern": "participer à qqch",
+      "en": [
+        "to take part",
+        "to participate"
+      ],
+      "ru": [
+        "участвовать"
+      ],
+      "example_fr": "J'ai participé à un salon professionnel à Lyon.",
+      "example_en": "I took part in a trade fair in Lyon.",
+      "example_ru": "Я участвовал в профессиональной выставке в Лионе.",
+      "theme": "travail-emploi",
+      "frequency_rank": 1772
+    },
+    {
+      "id": "tr-067",
+      "fr": "rédiger",
+      "pos": "verb",
+      "level": "B2",
+      "auxiliary": "avoir",
+      "past_participle": "rédigé",
+      "irregular": {
+        "present": "je rédige, nous rédigeons, ils rédigent"
+      },
+      "en": [
+        "to write",
+        "to draft"
+      ],
+      "ru": [
+        "составлять",
+        "писать (текст)"
+      ],
+      "example_fr": "Pouvez-vous rédiger le compte rendu de la réunion ?",
+      "example_en": "Could you write up the minutes of the meeting?",
+      "example_ru": "Не могли бы вы составить протокол совещания?",
+      "note": "Formal 'write' for documents, reports, letters.",
+      "theme": "travail-emploi",
+      "frequency_rank": 3359
+    },
+    {
+      "id": "tr-068",
+      "fr": "s'absenter",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "être",
+      "past_participle": "absenté",
+      "en": [
+        "to be away",
+        "to step out"
+      ],
+      "ru": [
+        "отлучаться",
+        "отсутствовать"
+      ],
+      "example_fr": "Je dois m'absenter une heure pour un rendez-vous médical.",
+      "example_en": "I need to be away for an hour for a medical appointment.",
+      "example_ru": "Мне нужно отлучиться на час к врачу.",
+      "theme": "travail-emploi",
+      "frequency_rank": 6072
+    },
+    {
+      "id": "tr-069",
+      "fr": "se spécialiser",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "être",
+      "past_participle": "spécialisé",
+      "pattern": "se spécialiser dans / en qqch",
+      "en": [
+        "to specialise"
+      ],
+      "ru": [
+        "специализироваться"
+      ],
+      "example_fr": "Cet avocat s'est spécialisé dans le droit du travail.",
+      "example_en": "This lawyer specialised in employment law.",
+      "example_ru": "Этот адвокат специализировался на трудовом праве.",
+      "theme": "travail-emploi",
+      "frequency_rank": 6992
+    },
+    {
+      "id": "tr-070",
+      "fr": "toucher",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "touché",
+      "en": [
+        "to receive (money)",
+        "to touch"
+      ],
+      "ru": [
+        "получать (деньги)",
+        "трогать"
+      ],
+      "example_fr": "Elle touche un bon salaire et des primes.",
+      "example_en": "She gets a good salary and bonuses.",
+      "example_ru": "Она получает хорошую зарплату и премии.",
+      "note": "toucher un salaire / le chômage / une prime = to receive.",
+      "theme": "travail-emploi",
+      "frequency_rank": 363
+    },
+    {
+      "id": "tr-071",
+      "fr": "professionnel",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "professionnelle",
+      "en": [
+        "professional",
+        "work-related"
+      ],
+      "ru": [
+        "профессиональный",
+        "рабочий"
+      ],
+      "example_fr": "Je n'utilise jamais mon téléphone professionnel le week-end.",
+      "example_en": "I never use my work phone at weekends.",
+      "example_ru": "В выходные я никогда не пользуюсь рабочим телефоном.",
+      "theme": "travail-emploi",
+      "frequency_rank": 2653
+    },
+    {
+      "id": "tr-072",
+      "fr": "compétent",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "compétente",
+      "en": [
+        "competent",
+        "qualified"
+      ],
+      "ru": [
+        "компетентный"
+      ],
+      "example_fr": "C'est une avocate très compétente.",
+      "example_en": "She's a very competent lawyer.",
+      "example_ru": "Она очень компетентный адвокат.",
+      "related": [
+        "tr-034"
+      ],
+      "theme": "travail-emploi",
+      "frequency_rank": 6643
+    },
+    {
+      "id": "tr-073",
+      "fr": "qualifié",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "qualifiée",
+      "en": [
+        "qualified",
+        "skilled"
+      ],
+      "ru": [
+        "квалифицированный"
+      ],
+      "example_fr": "Le secteur manque de main-d'œuvre qualifiée.",
+      "example_en": "The sector lacks skilled labour.",
+      "example_ru": "В отрасли не хватает квалифицированной рабочей силы.",
+      "theme": "travail-emploi",
+      "frequency_rank": 7608
+    },
+    {
+      "id": "tr-074",
+      "fr": "expérimenté",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "expérimentée",
+      "en": [
+        "experienced"
+      ],
+      "ru": [
+        "опытный"
+      ],
+      "example_fr": "Nous cherchons un comptable expérimenté.",
+      "example_en": "We're looking for an experienced accountant.",
+      "example_ru": "Мы ищем опытного бухгалтера.",
+      "related": [
+        "tr-035"
+      ],
+      "theme": "travail-emploi",
+      "frequency_rank": 11557
+    },
+    {
+      "id": "tr-075",
+      "fr": "motivé",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "motivée",
+      "en": [
+        "motivated",
+        "keen"
+      ],
+      "ru": [
+        "мотивированный",
+        "целеустремлённый"
+      ],
+      "example_fr": "Les nouveaux stagiaires sont très motivés.",
+      "example_en": "The new interns are very keen.",
+      "example_ru": "Новые стажёры очень мотивированы.",
+      "theme": "travail-emploi",
+      "frequency_rank": 16613
+    },
+    {
+      "id": "tr-076",
+      "fr": "sérieux",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "sérieuse",
+      "en": [
+        "serious",
+        "reliable"
+      ],
+      "ru": [
+        "серьёзный",
+        "добросовестный"
+      ],
+      "example_fr": "C'est une employée sérieuse, on peut compter sur elle.",
+      "example_en": "She's a reliable employee, you can count on her.",
+      "example_ru": "Она добросовестная сотрудница, на неё можно положиться.",
+      "note": "Of a person at work: reliable, conscientious.",
+      "theme": "travail-emploi",
+      "frequency_rank": 832
+    },
+    {
+      "id": "tr-077",
+      "fr": "flexible",
+      "pos": "adj",
+      "level": "B1",
+      "en": [
+        "flexible"
+      ],
+      "ru": [
+        "гибкий"
+      ],
+      "example_fr": "Ma boîte propose des horaires flexibles.",
+      "example_en": "My company offers flexible hours.",
+      "example_ru": "Моя фирма предлагает гибкий график.",
+      "note": "'Ma boîte' = my company (informal).",
+      "theme": "travail-emploi",
+      "frequency_rank": 10752
+    },
+    {
+      "id": "tr-078",
+      "fr": "stressant",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "stressante",
+      "en": [
+        "stressful"
+      ],
+      "ru": [
+        "напряжённый",
+        "стрессовый"
+      ],
+      "example_fr": "La fin du trimestre est toujours stressante.",
+      "example_en": "The end of the quarter is always stressful.",
+      "example_ru": "Конец квартала всегда проходит в напряжении.",
+      "note": "stressé = stressed (a person); stressant = causing stress.",
+      "theme": "travail-emploi",
+      "frequency_rank": 16925
+    },
+    {
+      "id": "tr-079",
+      "fr": "passionnant",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "passionnante",
+      "en": [
+        "fascinating",
+        "exciting"
+      ],
+      "ru": [
+        "увлекательный"
+      ],
+      "example_fr": "Mon travail est fatigant mais passionnant.",
+      "example_en": "My job is tiring but fascinating.",
+      "example_ru": "Моя работа утомительная, но увлекательная.",
+      "theme": "travail-emploi",
+      "frequency_rank": 5123
+    },
+    {
+      "id": "tr-080",
+      "fr": "fatigant",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "fatigante",
+      "en": [
+        "tiring"
+      ],
+      "ru": [
+        "утомительный"
+      ],
+      "example_fr": "Les trajets en voiture sont fatigants.",
+      "example_en": "The car journeys are tiring.",
+      "example_ru": "Поездки на машине утомительны.",
+      "note": "Spelling trap: adjective fatigant; present participle fatiguant (en me fatiguant).",
+      "theme": "travail-emploi",
+      "frequency_rank": 5900
+    },
+    {
+      "id": "tr-081",
+      "fr": "temporaire",
+      "pos": "adj",
+      "level": "B1",
+      "en": [
+        "temporary"
+      ],
+      "ru": [
+        "временный"
+      ],
+      "example_fr": "C'est un poste temporaire de trois mois.",
+      "example_en": "It's a three-month temporary job.",
+      "example_ru": "Это временная работа на три месяца.",
+      "theme": "travail-emploi",
+      "frequency_rank": 6507
+    },
+    {
+      "id": "tr-082",
+      "fr": "autonome",
+      "pos": "adj",
+      "level": "B1",
+      "en": [
+        "independent",
+        "self-reliant",
+        "autonomous"
+      ],
+      "ru": [
+        "самостоятельный",
+        "автономный"
+      ],
+      "example_fr": "On recherche quelqu'un d'autonome et d'organisé.",
+      "example_en": "We're looking for someone independent and organised.",
+      "example_ru": "Мы ищем самостоятельного и организованного человека.",
+      "theme": "travail-emploi",
+      "frequency_rank": 10302
+    },
+    {
+      "id": "tr-083",
+      "fr": "exigeant",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "exigeante",
+      "en": [
+        "demanding"
+      ],
+      "ru": [
+        "требовательный"
+      ],
+      "example_fr": "Notre directrice est exigeante mais juste.",
+      "example_en": "Our director is demanding but fair.",
+      "example_ru": "Наш директор требовательная, но справедливая.",
+      "theme": "travail-emploi",
+      "frequency_rank": 6255
+    },
+    {
+      "id": "tr-084",
+      "fr": "rémunéré",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "rémunérée",
+      "en": [
+        "paid"
+      ],
+      "ru": [
+        "оплачиваемый"
+      ],
+      "example_fr": "Le stage est rémunéré six cents euros par mois.",
+      "example_en": "The internship pays six hundred euros a month.",
+      "example_ru": "Стажировка оплачивается в размере шестисот евро в месяц.",
+      "note": "la rémunération = pay, remuneration (formal).",
+      "theme": "travail-emploi",
+      "frequency_rank": 17229
+    },
+    {
+      "id": "tr-085",
+      "fr": "polyvalent",
+      "pos": "adj",
+      "level": "B2",
+      "feminine": "polyvalente",
+      "en": [
+        "versatile",
+        "multi-skilled"
+      ],
+      "ru": [
+        "универсальный",
+        "разносторонний"
+      ],
+      "example_fr": "Dans une petite structure, il faut être polyvalent.",
+      "example_en": "In a small organisation you have to be versatile.",
+      "example_ru": "В небольшой компании нужно уметь всё.",
+      "theme": "travail-emploi",
+      "frequency_rank": 29084
+    },
+    {
+      "id": "tr-086",
+      "fr": "dynamique",
+      "pos": "adj",
+      "level": "B1",
+      "en": [
+        "dynamic",
+        "energetic"
+      ],
+      "ru": [
+        "энергичный",
+        "динамичный"
+      ],
+      "example_fr": "Nous sommes une jeune équipe dynamique.",
+      "example_en": "We're a young, dynamic team.",
+      "example_ru": "Мы молодая энергичная команда.",
+      "theme": "travail-emploi",
+      "frequency_rank": 10560
+    },
+    {
+      "id": "tr-087",
+      "fr": "ambitieux",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "ambitieuse",
+      "en": [
+        "ambitious"
+      ],
+      "ru": [
+        "амбициозный",
+        "честолюбивый"
+      ],
+      "example_fr": "C'est un projet ambitieux mais réaliste.",
+      "example_en": "It's an ambitious but realistic project.",
+      "example_ru": "Это амбициозный, но реалистичный проект.",
+      "theme": "travail-emploi",
+      "frequency_rank": 6541
+    },
+    {
+      "id": "tr-088",
+      "fr": "bénévole",
+      "pos": "adj",
+      "level": "B1",
+      "en": [
+        "voluntary",
+        "unpaid"
+      ],
+      "ru": [
+        "добровольный",
+        "безвозмездный"
+      ],
+      "example_fr": "Le samedi, elle fait du travail bénévole dans une association.",
+      "example_en": "On Saturdays she does voluntary work for a charity.",
+      "example_ru": "По субботам она работает волонтёром в некоммерческой организации.",
+      "note": "Also a noun: un / une bénévole = a volunteer.",
+      "theme": "travail-emploi",
+      "frequency_rank": 11290
+    },
+    {
+      "id": "tr-089",
+      "fr": "actuellement",
+      "pos": "adv",
+      "level": "B1",
+      "en": [
+        "currently",
+        "at present"
+      ],
+      "ru": [
+        "в настоящее время",
+        "сейчас"
+      ],
+      "example_fr": "Je suis actuellement en recherche d'emploi.",
+      "example_en": "I'm currently looking for work.",
+      "example_ru": "Сейчас я ищу работу.",
+      "note": "False friend: 'actually' = en fait / en réalité.",
+      "theme": "travail-emploi",
+      "frequency_rank": 3575
+    },
+    {
+      "id": "tr-090",
+      "fr": "à distance",
+      "pos": "adv",
+      "level": "B1",
+      "en": [
+        "remotely",
+        "at a distance"
+      ],
+      "ru": [
+        "удалённо",
+        "на расстоянии"
+      ],
+      "example_fr": "Toute l'équipe travaille à distance le vendredi.",
+      "example_en": "The whole team works remotely on Fridays.",
+      "example_ru": "По пятницам вся команда работает удалённо.",
+      "theme": "travail-emploi",
+      "frequency_rank": null
+    },
+    {
+      "id": "tr-091",
+      "fr": "volontiers",
+      "pos": "adv",
+      "level": "B1",
+      "en": [
+        "gladly",
+        "willingly"
+      ],
+      "ru": [
+        "охотно",
+        "с удовольствием"
+      ],
+      "example_fr": "Je vous aide volontiers si vous avez besoin.",
+      "example_en": "I'll gladly help you if you need it.",
+      "example_ru": "Охотно помогу вам, если нужно.",
+      "note": "Short polite answer: Un café ? — Volontiers ! = Yes, please!",
+      "theme": "travail-emploi",
+      "frequency_rank": 2059
+    },
+    {
+      "id": "tr-092",
+      "fr": "en ce moment",
+      "pos": "adv",
+      "level": "B1",
+      "en": [
+        "at the moment",
+        "currently"
+      ],
+      "ru": [
+        "в данный момент",
+        "сейчас"
+      ],
+      "example_fr": "En ce moment, on a beaucoup de commandes.",
+      "example_en": "We've got a lot of orders at the moment.",
+      "example_ru": "Сейчас у нас много заказов.",
+      "theme": "travail-emploi",
+      "frequency_rank": null
+    },
+    {
+      "id": "tr-093",
+      "fr": "à l'étranger",
+      "pos": "adv",
+      "level": "B1",
+      "en": [
+        "abroad"
+      ],
+      "ru": [
+        "за границей",
+        "за рубеж"
+      ],
+      "example_fr": "Elle aimerait travailler à l'étranger quelques années.",
+      "example_en": "She'd like to work abroad for a few years.",
+      "example_ru": "Она хотела бы несколько лет поработать за границей.",
+      "note": "Same form for 'abroad' as location and direction.",
+      "theme": "travail-emploi",
+      "frequency_rank": null
+    },
+    {
+      "id": "tr-094",
+      "fr": "donc",
+      "pos": "connector",
+      "level": "B1",
+      "category": "conséquence",
+      "en": [
+        "so",
+        "therefore"
+      ],
+      "ru": [
+        "поэтому",
+        "значит",
+        "итак"
+      ],
+      "example_fr": "Le train était en retard, donc j'ai raté la réunion.",
+      "example_en": "The train was late, so I missed the meeting.",
+      "example_ru": "Поезд опоздал, поэтому я пропустил совещание.",
+      "theme": "travail-emploi",
+      "frequency_rank": 180
+    },
+    {
+      "id": "tr-095",
+      "fr": "par contre",
+      "pos": "connector",
+      "level": "B1",
+      "category": "opposition",
+      "en": [
+        "on the other hand",
+        "however"
+      ],
+      "ru": [
+        "зато",
+        "с другой стороны",
+        "однако"
+      ],
+      "example_fr": "Le salaire est bas ; par contre, l'ambiance est excellente.",
+      "example_en": "The pay is low; on the other hand, the atmosphere is excellent.",
+      "example_ru": "Зарплата низкая, зато атмосфера отличная.",
+      "note": "Very common in speech; in formal writing prefer 'en revanche'.",
+      "related": [
+        "ent-090"
+      ],
+      "theme": "travail-emploi",
+      "frequency_rank": null
+    },
+    {
+      "id": "tr-096",
+      "fr": "en effet",
+      "pos": "connector",
+      "level": "B1",
+      "category": "cause",
+      "en": [
+        "indeed",
+        "in fact",
+        "because"
+      ],
+      "ru": [
+        "действительно",
+        "дело в том, что"
+      ],
+      "example_fr": "Je ne pourrai pas venir lundi. En effet, je serai en déplacement.",
+      "example_en": "I won't be able to come on Monday, as I'll be away on business.",
+      "example_ru": "Я не смогу прийти в понедельник: дело в том, что я буду в командировке.",
+      "note": "Introduces a justification of what was just said — not 'in effect'.",
+      "theme": "travail-emploi",
+      "frequency_rank": null
+    },
+    {
+      "id": "tr-097",
+      "fr": "être au chômage",
+      "pos": "expression",
+      "level": "B1",
+      "en": [
+        "to be unemployed",
+        "to be out of work"
+      ],
+      "ru": [
+        "быть безработным"
+      ],
+      "example_fr": "Il est au chômage depuis la fermeture de l'usine.",
+      "example_en": "He's been out of work since the factory closed.",
+      "example_ru": "Он без работы с тех пор, как закрылся завод.",
+      "related": [
+        "tr-023",
+        "tr-024"
+      ],
+      "theme": "travail-emploi",
+      "frequency_rank": null
+    },
+    {
+      "id": "tr-098",
+      "fr": "prendre sa retraite",
+      "pos": "expression",
+      "level": "B1",
+      "en": [
+        "to retire"
+      ],
+      "ru": [
+        "выходить на пенсию"
+      ],
+      "example_fr": "Ma mère prendra sa retraite à soixante-quatre ans.",
+      "example_en": "My mother will retire at sixty-four.",
+      "example_ru": "Моя мама выйдет на пенсию в шестьдесят четыре года.",
+      "note": "Also: partir à la retraite.",
+      "related": [
+        "tr-025"
+      ],
+      "theme": "travail-emploi",
+      "frequency_rank": null
+    },
+    {
+      "id": "tr-099",
+      "fr": "à temps partiel",
+      "pos": "expression",
+      "level": "B1",
+      "en": [
+        "part-time"
+      ],
+      "ru": [
+        "неполный рабочий день"
+      ],
+      "example_fr": "Depuis la naissance de son fils, elle travaille à temps partiel.",
+      "example_en": "Since her son was born she's been working part-time.",
+      "example_ru": "С рождения сына она работает неполный день.",
+      "note": "Full-time = à temps plein.",
+      "theme": "travail-emploi",
+      "frequency_rank": null
+    },
+    {
+      "id": "tr-100",
+      "fr": "être en arrêt maladie",
+      "pos": "expression",
+      "level": "B1",
+      "en": [
+        "to be on sick leave",
+        "to be off sick"
+      ],
+      "ru": [
+        "быть на больничном"
+      ],
+      "example_fr": "Mon collègue est en arrêt maladie pour deux semaines.",
+      "example_en": "My colleague is off sick for two weeks.",
+      "example_ru": "Мой коллега на больничном две недели.",
+      "theme": "travail-emploi",
+      "frequency_rank": null
+    }
+  ]
+}

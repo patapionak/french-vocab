@@ -1,0 +1,2309 @@
+{
+  "theme": "entreprise",
+  "theme_en": "Business & the company",
+  "theme_ru": "Бизнес и компания",
+  "level": "B2",
+  "version": 1,
+  "words": [
+    {
+      "id": "ent-001",
+      "fr": "société",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "company",
+        "society"
+      ],
+      "ru": [
+        "компания",
+        "общество"
+      ],
+      "example_fr": "Il travaille pour une société d'informatique.",
+      "example_en": "He works for an IT company.",
+      "example_ru": "Он работает в IT-компании.",
+      "note": "SA = société anonyme (plc); SARL = private limited company.",
+      "theme": "entreprise",
+      "frequency_rank": 1046
+    },
+    {
+      "id": "ent-002",
+      "fr": "chiffre d'affaires",
+      "article": "le",
+      "pos": "noun",
+      "level": "B2",
+      "gender": "m",
+      "plural": "chiffres d'affaires",
+      "en": [
+        "turnover",
+        "revenue"
+      ],
+      "ru": [
+        "оборот",
+        "выручка"
+      ],
+      "example_fr": "Le chiffre d'affaires a progressé de 8 % cette année.",
+      "example_en": "Turnover rose by 8% this year.",
+      "example_ru": "Оборот вырос на 8 % в этом году.",
+      "note": "Abbreviated CA.",
+      "theme": "entreprise",
+      "frequency_rank": null
+    },
+    {
+      "id": "ent-003",
+      "fr": "bénéfice",
+      "article": "le",
+      "pos": "noun",
+      "level": "B2",
+      "gender": "m",
+      "en": [
+        "profit",
+        "benefit"
+      ],
+      "ru": [
+        "прибыль",
+        "выгода"
+      ],
+      "example_fr": "L'entreprise a réalisé un bénéfice record.",
+      "example_en": "The company made a record profit.",
+      "example_ru": "Компания получила рекордную прибыль.",
+      "note": "Masculine despite the -e. Employee benefits = les avantages sociaux.",
+      "related": [
+        "tr-052"
+      ],
+      "theme": "entreprise",
+      "frequency_rank": 4374
+    },
+    {
+      "id": "ent-004",
+      "fr": "perte",
+      "article": "la",
+      "pos": "noun",
+      "level": "B2",
+      "gender": "f",
+      "en": [
+        "loss"
+      ],
+      "ru": [
+        "убыток",
+        "потеря"
+      ],
+      "example_fr": "La filiale a enregistré des pertes importantes.",
+      "example_en": "The subsidiary posted heavy losses.",
+      "example_ru": "Дочерняя компания понесла значительные убытки.",
+      "note": "une perte de temps = a waste of time.",
+      "related": [
+        "ent-064"
+      ],
+      "theme": "entreprise",
+      "frequency_rank": 1767
+    },
+    {
+      "id": "ent-005",
+      "fr": "croissance",
+      "article": "la",
+      "pos": "noun",
+      "level": "B2",
+      "gender": "f",
+      "en": [
+        "growth"
+      ],
+      "ru": [
+        "рост"
+      ],
+      "example_fr": "La croissance du marché ralentit.",
+      "example_en": "Market growth is slowing.",
+      "example_ru": "Рост рынка замедляется.",
+      "related": [
+        "ent-065",
+        "ent-087"
+      ],
+      "theme": "entreprise",
+      "frequency_rank": 7757
+    },
+    {
+      "id": "ent-006",
+      "fr": "concurrence",
+      "article": "la",
+      "pos": "noun",
+      "level": "B2",
+      "gender": "f",
+      "en": [
+        "competition"
+      ],
+      "ru": [
+        "конкуренция"
+      ],
+      "example_fr": "La concurrence est très forte dans ce secteur.",
+      "example_en": "Competition is very fierce in this sector.",
+      "example_ru": "В этой отрасли очень сильная конкуренция.",
+      "note": "False friend: a competition (contest) = un concours.",
+      "related": [
+        "ent-007",
+        "ent-071"
+      ],
+      "theme": "entreprise",
+      "frequency_rank": 6472
+    },
+    {
+      "id": "ent-007",
+      "fr": "concurrent",
+      "article": "le",
+      "pos": "noun",
+      "level": "B2",
+      "gender": "m",
+      "feminine": "concurrente",
+      "en": [
+        "competitor"
+      ],
+      "ru": [
+        "конкурент"
+      ],
+      "example_fr": "Notre principal concurrent vient de baisser ses prix.",
+      "example_en": "Our main competitor has just cut its prices.",
+      "example_ru": "Наш главный конкурент только что снизил цены.",
+      "related": [
+        "ent-006",
+        "ent-071"
+      ],
+      "theme": "entreprise",
+      "frequency_rank": 6927
+    },
+    {
+      "id": "ent-008",
+      "fr": "fournisseur",
+      "article": "le",
+      "pos": "noun",
+      "level": "B2",
+      "gender": "m",
+      "en": [
+        "supplier",
+        "provider"
+      ],
+      "ru": [
+        "поставщик"
+      ],
+      "example_fr": "Nous avons changé de fournisseur d'énergie.",
+      "example_en": "We've changed energy supplier.",
+      "example_ru": "Мы сменили поставщика электроэнергии.",
+      "note": "fournisseur d'accès (à Internet) = internet service provider.",
+      "related": [
+        "ach-031"
+      ],
+      "theme": "entreprise",
+      "frequency_rank": 7248
+    },
+    {
+      "id": "ent-009",
+      "fr": "devis",
+      "article": "le",
+      "pos": "noun",
+      "level": "B2",
+      "gender": "m",
+      "plural": "devis (invariable)",
+      "en": [
+        "quote",
+        "estimate"
+      ],
+      "ru": [
+        "смета",
+        "коммерческое предложение"
+      ],
+      "example_fr": "Pouvez-vous nous envoyer un devis détaillé ?",
+      "example_en": "Could you send us a detailed quote?",
+      "example_ru": "Можете прислать нам подробную смету?",
+      "note": "Pronounced [dəvi], s silent. Do not confuse with une devise = currency / motto.",
+      "related": [
+        "ent-050"
+      ],
+      "theme": "entreprise",
+      "frequency_rank": 14559
+    },
+    {
+      "id": "ent-010",
+      "fr": "accord",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "agreement",
+        "deal"
+      ],
+      "ru": [
+        "соглашение",
+        "согласие"
+      ],
+      "example_fr": "Les deux sociétés sont parvenues à un accord.",
+      "example_en": "The two companies reached an agreement.",
+      "example_ru": "Обе компании пришли к соглашению.",
+      "note": "d'accord = OK; être d'accord avec = to agree with.",
+      "theme": "entreprise",
+      "frequency_rank": 205
+    },
+    {
+      "id": "ent-011",
+      "fr": "négociation",
+      "article": "la",
+      "pos": "noun",
+      "level": "B2",
+      "gender": "f",
+      "en": [
+        "negotiation"
+      ],
+      "ru": [
+        "переговоры"
+      ],
+      "example_fr": "Les négociations avec les syndicats ont duré toute la nuit.",
+      "example_en": "Negotiations with the unions went on all night.",
+      "example_ru": "Переговоры с профсоюзами длились всю ночь.",
+      "note": "Usually plural, like Russian 'переговоры'.",
+      "related": [
+        "ent-047"
+      ],
+      "theme": "entreprise",
+      "frequency_rank": 4741
+    },
+    {
+      "id": "ent-012",
+      "fr": "stratégie",
+      "article": "la",
+      "pos": "noun",
+      "level": "B2",
+      "gender": "f",
+      "en": [
+        "strategy"
+      ],
+      "ru": [
+        "стратегия"
+      ],
+      "example_fr": "La direction a présenté sa nouvelle stratégie.",
+      "example_en": "Management presented its new strategy.",
+      "example_ru": "Руководство представило новую стратегию.",
+      "theme": "entreprise",
+      "frequency_rank": 4918
+    },
+    {
+      "id": "ent-013",
+      "fr": "objectif",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "objective",
+        "target",
+        "goal"
+      ],
+      "ru": [
+        "цель",
+        "задача"
+      ],
+      "example_fr": "Nous avons atteint nos objectifs de vente.",
+      "example_en": "We hit our sales targets.",
+      "example_ru": "Мы выполнили план продаж.",
+      "theme": "entreprise",
+      "frequency_rank": 3324
+    },
+    {
+      "id": "ent-014",
+      "fr": "bilan",
+      "article": "le",
+      "pos": "noun",
+      "level": "B2",
+      "gender": "m",
+      "en": [
+        "balance sheet",
+        "assessment",
+        "review"
+      ],
+      "ru": [
+        "баланс",
+        "итоги"
+      ],
+      "example_fr": "Faisons le bilan de l'année écoulée.",
+      "example_en": "Let's review the past year.",
+      "example_ru": "Подведём итоги прошедшего года.",
+      "note": "faire le bilan = to take stock; un bilan de santé = a check-up.",
+      "related": [
+        "ent-096"
+      ],
+      "theme": "entreprise",
+      "frequency_rank": 5668
+    },
+    {
+      "id": "ent-015",
+      "fr": "investissement",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B2",
+      "gender": "m",
+      "en": [
+        "investment"
+      ],
+      "ru": [
+        "инвестиция",
+        "вложение"
+      ],
+      "example_fr": "Cet investissement sera rentable d'ici trois ans.",
+      "example_en": "This investment will pay off within three years.",
+      "example_ru": "Эти вложения окупятся в течение трёх лет.",
+      "related": [
+        "ent-049"
+      ],
+      "theme": "entreprise",
+      "frequency_rank": 6807
+    },
+    {
+      "id": "ent-016",
+      "fr": "actionnaire",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B2",
+      "gender": "m",
+      "en": [
+        "shareholder"
+      ],
+      "ru": [
+        "акционер"
+      ],
+      "example_fr": "Les actionnaires se réunissent en assemblée générale.",
+      "example_en": "The shareholders meet at the annual general meeting.",
+      "example_ru": "Акционеры собираются на общее собрание.",
+      "note": "Same form for a woman: une actionnaire. une action = a share.",
+      "theme": "entreprise",
+      "frequency_rank": 10958
+    },
+    {
+      "id": "ent-017",
+      "fr": "siège",
+      "article": "le",
+      "pos": "noun",
+      "level": "B2",
+      "gender": "m",
+      "en": [
+        "head office",
+        "seat"
+      ],
+      "ru": [
+        "головной офис",
+        "штаб-квартира",
+        "место"
+      ],
+      "example_fr": "Le siège de l'entreprise se trouve à Lyon.",
+      "example_en": "The company's head office is in Lyon.",
+      "example_ru": "Головной офис компании находится в Лионе.",
+      "note": "Also siège social. Literally: a seat.",
+      "theme": "entreprise",
+      "frequency_rank": 1540
+    },
+    {
+      "id": "ent-018",
+      "fr": "filiale",
+      "article": "la",
+      "pos": "noun",
+      "level": "B2",
+      "gender": "f",
+      "en": [
+        "subsidiary"
+      ],
+      "ru": [
+        "дочерняя компания",
+        "филиал"
+      ],
+      "example_fr": "Le groupe possède des filiales dans dix pays.",
+      "example_en": "The group has subsidiaries in ten countries.",
+      "example_ru": "У группы есть дочерние компании в десяти странах.",
+      "note": "A branch (shop, bank) = une succursale / une agence.",
+      "theme": "entreprise",
+      "frequency_rank": 15802
+    },
+    {
+      "id": "ent-019",
+      "fr": "direction",
+      "article": "la",
+      "pos": "noun",
+      "level": "B2",
+      "gender": "f",
+      "en": [
+        "management",
+        "direction"
+      ],
+      "ru": [
+        "руководство",
+        "направление"
+      ],
+      "example_fr": "La décision vient de la direction générale.",
+      "example_en": "The decision comes from senior management.",
+      "example_ru": "Решение исходит от высшего руководства.",
+      "theme": "entreprise",
+      "frequency_rank": 958
+    },
+    {
+      "id": "ent-020",
+      "fr": "PDG",
+      "article": "le",
+      "pos": "noun",
+      "level": "B2",
+      "gender": "m",
+      "plural": "PDG (invariable)",
+      "en": [
+        "CEO",
+        "chairman and managing director"
+      ],
+      "ru": [
+        "генеральный директор"
+      ],
+      "example_fr": "Le PDG a annoncé sa démission.",
+      "example_en": "The CEO announced his resignation.",
+      "example_ru": "Генеральный директор объявил об уходе в отставку.",
+      "note": "Président-directeur général. la PDG for a woman. Also: le/la DG.",
+      "theme": "entreprise",
+      "frequency_rank": null
+    },
+    {
+      "id": "ent-021",
+      "fr": "cadre",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "executive",
+        "manager",
+        "framework"
+      ],
+      "ru": [
+        "руководящий сотрудник",
+        "рамка",
+        "обстановка"
+      ],
+      "example_fr": "Elle est cadre dans une grande banque.",
+      "example_en": "She's an executive at a big bank.",
+      "example_ru": "Она руководитель в крупном банке.",
+      "note": "French status category with its own pension scheme. Also: dans le cadre de = as part of.",
+      "related": [
+        "tr-032"
+      ],
+      "theme": "entreprise",
+      "frequency_rank": 2166
+    },
+    {
+      "id": "ent-022",
+      "fr": "effectif",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B2",
+      "gender": "m",
+      "en": [
+        "workforce",
+        "headcount"
+      ],
+      "ru": [
+        "штат",
+        "численность персонала"
+      ],
+      "example_fr": "Nous allons réduire nos effectifs de 10 %.",
+      "example_en": "We're going to cut our workforce by 10%.",
+      "example_ru": "Мы сократим штат на 10 %.",
+      "note": "Usually plural. Adjective effectif = actual, effective.",
+      "related": [
+        "tr-012"
+      ],
+      "theme": "entreprise",
+      "frequency_rank": 6763
+    },
+    {
+      "id": "ent-023",
+      "fr": "délai",
+      "article": "le",
+      "pos": "noun",
+      "level": "B2",
+      "gender": "m",
+      "en": [
+        "deadline",
+        "time allowed",
+        "lead time"
+      ],
+      "ru": [
+        "срок"
+      ],
+      "example_fr": "Le délai de livraison est de trois semaines.",
+      "example_en": "Delivery takes three weeks.",
+      "example_ru": "Срок поставки — три недели.",
+      "note": "False friend: a delay = un retard. dans les délais = on time.",
+      "theme": "entreprise",
+      "frequency_rank": 3422
+    },
+    {
+      "id": "ent-024",
+      "fr": "échéance",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B2",
+      "gender": "f",
+      "en": [
+        "due date",
+        "deadline",
+        "term"
+      ],
+      "ru": [
+        "срок платежа",
+        "дедлайн"
+      ],
+      "example_fr": "L'échéance du prêt tombe le 30 du mois.",
+      "example_en": "The loan repayment is due on the 30th of the month.",
+      "example_ru": "Платёж по кредиту приходится на 30-е число.",
+      "note": "à court / long terme = à courte / longue échéance.",
+      "theme": "entreprise",
+      "frequency_rank": 7239
+    },
+    {
+      "id": "ent-025",
+      "fr": "ordre du jour",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B2",
+      "gender": "m",
+      "plural": "ordres du jour",
+      "en": [
+        "agenda (of a meeting)"
+      ],
+      "ru": [
+        "повестка дня"
+      ],
+      "example_fr": "Quel est le premier point à l'ordre du jour ?",
+      "example_en": "What's the first item on the agenda?",
+      "example_ru": "Какой первый пункт повестки дня?",
+      "note": "un agenda = a diary / planner.",
+      "related": [
+        "tr-027"
+      ],
+      "theme": "entreprise",
+      "frequency_rank": null
+    },
+    {
+      "id": "ent-026",
+      "fr": "compte rendu",
+      "article": "le",
+      "pos": "noun",
+      "level": "B2",
+      "gender": "m",
+      "plural": "comptes rendus",
+      "en": [
+        "report",
+        "minutes"
+      ],
+      "ru": [
+        "отчёт",
+        "протокол"
+      ],
+      "example_fr": "Qui rédige le compte rendu de la réunion ?",
+      "example_en": "Who's writing up the minutes of the meeting?",
+      "example_ru": "Кто пишет протокол совещания?",
+      "related": [
+        "tr-027"
+      ],
+      "theme": "entreprise",
+      "frequency_rank": null
+    },
+    {
+      "id": "ent-027",
+      "fr": "rapport",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "report",
+        "relationship",
+        "connection"
+      ],
+      "ru": [
+        "доклад",
+        "отчёт",
+        "отношение"
+      ],
+      "example_fr": "Le rapport annuel sera publié en mars.",
+      "example_en": "The annual report will be published in March.",
+      "example_ru": "Годовой отчёт будет опубликован в марте.",
+      "note": "par rapport à = compared with; ça n'a aucun rapport = that's irrelevant.",
+      "theme": "entreprise",
+      "frequency_rank": 570
+    },
+    {
+      "id": "ent-028",
+      "fr": "enjeu",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B2",
+      "gender": "m",
+      "plural": "enjeux",
+      "en": [
+        "stake",
+        "issue",
+        "what is at stake"
+      ],
+      "ru": [
+        "ставка",
+        "важный вопрос"
+      ],
+      "example_fr": "Les enjeux de cette négociation sont énormes.",
+      "example_en": "There's an enormous amount at stake in these negotiations.",
+      "example_ru": "На этих переговорах на кону очень многое.",
+      "theme": "entreprise",
+      "frequency_rank": 7200
+    },
+    {
+      "id": "ent-029",
+      "fr": "atout",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B2",
+      "gender": "m",
+      "en": [
+        "asset",
+        "advantage",
+        "trump card"
+      ],
+      "ru": [
+        "козырь",
+        "преимущество"
+      ],
+      "example_fr": "Votre expérience à l'étranger est un véritable atout.",
+      "example_en": "Your experience abroad is a real asset.",
+      "example_ru": "Ваш опыт работы за границей — настоящий козырь.",
+      "theme": "entreprise",
+      "frequency_rank": 6763
+    },
+    {
+      "id": "ent-030",
+      "fr": "rentabilité",
+      "article": "la",
+      "pos": "noun",
+      "level": "B2",
+      "gender": "f",
+      "en": [
+        "profitability"
+      ],
+      "ru": [
+        "рентабельность",
+        "доходность"
+      ],
+      "example_fr": "Il faut améliorer la rentabilité de ce magasin.",
+      "example_en": "We need to make this shop more profitable.",
+      "example_ru": "Нужно повысить рентабельность этого магазина.",
+      "related": [
+        "ent-070"
+      ],
+      "theme": "entreprise",
+      "frequency_rank": 21878
+    },
+    {
+      "id": "ent-031",
+      "fr": "faillite",
+      "article": "la",
+      "pos": "noun",
+      "level": "B2",
+      "gender": "f",
+      "en": [
+        "bankruptcy"
+      ],
+      "ru": [
+        "банкротство"
+      ],
+      "example_fr": "Après deux années difficiles, la société a fait faillite.",
+      "example_en": "After two difficult years, the company went bankrupt.",
+      "example_ru": "После двух трудных лет компания обанкротилась.",
+      "note": "faire faillite = to go bankrupt.",
+      "related": [
+        "ent-100",
+        "ach-026"
+      ],
+      "theme": "entreprise",
+      "frequency_rank": 5349
+    },
+    {
+      "id": "ent-032",
+      "fr": "gestion",
+      "article": "la",
+      "pos": "noun",
+      "level": "B2",
+      "gender": "f",
+      "en": [
+        "management",
+        "administration"
+      ],
+      "ru": [
+        "управление",
+        "менеджмент"
+      ],
+      "example_fr": "Il a fait des études de gestion.",
+      "example_en": "He studied business management.",
+      "example_ru": "Он учился на менеджера.",
+      "note": "la gestion du temps = time management.",
+      "theme": "entreprise",
+      "frequency_rank": 8827
+    },
+    {
+      "id": "ent-033",
+      "fr": "partenaire",
+      "article": "le",
+      "pos": "noun",
+      "level": "B2",
+      "gender": "m",
+      "en": [
+        "partner"
+      ],
+      "ru": [
+        "партнёр"
+      ],
+      "example_fr": "Nous cherchons un partenaire en Asie.",
+      "example_en": "We're looking for a partner in Asia.",
+      "example_ru": "Мы ищем партнёра в Азии.",
+      "note": "Same form for a woman: une partenaire.",
+      "theme": "entreprise",
+      "frequency_rank": 2660
+    },
+    {
+      "id": "ent-034",
+      "fr": "secteur",
+      "article": "le",
+      "pos": "noun",
+      "level": "B2",
+      "gender": "m",
+      "en": [
+        "sector",
+        "industry",
+        "area"
+      ],
+      "ru": [
+        "отрасль",
+        "сектор"
+      ],
+      "example_fr": "Elle travaille dans le secteur bancaire.",
+      "example_en": "She works in the banking sector.",
+      "example_ru": "Она работает в банковском секторе.",
+      "theme": "entreprise",
+      "frequency_rank": 2529
+    },
+    {
+      "id": "ent-035",
+      "fr": "part de marché",
+      "article": "la",
+      "pos": "noun",
+      "level": "B2",
+      "gender": "f",
+      "plural": "parts de marché",
+      "en": [
+        "market share"
+      ],
+      "ru": [
+        "доля рынка"
+      ],
+      "example_fr": "Nous avons gagné deux points de part de marché.",
+      "example_en": "We gained two points of market share.",
+      "example_ru": "Мы увеличили долю рынка на два пункта.",
+      "theme": "entreprise",
+      "frequency_rank": null
+    },
+    {
+      "id": "ent-036",
+      "fr": "marge",
+      "article": "la",
+      "pos": "noun",
+      "level": "B2",
+      "gender": "f",
+      "en": [
+        "margin"
+      ],
+      "ru": [
+        "маржа",
+        "запас"
+      ],
+      "example_fr": "Nos marges sont trop faibles sur ce produit.",
+      "example_en": "Our margins on this product are too low.",
+      "example_ru": "Маржа на этот продукт слишком низкая.",
+      "note": "Also: une marge de manœuvre = room for manoeuvre.",
+      "theme": "entreprise",
+      "frequency_rank": 3488
+    },
+    {
+      "id": "ent-037",
+      "fr": "clientèle",
+      "article": "la",
+      "pos": "noun",
+      "level": "B2",
+      "gender": "f",
+      "en": [
+        "customers",
+        "clientele",
+        "customer base"
+      ],
+      "ru": [
+        "клиентура",
+        "клиенты"
+      ],
+      "example_fr": "Nous voulons attirer une clientèle plus jeune.",
+      "example_en": "We want to attract younger customers.",
+      "example_ru": "Мы хотим привлечь более молодую клиентуру.",
+      "note": "Collective singular: la clientèle est satisfaite.",
+      "theme": "entreprise",
+      "frequency_rank": 4114
+    },
+    {
+      "id": "ent-038",
+      "fr": "prestataire",
+      "article": "le",
+      "pos": "noun",
+      "level": "B2",
+      "gender": "m",
+      "en": [
+        "service provider",
+        "contractor"
+      ],
+      "ru": [
+        "подрядчик",
+        "поставщик услуг"
+      ],
+      "example_fr": "Le nettoyage est confié à un prestataire extérieur.",
+      "example_en": "Cleaning is outsourced to an external contractor.",
+      "example_ru": "Уборка поручена сторонней компании.",
+      "note": "Same form for a woman: une prestataire. la prestation = the service provided.",
+      "related": [
+        "ach-055"
+      ],
+      "theme": "entreprise",
+      "frequency_rank": 26876
+    },
+    {
+      "id": "ent-039",
+      "fr": "vente",
+      "article": "la",
+      "pos": "noun",
+      "level": "B2",
+      "gender": "f",
+      "en": [
+        "sale",
+        "selling"
+      ],
+      "ru": [
+        "продажа"
+      ],
+      "example_fr": "Les ventes ont chuté au troisième trimestre.",
+      "example_en": "Sales fell in the third quarter.",
+      "example_ru": "Продажи упали в третьем квартале.",
+      "note": "en vente = on sale (available); sales (discounts) = les soldes.",
+      "related": [
+        "ach-047"
+      ],
+      "theme": "entreprise",
+      "frequency_rank": 2541
+    },
+    {
+      "id": "ent-040",
+      "fr": "offre",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B2",
+      "gender": "f",
+      "en": [
+        "offer",
+        "supply"
+      ],
+      "ru": [
+        "предложение"
+      ],
+      "example_fr": "L'offre ne suffit plus à répondre à la demande.",
+      "example_en": "Supply is no longer enough to meet demand.",
+      "example_ru": "Предложение уже не покрывает спрос.",
+      "note": "une offre d'emploi = a job ad; l'offre et la demande = supply and demand.",
+      "related": [
+        "ent-041"
+      ],
+      "theme": "entreprise",
+      "frequency_rank": 2560
+    },
+    {
+      "id": "ent-041",
+      "fr": "demande",
+      "article": "la",
+      "pos": "noun",
+      "level": "B2",
+      "gender": "f",
+      "en": [
+        "demand",
+        "request",
+        "application"
+      ],
+      "ru": [
+        "спрос",
+        "просьба",
+        "заявление"
+      ],
+      "example_fr": "La demande pour les voitures électriques augmente.",
+      "example_en": "Demand for electric cars is increasing.",
+      "example_ru": "Спрос на электромобили растёт.",
+      "note": "False friend: to demand = exiger; demander = to ask.",
+      "related": [
+        "ent-040"
+      ],
+      "theme": "entreprise",
+      "frequency_rank": 1320
+    },
+    {
+      "id": "ent-042",
+      "fr": "usine",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B2",
+      "gender": "f",
+      "en": [
+        "factory",
+        "plant"
+      ],
+      "ru": [
+        "завод",
+        "фабрика"
+      ],
+      "example_fr": "L'usine tourne vingt-quatre heures sur vingt-quatre.",
+      "example_en": "The factory runs round the clock.",
+      "example_ru": "Завод работает круглосуточно.",
+      "theme": "entreprise",
+      "frequency_rank": 1443
+    },
+    {
+      "id": "ent-043",
+      "fr": "fusion",
+      "article": "la",
+      "pos": "noun",
+      "level": "B2",
+      "gender": "f",
+      "en": [
+        "merger",
+        "fusion",
+        "melting"
+      ],
+      "ru": [
+        "слияние"
+      ],
+      "example_fr": "La fusion des deux banques a été approuvée.",
+      "example_en": "The merger of the two banks has been approved.",
+      "example_ru": "Слияние двух банков одобрено.",
+      "note": "fusions et acquisitions = mergers and acquisitions.",
+      "related": [
+        "ent-063"
+      ],
+      "theme": "entreprise",
+      "frequency_rank": 5930
+    },
+    {
+      "id": "ent-044",
+      "fr": "entrepreneur",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B2",
+      "gender": "m",
+      "en": [
+        "entrepreneur",
+        "contractor"
+      ],
+      "ru": [
+        "предприниматель",
+        "подрядчик"
+      ],
+      "example_fr": "Elle est devenue entrepreneur à vingt-cinq ans.",
+      "example_en": "She became an entrepreneur at twenty-five.",
+      "example_ru": "Она стала предпринимателем в двадцать пять лет.",
+      "note": "Also a building contractor. Feminine: entrepreneuse (increasingly used).",
+      "theme": "entreprise",
+      "frequency_rank": 8429
+    },
+    {
+      "id": "ent-045",
+      "fr": "salon professionnel",
+      "article": "le",
+      "pos": "noun",
+      "level": "B2",
+      "gender": "m",
+      "plural": "salons professionnels",
+      "en": [
+        "trade fair",
+        "trade show"
+      ],
+      "ru": [
+        "отраслевая выставка"
+      ],
+      "example_fr": "Nous exposons au salon professionnel de Paris en mars.",
+      "example_en": "We're exhibiting at the Paris trade fair in March.",
+      "example_ru": "В марте мы участвуем в отраслевой выставке в Париже.",
+      "note": "Often just le salon: le Salon de l'agriculture.",
+      "theme": "entreprise",
+      "frequency_rank": null
+    },
+    {
+      "id": "ent-046",
+      "fr": "fonder",
+      "pos": "verb",
+      "level": "B2",
+      "auxiliary": "avoir",
+      "past_participle": "fondé",
+      "en": [
+        "to found",
+        "to set up"
+      ],
+      "ru": [
+        "основывать"
+      ],
+      "example_fr": "L'entreprise a été fondée en 1998.",
+      "example_en": "The company was founded in 1998.",
+      "example_ru": "Компания была основана в 1998 году.",
+      "note": "fondé sur = based on; fondre = to melt.",
+      "theme": "entreprise",
+      "frequency_rank": 2374
+    },
+    {
+      "id": "ent-047",
+      "fr": "négocier",
+      "pos": "verb",
+      "level": "B2",
+      "auxiliary": "avoir",
+      "past_participle": "négocié",
+      "en": [
+        "to negotiate"
+      ],
+      "ru": [
+        "вести переговоры",
+        "договариваться"
+      ],
+      "example_fr": "J'ai réussi à négocier une remise de 15 %.",
+      "example_en": "I managed to negotiate a 15% discount.",
+      "example_ru": "Мне удалось выторговать скидку 15 %.",
+      "note": "négocier un virage = to take a bend (driving).",
+      "related": [
+        "ent-011"
+      ],
+      "theme": "entreprise",
+      "frequency_rank": 3450
+    },
+    {
+      "id": "ent-048",
+      "fr": "conclure",
+      "pos": "verb",
+      "level": "B2",
+      "auxiliary": "avoir",
+      "past_participle": "conclu",
+      "irregular": {
+        "present": "je conclus, nous concluons, ils concluent",
+        "futur_stem": "conclur-",
+        "subj_stem": "conclu-"
+      },
+      "en": [
+        "to conclude",
+        "to close (a deal)"
+      ],
+      "ru": [
+        "заключать",
+        "делать вывод"
+      ],
+      "example_fr": "Nous avons conclu un accord avec un distributeur.",
+      "example_en": "We've concluded a deal with a distributor.",
+      "example_ru": "Мы заключили соглашение с дистрибьютором.",
+      "note": "Past participle: conclu (no -t).",
+      "theme": "entreprise",
+      "frequency_rank": 1667
+    },
+    {
+      "id": "ent-049",
+      "fr": "investir",
+      "pos": "verb",
+      "level": "B2",
+      "auxiliary": "avoir",
+      "past_participle": "investi",
+      "pattern": "investir dans qqch",
+      "en": [
+        "to invest"
+      ],
+      "ru": [
+        "инвестировать",
+        "вкладывать"
+      ],
+      "example_fr": "Ils ont investi deux millions dans la nouvelle usine.",
+      "example_en": "They invested two million in the new factory.",
+      "example_ru": "Они вложили два миллиона в новый завод.",
+      "related": [
+        "ent-015"
+      ],
+      "theme": "entreprise",
+      "frequency_rank": 3766
+    },
+    {
+      "id": "ent-050",
+      "fr": "facturer",
+      "pos": "verb",
+      "level": "B2",
+      "auxiliary": "avoir",
+      "past_participle": "facturé",
+      "en": [
+        "to invoice",
+        "to charge"
+      ],
+      "ru": [
+        "выставлять счёт"
+      ],
+      "example_fr": "Le déplacement vous sera facturé 50 euros.",
+      "example_en": "You'll be charged 50 euros for the call-out.",
+      "example_ru": "За выезд с вас возьмут 50 евро.",
+      "related": [
+        "ent-009",
+        "ach-014"
+      ],
+      "theme": "entreprise",
+      "frequency_rank": 16141
+    },
+    {
+      "id": "ent-051",
+      "fr": "lancer",
+      "pos": "verb",
+      "level": "B2",
+      "auxiliary": "avoir",
+      "past_participle": "lancé",
+      "irregular": {
+        "present": "je lance, nous lançons, ils lancent"
+      },
+      "en": [
+        "to launch",
+        "to throw"
+      ],
+      "ru": [
+        "запускать",
+        "бросать"
+      ],
+      "example_fr": "Nous lançons un nouveau produit en septembre.",
+      "example_en": "We're launching a new product in September.",
+      "example_ru": "В сентябре мы запускаем новый продукт.",
+      "note": "se lancer dans = to embark on.",
+      "theme": "entreprise",
+      "frequency_rank": 635
+    },
+    {
+      "id": "ent-052",
+      "fr": "développer",
+      "pos": "verb",
+      "level": "B2",
+      "auxiliary": "avoir",
+      "past_participle": "développé",
+      "en": [
+        "to develop",
+        "to expand"
+      ],
+      "ru": [
+        "развивать",
+        "разрабатывать"
+      ],
+      "example_fr": "Nous voulons développer nos ventes à l'export.",
+      "example_en": "We want to grow our export sales.",
+      "example_ru": "Мы хотим развивать экспортные продажи.",
+      "theme": "entreprise",
+      "frequency_rank": 2740
+    },
+    {
+      "id": "ent-053",
+      "fr": "atteindre",
+      "pos": "verb",
+      "level": "B2",
+      "auxiliary": "avoir",
+      "past_participle": "atteint",
+      "irregular": {
+        "present": "j'atteins, nous atteignons, ils atteignent",
+        "futur_stem": "atteindr-",
+        "subj_stem": "atteign-"
+      },
+      "en": [
+        "to reach",
+        "to achieve"
+      ],
+      "ru": [
+        "достигать"
+      ],
+      "example_fr": "Les ventes ont atteint un niveau record.",
+      "example_en": "Sales reached a record level.",
+      "example_ru": "Продажи достигли рекордного уровня.",
+      "theme": "entreprise",
+      "frequency_rank": 784
+    },
+    {
+      "id": "ent-054",
+      "fr": "augmenter",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "augmenté",
+      "en": [
+        "to increase",
+        "to rise",
+        "to give a raise"
+      ],
+      "ru": [
+        "увеличивать(ся)",
+        "повышать"
+      ],
+      "example_fr": "Les prix ont augmenté de 5 %.",
+      "example_en": "Prices have gone up by 5%.",
+      "example_ru": "Цены выросли на 5 %.",
+      "note": "Transitive or not: augmenter un salarié = to give an employee a raise.",
+      "theme": "entreprise",
+      "frequency_rank": 2366
+    },
+    {
+      "id": "ent-055",
+      "fr": "baisser",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "baissé",
+      "en": [
+        "to fall",
+        "to lower",
+        "to cut"
+      ],
+      "ru": [
+        "снижать(ся)",
+        "падать"
+      ],
+      "example_fr": "Le chômage a légèrement baissé.",
+      "example_en": "Unemployment has fallen slightly.",
+      "example_ru": "Безработица немного снизилась.",
+      "note": "Noun: la baisse; en baisse = falling.",
+      "theme": "entreprise",
+      "frequency_rank": 816
+    },
+    {
+      "id": "ent-056",
+      "fr": "anticiper",
+      "pos": "verb",
+      "level": "B2",
+      "auxiliary": "avoir",
+      "past_participle": "anticipé",
+      "en": [
+        "to anticipate",
+        "to plan ahead"
+      ],
+      "ru": [
+        "предвидеть",
+        "заранее готовиться"
+      ],
+      "example_fr": "Il faut anticiper les besoins de nos clients.",
+      "example_en": "We need to anticipate our customers' needs.",
+      "example_ru": "Нужно предвидеть потребности клиентов.",
+      "theme": "entreprise",
+      "frequency_rank": 8169
+    },
+    {
+      "id": "ent-057",
+      "fr": "mettre en place",
+      "pos": "verb",
+      "level": "B2",
+      "auxiliary": "avoir",
+      "past_participle": "mis en place",
+      "irregular": {
+        "present": "je mets, nous mettons, ils mettent"
+      },
+      "en": [
+        "to set up",
+        "to put in place",
+        "to implement"
+      ],
+      "ru": [
+        "внедрять",
+        "организовывать"
+      ],
+      "example_fr": "Nous avons mis en place le télétravail deux jours par semaine.",
+      "example_en": "We've introduced working from home two days a week.",
+      "example_ru": "Мы ввели удалённую работу два дня в неделю.",
+      "theme": "entreprise",
+      "frequency_rank": null
+    },
+    {
+      "id": "ent-058",
+      "fr": "s'implanter",
+      "pos": "verb",
+      "level": "B2",
+      "auxiliary": "être",
+      "past_participle": "implanté",
+      "en": [
+        "to set up (in a place)",
+        "to establish oneself"
+      ],
+      "ru": [
+        "обосноваться",
+        "открыть представительство"
+      ],
+      "example_fr": "La marque s'est implantée au Canada l'an dernier.",
+      "example_en": "The brand set up in Canada last year.",
+      "example_ru": "Марка вышла на рынок Канады в прошлом году.",
+      "theme": "entreprise",
+      "frequency_rank": 9264
+    },
+    {
+      "id": "ent-059",
+      "fr": "racheter",
+      "pos": "verb",
+      "level": "B2",
+      "auxiliary": "avoir",
+      "past_participle": "racheté",
+      "irregular": {
+        "present": "je rachète, nous rachetons, ils rachètent",
+        "futur_stem": "rachèter-"
+      },
+      "en": [
+        "to buy out",
+        "to take over",
+        "to buy more"
+      ],
+      "ru": [
+        "выкупать",
+        "поглощать (компанию)"
+      ],
+      "example_fr": "Un groupe américain a racheté la start-up.",
+      "example_en": "An American group bought out the start-up.",
+      "example_ru": "Американская группа выкупила стартап.",
+      "note": "le rachat = takeover / buyout.",
+      "theme": "entreprise",
+      "frequency_rank": 3397
+    },
+    {
+      "id": "ent-060",
+      "fr": "s'engager",
+      "pos": "verb",
+      "level": "B2",
+      "auxiliary": "être",
+      "past_participle": "engagé",
+      "irregular": {
+        "present": "je m'engage, nous nous engageons, ils s'engagent"
+      },
+      "pattern": "s'engager à + inf.",
+      "en": [
+        "to commit",
+        "to undertake"
+      ],
+      "ru": [
+        "обязываться",
+        "брать на себя обязательство"
+      ],
+      "example_fr": "Nous nous engageons à livrer sous huit jours.",
+      "example_en": "We undertake to deliver within a week.",
+      "example_ru": "Мы обязуемся доставить в течение недели.",
+      "note": "engager quelqu'un = to hire someone.",
+      "theme": "entreprise",
+      "frequency_rank": 911
+    },
+    {
+      "id": "ent-061",
+      "fr": "relancer",
+      "pos": "verb",
+      "level": "B2",
+      "auxiliary": "avoir",
+      "past_participle": "relancé",
+      "irregular": {
+        "present": "je relance, nous relançons, ils relancent"
+      },
+      "en": [
+        "to follow up",
+        "to chase",
+        "to revive"
+      ],
+      "ru": [
+        "напоминать",
+        "оживлять"
+      ],
+      "example_fr": "Je vais relancer le client pour la facture impayée.",
+      "example_en": "I'll chase the customer about the unpaid invoice.",
+      "example_ru": "Я напомню клиенту о неоплаченном счёте.",
+      "note": "relancer l'économie = to kickstart the economy.",
+      "theme": "entreprise",
+      "frequency_rank": 5999
+    },
+    {
+      "id": "ent-062",
+      "fr": "exporter",
+      "pos": "verb",
+      "level": "B2",
+      "auxiliary": "avoir",
+      "past_participle": "exporté",
+      "en": [
+        "to export"
+      ],
+      "ru": [
+        "экспортировать"
+      ],
+      "example_fr": "Nous exportons 60 % de notre production.",
+      "example_en": "We export 60% of our output.",
+      "example_ru": "Мы экспортируем 60 % продукции.",
+      "note": "Opposite: importer.",
+      "theme": "entreprise",
+      "frequency_rank": 17354
+    },
+    {
+      "id": "ent-063",
+      "fr": "fusionner",
+      "pos": "verb",
+      "level": "B2",
+      "auxiliary": "avoir",
+      "past_participle": "fusionné",
+      "en": [
+        "to merge"
+      ],
+      "ru": [
+        "сливаться",
+        "объединять"
+      ],
+      "example_fr": "Les deux services vont fusionner en janvier.",
+      "example_en": "The two departments will merge in January.",
+      "example_ru": "Два отдела объединятся в январе.",
+      "related": [
+        "ent-043"
+      ],
+      "theme": "entreprise",
+      "frequency_rank": 14224
+    },
+    {
+      "id": "ent-064",
+      "fr": "chuter",
+      "pos": "verb",
+      "level": "B2",
+      "auxiliary": "avoir",
+      "past_participle": "chuté",
+      "en": [
+        "to fall sharply",
+        "to drop"
+      ],
+      "ru": [
+        "резко падать"
+      ],
+      "example_fr": "Le cours de l'action a chuté de 15 %.",
+      "example_en": "The share price dropped 15%.",
+      "example_ru": "Курс акций упал на 15 %.",
+      "note": "Stronger than baisser. Noun: la chute.",
+      "related": [
+        "ent-004"
+      ],
+      "theme": "entreprise",
+      "frequency_rank": 7684
+    },
+    {
+      "id": "ent-065",
+      "fr": "progresser",
+      "pos": "verb",
+      "level": "B2",
+      "auxiliary": "avoir",
+      "past_participle": "progressé",
+      "en": [
+        "to grow",
+        "to rise",
+        "to make progress"
+      ],
+      "ru": [
+        "расти",
+        "прогрессировать"
+      ],
+      "example_fr": "Nos ventes en ligne progressent rapidement.",
+      "example_en": "Our online sales are growing fast.",
+      "example_ru": "Наши онлайн-продажи быстро растут.",
+      "related": [
+        "ent-005",
+        "ent-087"
+      ],
+      "theme": "entreprise",
+      "frequency_rank": 3800
+    },
+    {
+      "id": "ent-066",
+      "fr": "s'élever à",
+      "pos": "verb",
+      "level": "B2",
+      "auxiliary": "être",
+      "past_participle": "élevé",
+      "irregular": {
+        "present": "il s'élève, ils s'élèvent"
+      },
+      "en": [
+        "to amount to",
+        "to come to"
+      ],
+      "ru": [
+        "составлять",
+        "достигать (суммы)"
+      ],
+      "example_fr": "Le montant total s'élève à 12 000 euros.",
+      "example_en": "The total comes to 12,000 euros.",
+      "example_ru": "Общая сумма составляет 12 000 евро.",
+      "theme": "entreprise",
+      "frequency_rank": null
+    },
+    {
+      "id": "ent-067",
+      "fr": "fidéliser",
+      "pos": "verb",
+      "level": "B2",
+      "auxiliary": "avoir",
+      "past_participle": "fidélisé",
+      "en": [
+        "to build customer loyalty",
+        "to retain"
+      ],
+      "ru": [
+        "удерживать (клиентов)",
+        "формировать лояльность"
+      ],
+      "example_fr": "Cette carte sert à fidéliser la clientèle.",
+      "example_en": "This card is meant to build customer loyalty.",
+      "example_ru": "Эта карта нужна, чтобы удерживать клиентов.",
+      "note": "la carte de fidélité = loyalty card.",
+      "theme": "entreprise",
+      "frequency_rank": 42866
+    },
+    {
+      "id": "ent-068",
+      "fr": "financer",
+      "pos": "verb",
+      "level": "B2",
+      "auxiliary": "avoir",
+      "past_participle": "financé",
+      "irregular": {
+        "present": "je finance, nous finançons, ils financent"
+      },
+      "en": [
+        "to finance",
+        "to fund"
+      ],
+      "ru": [
+        "финансировать"
+      ],
+      "example_fr": "Le projet est financé par la région.",
+      "example_en": "The project is funded by the region.",
+      "example_ru": "Проект финансируется регионом.",
+      "theme": "entreprise",
+      "frequency_rank": 5919
+    },
+    {
+      "id": "ent-069",
+      "fr": "soumettre",
+      "pos": "verb",
+      "level": "B2",
+      "auxiliary": "avoir",
+      "past_participle": "soumis",
+      "irregular": {
+        "present": "je soumets, nous soumettons, ils soumettent",
+        "futur_stem": "soumettr-",
+        "subj_stem": "soumett-"
+      },
+      "en": [
+        "to submit",
+        "to subject"
+      ],
+      "ru": [
+        "представлять (на рассмотрение)",
+        "подчинять"
+      ],
+      "example_fr": "Je vous soumets notre proposition pour validation.",
+      "example_en": "I'm submitting our proposal for your approval.",
+      "example_ru": "Направляю вам наше предложение на утверждение.",
+      "theme": "entreprise",
+      "frequency_rank": 2212
+    },
+    {
+      "id": "ent-070",
+      "fr": "rentable",
+      "pos": "adj",
+      "level": "B2",
+      "en": [
+        "profitable",
+        "cost-effective"
+      ],
+      "ru": [
+        "рентабельный",
+        "прибыльный"
+      ],
+      "example_fr": "Ce service n'est pas assez rentable.",
+      "example_en": "This service isn't profitable enough.",
+      "example_ru": "Эта услуга недостаточно рентабельна.",
+      "related": [
+        "ent-030"
+      ],
+      "theme": "entreprise",
+      "frequency_rank": 11227
+    },
+    {
+      "id": "ent-071",
+      "fr": "concurrentiel",
+      "pos": "adj",
+      "level": "B2",
+      "feminine": "concurrentielle",
+      "en": [
+        "competitive"
+      ],
+      "ru": [
+        "конкурентный",
+        "конкурентоспособный"
+      ],
+      "example_fr": "Nos prix restent très concurrentiels.",
+      "example_en": "Our prices remain very competitive.",
+      "example_ru": "Наши цены остаются очень конкурентоспособными.",
+      "note": "A competitive person = quelqu'un qui a l'esprit de compétition.",
+      "related": [
+        "ent-006",
+        "ent-007"
+      ],
+      "theme": "entreprise",
+      "frequency_rank": 30577
+    },
+    {
+      "id": "ent-072",
+      "fr": "financier",
+      "pos": "adj",
+      "level": "B2",
+      "feminine": "financière",
+      "en": [
+        "financial"
+      ],
+      "ru": [
+        "финансовый"
+      ],
+      "example_fr": "L'entreprise traverse des difficultés financières.",
+      "example_en": "The company is going through financial difficulties.",
+      "example_ru": "Компания переживает финансовые трудности.",
+      "theme": "entreprise",
+      "frequency_rank": 4383
+    },
+    {
+      "id": "ent-073",
+      "fr": "commercial",
+      "pos": "adj",
+      "level": "B2",
+      "feminine": "commerciale",
+      "en": [
+        "commercial",
+        "sales"
+      ],
+      "ru": [
+        "коммерческий",
+        "торговый"
+      ],
+      "example_fr": "Elle travaille au service commercial.",
+      "example_en": "She works in the sales department.",
+      "example_ru": "Она работает в отделе продаж.",
+      "note": "Plural: commerciaux. Also a noun: un commercial = a salesperson.",
+      "theme": "entreprise",
+      "frequency_rank": 4094
+    },
+    {
+      "id": "ent-074",
+      "fr": "annuel",
+      "pos": "adj",
+      "level": "B2",
+      "feminine": "annuelle",
+      "en": [
+        "annual",
+        "yearly"
+      ],
+      "ru": [
+        "годовой",
+        "ежегодный"
+      ],
+      "example_fr": "L'entretien annuel a lieu en janvier.",
+      "example_en": "The annual review takes place in January.",
+      "example_ru": "Ежегодное собеседование проходит в январе.",
+      "theme": "entreprise",
+      "frequency_rank": 6914
+    },
+    {
+      "id": "ent-075",
+      "fr": "mondial",
+      "pos": "adj",
+      "level": "B2",
+      "feminine": "mondiale",
+      "en": [
+        "global",
+        "worldwide"
+      ],
+      "ru": [
+        "мировой",
+        "всемирный"
+      ],
+      "example_fr": "C'est le leader mondial du secteur.",
+      "example_en": "It's the global leader in the sector.",
+      "example_ru": "Это мировой лидер в отрасли.",
+      "note": "Plural: mondiaux.",
+      "theme": "entreprise",
+      "frequency_rank": 3406
+    },
+    {
+      "id": "ent-076",
+      "fr": "durable",
+      "pos": "adj",
+      "level": "B2",
+      "en": [
+        "sustainable",
+        "lasting"
+      ],
+      "ru": [
+        "устойчивый",
+        "долговечный"
+      ],
+      "example_fr": "Nous misons sur le développement durable.",
+      "example_en": "We're betting on sustainable development.",
+      "example_ru": "Мы делаем ставку на устойчивое развитие.",
+      "theme": "entreprise",
+      "frequency_rank": 7803
+    },
+    {
+      "id": "ent-077",
+      "fr": "fiable",
+      "pos": "adj",
+      "level": "B2",
+      "en": [
+        "reliable"
+      ],
+      "ru": [
+        "надёжный"
+      ],
+      "example_fr": "Nous travaillons avec des fournisseurs fiables.",
+      "example_en": "We work with reliable suppliers.",
+      "example_ru": "Мы работаем с надёжными поставщиками.",
+      "theme": "entreprise",
+      "frequency_rank": 7775
+    },
+    {
+      "id": "ent-078",
+      "fr": "prometteur",
+      "pos": "adj",
+      "level": "B2",
+      "feminine": "prometteuse",
+      "en": [
+        "promising"
+      ],
+      "ru": [
+        "многообещающий",
+        "перспективный"
+      ],
+      "example_fr": "Les premiers résultats sont prometteurs.",
+      "example_en": "The first results are promising.",
+      "example_ru": "Первые результаты многообещающие.",
+      "theme": "entreprise",
+      "frequency_rank": 8829
+    },
+    {
+      "id": "ent-079",
+      "fr": "rigoureux",
+      "pos": "adj",
+      "level": "B2",
+      "feminine": "rigoureuse",
+      "en": [
+        "rigorous",
+        "meticulous"
+      ],
+      "ru": [
+        "строгий",
+        "тщательный"
+      ],
+      "example_fr": "Nous recherchons une personne rigoureuse et organisée.",
+      "example_en": "We're looking for someone meticulous and organised.",
+      "example_ru": "Мы ищем аккуратного и организованного человека.",
+      "note": "Standard in job ads.",
+      "theme": "entreprise",
+      "frequency_rank": 6771
+    },
+    {
+      "id": "ent-080",
+      "fr": "hebdomadaire",
+      "pos": "adj",
+      "level": "B2",
+      "en": [
+        "weekly"
+      ],
+      "ru": [
+        "еженедельный"
+      ],
+      "example_fr": "Nous avons une réunion hebdomadaire le lundi.",
+      "example_en": "We have a weekly meeting on Mondays.",
+      "example_ru": "По понедельникам у нас еженедельное совещание.",
+      "note": "Also a noun: un hebdomadaire = a weekly magazine.",
+      "theme": "entreprise",
+      "frequency_rank": 9433
+    },
+    {
+      "id": "ent-081",
+      "fr": "confidentiel",
+      "pos": "adj",
+      "level": "B2",
+      "feminine": "confidentielle",
+      "en": [
+        "confidential"
+      ],
+      "ru": [
+        "конфиденциальный"
+      ],
+      "example_fr": "Ces informations sont strictement confidentielles.",
+      "example_en": "This information is strictly confidential.",
+      "example_ru": "Эта информация строго конфиденциальна.",
+      "theme": "entreprise",
+      "frequency_rank": 5433
+    },
+    {
+      "id": "ent-082",
+      "fr": "brut",
+      "pos": "adj",
+      "level": "B2",
+      "feminine": "brute",
+      "en": [
+        "gross",
+        "raw"
+      ],
+      "ru": [
+        "брутто",
+        "валовой",
+        "необработанный"
+      ],
+      "example_fr": "Le salaire est de 3 000 euros bruts par mois.",
+      "example_en": "The salary is 3,000 euros gross a month.",
+      "example_ru": "Зарплата — 3 000 евро в месяц до вычета налогов.",
+      "note": "Pronounced [bʁyt], t sounded. Opposite: net.",
+      "related": [
+        "ent-083",
+        "tr-045"
+      ],
+      "theme": "entreprise",
+      "frequency_rank": 5962
+    },
+    {
+      "id": "ent-083",
+      "fr": "net",
+      "pos": "adj",
+      "level": "B2",
+      "feminine": "nette",
+      "en": [
+        "net",
+        "clear",
+        "clean"
+      ],
+      "ru": [
+        "чистый",
+        "нетто",
+        "явный"
+      ],
+      "example_fr": "Le bénéfice net a doublé.",
+      "example_en": "Net profit has doubled.",
+      "example_ru": "Чистая прибыль удвоилась.",
+      "note": "Pronounced [nɛt]. Also: une nette amélioration = a clear improvement.",
+      "related": [
+        "ent-082"
+      ],
+      "theme": "entreprise",
+      "frequency_rank": 2050
+    },
+    {
+      "id": "ent-084",
+      "fr": "stratégique",
+      "pos": "adj",
+      "level": "B2",
+      "en": [
+        "strategic"
+      ],
+      "ru": [
+        "стратегический"
+      ],
+      "example_fr": "C'est un marché stratégique pour nous.",
+      "example_en": "It's a strategic market for us.",
+      "example_ru": "Для нас это стратегический рынок.",
+      "theme": "entreprise",
+      "frequency_rank": 5700
+    },
+    {
+      "id": "ent-085",
+      "fr": "numérique",
+      "pos": "adj",
+      "level": "B2",
+      "en": [
+        "digital"
+      ],
+      "ru": [
+        "цифровой"
+      ],
+      "example_fr": "L'entreprise a réussi sa transformation numérique.",
+      "example_en": "The company has pulled off its digital transformation.",
+      "example_ru": "Компания успешно прошла цифровую трансформацию.",
+      "note": "Also a noun: le numérique = the digital sector. Common synonym: digital.",
+      "theme": "entreprise",
+      "frequency_rank": 12004
+    },
+    {
+      "id": "ent-086",
+      "fr": "à court terme",
+      "pos": "adv",
+      "level": "B2",
+      "en": [
+        "in the short term"
+      ],
+      "ru": [
+        "в краткосрочной перспективе"
+      ],
+      "example_fr": "À court terme, la situation reste difficile.",
+      "example_en": "In the short term, the situation remains difficult.",
+      "example_ru": "В краткосрочной перспективе ситуация остаётся сложной.",
+      "note": "Opposite: à long terme.",
+      "theme": "entreprise",
+      "frequency_rank": null
+    },
+    {
+      "id": "ent-087",
+      "fr": "en hausse",
+      "pos": "adv",
+      "level": "B2",
+      "en": [
+        "rising",
+        "up"
+      ],
+      "ru": [
+        "растущий",
+        "на подъёме"
+      ],
+      "example_fr": "Les ventes sont en hausse de 12 %.",
+      "example_en": "Sales are up 12%.",
+      "example_ru": "Продажи выросли на 12 %.",
+      "note": "Opposite: en baisse.",
+      "related": [
+        "ent-065",
+        "ent-005"
+      ],
+      "theme": "entreprise",
+      "frequency_rank": null
+    },
+    {
+      "id": "ent-088",
+      "fr": "en moyenne",
+      "pos": "adv",
+      "level": "B2",
+      "en": [
+        "on average"
+      ],
+      "ru": [
+        "в среднем"
+      ],
+      "example_fr": "Nos clients paient en moyenne à 45 jours.",
+      "example_en": "Our customers pay on average at 45 days.",
+      "example_ru": "В среднем клиенты платят через 45 дней.",
+      "theme": "entreprise",
+      "frequency_rank": null
+    },
+    {
+      "id": "ent-089",
+      "fr": "cependant",
+      "pos": "connector",
+      "level": "B2",
+      "category": "opposition",
+      "en": [
+        "however",
+        "nevertheless"
+      ],
+      "ru": [
+        "однако",
+        "тем не менее"
+      ],
+      "example_fr": "Le chiffre d'affaires progresse ; cependant, les marges diminuent.",
+      "example_en": "Turnover is rising; however, margins are shrinking.",
+      "example_ru": "Оборот растёт, однако маржа сокращается.",
+      "note": "Written / formal; spoken: mais, par contre.",
+      "related": [
+        "ent-094",
+        "ent-090",
+        "log-096"
+      ],
+      "theme": "entreprise",
+      "frequency_rank": 921
+    },
+    {
+      "id": "ent-090",
+      "fr": "en revanche",
+      "pos": "connector",
+      "level": "B2",
+      "category": "opposition",
+      "en": [
+        "on the other hand",
+        "by contrast"
+      ],
+      "ru": [
+        "зато",
+        "с другой стороны"
+      ],
+      "example_fr": "Le marché français stagne ; en revanche, l'export se porte bien.",
+      "example_en": "The French market is flat; on the other hand, exports are doing well.",
+      "example_ru": "Французский рынок стоит на месте, зато экспорт растёт.",
+      "note": "Formal equivalent of par contre.",
+      "related": [
+        "ent-089",
+        "ent-094",
+        "tr-095"
+      ],
+      "theme": "entreprise",
+      "frequency_rank": null
+    },
+    {
+      "id": "ent-091",
+      "fr": "par conséquent",
+      "pos": "connector",
+      "level": "B2",
+      "category": "conséquence",
+      "en": [
+        "consequently",
+        "therefore"
+      ],
+      "ru": [
+        "следовательно",
+        "поэтому"
+      ],
+      "example_fr": "Les coûts ont augmenté ; par conséquent, nous devons revoir nos prix.",
+      "example_en": "Costs have risen; consequently, we have to review our prices.",
+      "example_ru": "Расходы выросли, следовательно, нам нужно пересмотреть цены.",
+      "theme": "entreprise",
+      "frequency_rank": null
+    },
+    {
+      "id": "ent-092",
+      "fr": "afin de",
+      "pos": "connector",
+      "level": "B2",
+      "category": "but",
+      "pattern": "afin de + inf. / afin que + subj.",
+      "en": [
+        "in order to",
+        "so as to"
+      ],
+      "ru": [
+        "чтобы",
+        "для того чтобы"
+      ],
+      "example_fr": "Nous avons recruté afin de répondre à la demande.",
+      "example_en": "We hired in order to meet demand.",
+      "example_ru": "Мы набрали сотрудников, чтобы удовлетворить спрос.",
+      "note": "More formal than pour.",
+      "theme": "entreprise",
+      "frequency_rank": null
+    },
+    {
+      "id": "ent-093",
+      "fr": "grâce à",
+      "pos": "connector",
+      "level": "B2",
+      "category": "cause",
+      "pattern": "grâce à + noun",
+      "en": [
+        "thanks to"
+      ],
+      "ru": [
+        "благодаря"
+      ],
+      "example_fr": "Grâce à ce contrat, nous avons sauvé vingt emplois.",
+      "example_en": "Thanks to this contract, we saved twenty jobs.",
+      "example_ru": "Благодаря этому контракту мы сохранили двадцать рабочих мест.",
+      "note": "Positive cause. Negative: à cause de.",
+      "theme": "entreprise",
+      "frequency_rank": null
+    },
+    {
+      "id": "ent-094",
+      "fr": "toutefois",
+      "pos": "connector",
+      "level": "B2",
+      "category": "opposition",
+      "en": [
+        "however",
+        "nevertheless"
+      ],
+      "ru": [
+        "однако",
+        "тем не менее"
+      ],
+      "example_fr": "Le projet est validé ; toutefois, le budget reste à confirmer.",
+      "example_en": "The project is approved; the budget, however, has yet to be confirmed.",
+      "example_ru": "Проект утверждён, однако бюджет ещё нужно подтвердить.",
+      "note": "Formal, slightly weaker than cependant.",
+      "related": [
+        "ent-089",
+        "ent-090"
+      ],
+      "theme": "entreprise",
+      "frequency_rank": 2786
+    },
+    {
+      "id": "ent-095",
+      "fr": "en outre",
+      "pos": "connector",
+      "level": "B2",
+      "category": "addition",
+      "en": [
+        "moreover",
+        "furthermore",
+        "in addition"
+      ],
+      "ru": [
+        "кроме того",
+        "помимо этого"
+      ],
+      "example_fr": "Ce fournisseur est moins cher ; en outre, il livre plus vite.",
+      "example_en": "This supplier is cheaper; moreover, it delivers faster.",
+      "example_ru": "Этот поставщик дешевле, кроме того, он быстрее доставляет.",
+      "note": "Written register; spoken: en plus.",
+      "related": [
+        "ali-095"
+      ],
+      "theme": "entreprise",
+      "frequency_rank": null
+    },
+    {
+      "id": "ent-096",
+      "fr": "faire le point",
+      "pos": "expression",
+      "level": "B2",
+      "en": [
+        "to take stock",
+        "to review where things stand"
+      ],
+      "ru": [
+        "подвести итоги",
+        "обсудить положение дел"
+      ],
+      "example_fr": "On se voit demain pour faire le point sur le projet ?",
+      "example_en": "Shall we meet tomorrow to see where we are on the project?",
+      "example_ru": "Встретимся завтра, чтобы обсудить, как продвигается проект?",
+      "related": [
+        "ent-014"
+      ],
+      "theme": "entreprise",
+      "frequency_rank": null
+    },
+    {
+      "id": "ent-097",
+      "fr": "prendre rendez-vous",
+      "pos": "expression",
+      "level": "B1",
+      "en": [
+        "to make an appointment"
+      ],
+      "ru": [
+        "записаться на приём",
+        "договориться о встрече"
+      ],
+      "example_fr": "Je voudrais prendre rendez-vous avec le directeur.",
+      "example_en": "I'd like to make an appointment with the director.",
+      "example_ru": "Я хотел бы записаться на встречу с директором.",
+      "theme": "entreprise",
+      "frequency_rank": null
+    },
+    {
+      "id": "ent-098",
+      "fr": "tenir au courant",
+      "pos": "expression",
+      "level": "B2",
+      "pattern": "tenir qqn au courant (de qqch)",
+      "en": [
+        "to keep someone informed",
+        "to keep someone posted"
+      ],
+      "ru": [
+        "держать в курсе"
+      ],
+      "example_fr": "Je vous tiens au courant dès que j'ai une réponse.",
+      "example_en": "I'll keep you posted as soon as I have an answer.",
+      "example_ru": "Я сообщу вам, как только получу ответ.",
+      "theme": "entreprise",
+      "frequency_rank": null
+    },
+    {
+      "id": "ent-099",
+      "fr": "avoir du retard",
+      "pos": "expression",
+      "level": "B1",
+      "en": [
+        "to be behind (schedule)",
+        "to be late"
+      ],
+      "ru": [
+        "опаздывать",
+        "отставать от графика"
+      ],
+      "example_fr": "Le chantier a deux semaines de retard.",
+      "example_en": "The building work is two weeks behind schedule.",
+      "example_ru": "Стройка отстаёт от графика на две недели.",
+      "note": "être en retard = to be late.",
+      "theme": "entreprise",
+      "frequency_rank": null
+    },
+    {
+      "id": "ent-100",
+      "fr": "faire faillite",
+      "pos": "expression",
+      "level": "B2",
+      "en": [
+        "to go bankrupt",
+        "to go bust"
+      ],
+      "ru": [
+        "обанкротиться"
+      ],
+      "example_fr": "Beaucoup de petits commerces ont fait faillite pendant la crise.",
+      "example_en": "Many small shops went bust during the crisis.",
+      "example_ru": "Многие небольшие магазины обанкротились во время кризиса.",
+      "related": [
+        "ent-031"
+      ],
+      "theme": "entreprise",
+      "frequency_rank": null
+    },
+    {
+      "id": "ent-101",
+      "fr": "Cordialement",
+      "pos": "expression",
+      "level": "B1",
+      "en": [
+        "Kind regards",
+        "Best regards"
+      ],
+      "ru": [
+        "С уважением"
+      ],
+      "example_fr": "Je reste à votre disposition. Cordialement, Marie Dupont",
+      "example_en": "Please don't hesitate to contact me. Kind regards, Marie Dupont",
+      "example_ru": "Остаюсь в вашем распоряжении. С уважением, Мари Дюпон",
+      "note": "The standard sign-off for business emails. More formal: Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.",
+      "related": [
+        "ent-102"
+      ],
+      "theme": "entreprise",
+      "frequency_rank": null
+    },
+    {
+      "id": "ent-102",
+      "fr": "rester à disposition",
+      "pos": "expression",
+      "level": "B2",
+      "pattern": "rester à la disposition de qqn",
+      "en": [
+        "to remain available"
+      ],
+      "ru": [
+        "оставаться в распоряжении"
+      ],
+      "example_fr": "Je reste à votre disposition pour tout renseignement complémentaire.",
+      "example_en": "Please let me know if you need any further information.",
+      "example_ru": "Готов предоставить любую дополнительную информацию.",
+      "note": "Fixed email formula before the sign-off.",
+      "related": [
+        "ent-101"
+      ],
+      "theme": "entreprise",
+      "frequency_rank": null
+    }
+  ]
+}

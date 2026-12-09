@@ -1,0 +1,2237 @@
+{
+  "theme": "achats-argent",
+  "theme_en": "Shopping & money",
+  "theme_ru": "Покупки и деньги",
+  "level": "B1",
+  "version": 1,
+  "words": [
+    {
+      "id": "ach-001",
+      "fr": "argent",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "money",
+        "silver"
+      ],
+      "ru": [
+        "деньги",
+        "серебро"
+      ],
+      "example_fr": "Je n'ai pas assez d'argent pour partir en vacances.",
+      "example_en": "I don't have enough money to go on holiday.",
+      "example_ru": "У меня не хватает денег на отпуск.",
+      "note": "Uncountable singular: l'argent (деньги is plural in Russian). Informal: le fric, les sous.",
+      "theme": "achats-argent",
+      "frequency_rank": 258
+    },
+    {
+      "id": "ach-002",
+      "fr": "monnaie",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "change (coins)",
+        "currency"
+      ],
+      "ru": [
+        "мелочь",
+        "сдача",
+        "валюта"
+      ],
+      "example_fr": "Vous avez de la monnaie sur vingt euros ?",
+      "example_en": "Have you got change for twenty euros?",
+      "example_ru": "У вас будет сдача с двадцати евро?",
+      "note": "False friend: not 'money' (= l'argent). rendre la monnaie = to give change.",
+      "theme": "achats-argent",
+      "frequency_rank": 2168
+    },
+    {
+      "id": "ach-003",
+      "fr": "prix",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "plural": "prix (invariable)",
+      "en": [
+        "price",
+        "prize"
+      ],
+      "ru": [
+        "цена",
+        "приз",
+        "премия"
+      ],
+      "example_fr": "Les prix ont beaucoup augmenté cette année.",
+      "example_en": "Prices have gone up a lot this year.",
+      "example_ru": "В этом году цены сильно выросли.",
+      "note": "Also an award: le prix Goncourt.",
+      "theme": "achats-argent",
+      "frequency_rank": 655
+    },
+    {
+      "id": "ach-004",
+      "fr": "magasin",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "shop",
+        "store"
+      ],
+      "ru": [
+        "магазин"
+      ],
+      "example_fr": "Les magasins sont fermés le dimanche après-midi.",
+      "example_en": "The shops are closed on Sunday afternoons.",
+      "example_ru": "В воскресенье после обеда магазины закрыты.",
+      "note": "False friend: a magazine = un magazine. un grand magasin = a department store.",
+      "theme": "achats-argent",
+      "frequency_rank": 1138
+    },
+    {
+      "id": "ach-005",
+      "fr": "boutique",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "small shop",
+        "boutique"
+      ],
+      "ru": [
+        "лавка",
+        "магазинчик"
+      ],
+      "example_fr": "Il y a une jolie boutique de vêtements près de la gare.",
+      "example_en": "There's a nice little clothes shop near the station.",
+      "example_ru": "Около вокзала есть симпатичный магазинчик одежды.",
+      "theme": "achats-argent",
+      "frequency_rank": 1738
+    },
+    {
+      "id": "ach-006",
+      "fr": "supermarché",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "supermarket"
+      ],
+      "ru": [
+        "супермаркет"
+      ],
+      "example_fr": "Je fais mes courses au supermarché du quartier.",
+      "example_en": "I do my shopping at the local supermarket.",
+      "example_ru": "Я покупаю продукты в супермаркете по соседству.",
+      "theme": "achats-argent",
+      "frequency_rank": 4760
+    },
+    {
+      "id": "ach-007",
+      "fr": "marché",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "market"
+      ],
+      "ru": [
+        "рынок"
+      ],
+      "example_fr": "Le marché a lieu tous les mercredis sur la place.",
+      "example_en": "The market is held every Wednesday in the square.",
+      "example_ru": "Рынок проходит каждую среду на площади.",
+      "note": "Also the economic market: le marché du travail. bon marché = cheap.",
+      "theme": "achats-argent",
+      "frequency_rank": 1051
+    },
+    {
+      "id": "ach-008",
+      "fr": "caisse",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "checkout",
+        "till",
+        "box"
+      ],
+      "ru": [
+        "касса",
+        "ящик"
+      ],
+      "example_fr": "Il y a une longue file d'attente à la caisse.",
+      "example_en": "There's a long queue at the checkout.",
+      "example_ru": "На кассе длинная очередь.",
+      "note": "Also a crate or box: une caisse de vin.",
+      "theme": "achats-argent",
+      "frequency_rank": 1301
+    },
+    {
+      "id": "ach-009",
+      "fr": "caissier",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "feminine": "la caissière",
+      "en": [
+        "cashier"
+      ],
+      "ru": [
+        "кассир"
+      ],
+      "example_fr": "La caissière m'a rendu la monnaie.",
+      "example_en": "The cashier gave me my change.",
+      "example_ru": "Кассирша дала мне сдачу.",
+      "theme": "achats-argent",
+      "frequency_rank": 6328
+    },
+    {
+      "id": "ach-010",
+      "fr": "vendeur",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "feminine": "la vendeuse",
+      "en": [
+        "shop assistant",
+        "seller"
+      ],
+      "ru": [
+        "продавец"
+      ],
+      "example_fr": "Le vendeur m'a conseillé un modèle moins cher.",
+      "example_en": "The sales assistant recommended a cheaper model.",
+      "example_ru": "Продавец посоветовал мне модель подешевле.",
+      "theme": "achats-argent",
+      "frequency_rank": 3069
+    },
+    {
+      "id": "ach-011",
+      "fr": "rayon",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "department",
+        "aisle",
+        "shelf"
+      ],
+      "ru": [
+        "отдел (в магазине)",
+        "полка"
+      ],
+      "example_fr": "Le riz se trouve au rayon épicerie.",
+      "example_en": "The rice is in the groceries aisle.",
+      "example_ru": "Рис находится в бакалейном отделе.",
+      "note": "Also 'ray' (un rayon de soleil) and 'radius'.",
+      "theme": "achats-argent",
+      "frequency_rank": 1611
+    },
+    {
+      "id": "ach-012",
+      "fr": "étiquette",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "label",
+        "price tag"
+      ],
+      "ru": [
+        "этикетка",
+        "ценник"
+      ],
+      "example_fr": "Le prix n'est pas indiqué sur l'étiquette.",
+      "example_en": "The price isn't shown on the label.",
+      "example_ru": "На ценнике не указана цена.",
+      "note": "Also 'etiquette' (good manners).",
+      "theme": "achats-argent",
+      "frequency_rank": 4064
+    },
+    {
+      "id": "ach-013",
+      "fr": "ticket de caisse",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "plural": "tickets de caisse",
+      "en": [
+        "receipt"
+      ],
+      "ru": [
+        "кассовый чек"
+      ],
+      "example_fr": "Gardez votre ticket de caisse pour un éventuel échange.",
+      "example_en": "Keep your receipt in case you want to exchange it.",
+      "example_ru": "Сохраните чек на случай обмена.",
+      "note": "Not 'la recette' (= recipe).",
+      "theme": "achats-argent",
+      "frequency_rank": null
+    },
+    {
+      "id": "ach-014",
+      "fr": "facture",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "bill",
+        "invoice"
+      ],
+      "ru": [
+        "счёт",
+        "квитанция"
+      ],
+      "example_fr": "La facture d'électricité est arrivée ce matin.",
+      "example_en": "The electricity bill arrived this morning.",
+      "example_ru": "Утром пришёл счёт за электричество.",
+      "note": "In a restaurant the bill = l'addition.",
+      "related": [
+        "ent-050"
+      ],
+      "theme": "achats-argent",
+      "frequency_rank": 3326
+    },
+    {
+      "id": "ach-015",
+      "fr": "carte bancaire",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "plural": "cartes bancaires",
+      "en": [
+        "bank card",
+        "debit card"
+      ],
+      "ru": [
+        "банковская карта"
+      ],
+      "example_fr": "Je peux payer par carte bancaire ?",
+      "example_en": "Can I pay by card?",
+      "example_ru": "Можно оплатить картой?",
+      "note": "Informal: la carte bleue / la CB. payer par carte = to pay by card.",
+      "theme": "achats-argent",
+      "frequency_rank": null
+    },
+    {
+      "id": "ach-016",
+      "fr": "espèces",
+      "article": "les",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "plural": "plural in this meaning",
+      "en": [
+        "cash"
+      ],
+      "ru": [
+        "наличные"
+      ],
+      "example_fr": "Ce petit café n'accepte que les espèces.",
+      "example_en": "This little café only takes cash.",
+      "example_ru": "Это маленькое кафе принимает только наличные.",
+      "note": "payer en espèces = to pay cash. Singular une espèce = a species.",
+      "theme": "achats-argent",
+      "frequency_rank": 590
+    },
+    {
+      "id": "ach-017",
+      "fr": "billet",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "banknote",
+        "ticket"
+      ],
+      "ru": [
+        "купюра",
+        "билет"
+      ],
+      "example_fr": "Je n'ai qu'un billet de cinquante euros.",
+      "example_en": "I've only got a fifty-euro note.",
+      "example_ru": "У меня только купюра в пятьдесят евро.",
+      "note": "Also a travel or show ticket: un billet de train.",
+      "theme": "achats-argent",
+      "frequency_rank": 992
+    },
+    {
+      "id": "ach-018",
+      "fr": "compte",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "account"
+      ],
+      "ru": [
+        "счёт (банковский)"
+      ],
+      "example_fr": "J'ai ouvert un compte dans une banque en ligne.",
+      "example_en": "I opened an account with an online bank.",
+      "example_ru": "Я открыл счёт в интернет-банке.",
+      "note": "Also an online account. Not the bill to pay (= la facture / l'addition).",
+      "theme": "achats-argent",
+      "frequency_rank": 441
+    },
+    {
+      "id": "ach-019",
+      "fr": "banque",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "bank"
+      ],
+      "ru": [
+        "банк"
+      ],
+      "example_fr": "J'ai rendez-vous avec mon conseiller à la banque.",
+      "example_en": "I have an appointment with my adviser at the bank.",
+      "example_ru": "У меня встреча с консультантом в банке.",
+      "theme": "achats-argent",
+      "frequency_rank": 1280
+    },
+    {
+      "id": "ach-020",
+      "fr": "distributeur",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "cash machine",
+        "ATM",
+        "vending machine"
+      ],
+      "ru": [
+        "банкомат",
+        "автомат"
+      ],
+      "example_fr": "Le distributeur le plus proche est devant la poste.",
+      "example_en": "The nearest cash machine is in front of the post office.",
+      "example_ru": "Ближайший банкомат — перед почтой.",
+      "note": "Full form: distributeur automatique de billets (DAB).",
+      "theme": "achats-argent",
+      "frequency_rank": 6603
+    },
+    {
+      "id": "ach-021",
+      "fr": "virement",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "bank transfer"
+      ],
+      "ru": [
+        "банковский перевод"
+      ],
+      "example_fr": "Je vous fais un virement dès ce soir.",
+      "example_en": "I'll send you a bank transfer tonight.",
+      "example_ru": "Я переведу вам деньги сегодня вечером.",
+      "theme": "achats-argent",
+      "frequency_rank": 15979
+    },
+    {
+      "id": "ach-022",
+      "fr": "dépense",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "expense",
+        "spending"
+      ],
+      "ru": [
+        "расход",
+        "трата"
+      ],
+      "example_fr": "Le loyer est notre plus grosse dépense.",
+      "example_en": "Rent is our biggest expense.",
+      "example_ru": "Аренда — наша самая большая статья расходов.",
+      "related": [
+        "ach-048",
+        "ach-079"
+      ],
+      "theme": "achats-argent",
+      "frequency_rank": 5144
+    },
+    {
+      "id": "ach-023",
+      "fr": "économies",
+      "article": "les",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "plural": "plural in this meaning",
+      "en": [
+        "savings"
+      ],
+      "ru": [
+        "сбережения"
+      ],
+      "example_fr": "Avec nos économies, nous avons acheté une voiture.",
+      "example_en": "We bought a car with our savings.",
+      "example_ru": "На свои сбережения мы купили машину.",
+      "note": "Singular l'économie = the economy.",
+      "related": [
+        "ach-049",
+        "ach-080",
+        "ach-099"
+      ],
+      "theme": "achats-argent",
+      "frequency_rank": 2790
+    },
+    {
+      "id": "ach-024",
+      "fr": "budget",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "budget"
+      ],
+      "ru": [
+        "бюджет"
+      ],
+      "example_fr": "Nous avons un budget de cinq cents euros pour la fête.",
+      "example_en": "We have a budget of five hundred euros for the party.",
+      "example_ru": "У нас бюджет пятьсот евро на праздник.",
+      "theme": "achats-argent",
+      "frequency_rank": 4765
+    },
+    {
+      "id": "ach-025",
+      "fr": "prêt",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "loan"
+      ],
+      "ru": [
+        "кредит",
+        "заём"
+      ],
+      "example_fr": "Ils ont fait un prêt sur vingt ans pour acheter leur maison.",
+      "example_en": "They took out a twenty-year loan to buy their house.",
+      "example_ru": "Они взяли кредит на двадцать лет, чтобы купить дом.",
+      "note": "un prêt immobilier = a mortgage. Also an adjective: prêt = ready.",
+      "related": [
+        "ach-051",
+        "ach-052",
+        "ach-026"
+      ],
+      "theme": "achats-argent",
+      "frequency_rank": 2672
+    },
+    {
+      "id": "ach-026",
+      "fr": "dette",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "debt"
+      ],
+      "ru": [
+        "долг"
+      ],
+      "example_fr": "Il a enfin remboursé toutes ses dettes.",
+      "example_en": "He has finally paid off all his debts.",
+      "example_ru": "Он наконец вернул все долги.",
+      "related": [
+        "ach-051",
+        "ach-025",
+        "ach-052",
+        "ent-031"
+      ],
+      "theme": "achats-argent",
+      "frequency_rank": 2911
+    },
+    {
+      "id": "ach-027",
+      "fr": "soldes",
+      "article": "les",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "plural": "plural in this meaning",
+      "en": [
+        "sales"
+      ],
+      "ru": [
+        "распродажа"
+      ],
+      "example_fr": "J'ai acheté ce manteau pendant les soldes.",
+      "example_en": "I bought this coat in the sales.",
+      "example_ru": "Я купил это пальто на распродаже.",
+      "note": "Masculine: les soldes d'hiver. Singular le solde = account balance.",
+      "theme": "achats-argent",
+      "frequency_rank": 5148
+    },
+    {
+      "id": "ach-028",
+      "fr": "taille",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "size",
+        "height",
+        "waist"
+      ],
+      "ru": [
+        "размер",
+        "рост",
+        "талия"
+      ],
+      "example_fr": "Vous avez ce pantalon dans une taille plus petite ?",
+      "example_en": "Do you have these trousers in a smaller size?",
+      "example_ru": "У вас есть эти брюки на размер меньше?",
+      "note": "Shoe size = la pointure.",
+      "theme": "achats-argent",
+      "frequency_rank": 1199
+    },
+    {
+      "id": "ach-029",
+      "fr": "pointure",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "shoe size"
+      ],
+      "ru": [
+        "размер обуви"
+      ],
+      "example_fr": "Quelle est votre pointure ? — Je fais du 39.",
+      "example_en": "What's your shoe size? — I'm a 39.",
+      "example_ru": "Какой у вас размер обуви? — Тридцать девятый.",
+      "theme": "achats-argent",
+      "frequency_rank": 10575
+    },
+    {
+      "id": "ach-030",
+      "fr": "cabine d'essayage",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "plural": "cabines d'essayage",
+      "en": [
+        "fitting room"
+      ],
+      "ru": [
+        "примерочная"
+      ],
+      "example_fr": "Les cabines d'essayage sont au fond du magasin.",
+      "example_en": "The fitting rooms are at the back of the shop.",
+      "example_ru": "Примерочные в глубине магазина.",
+      "theme": "achats-argent",
+      "frequency_rank": null
+    },
+    {
+      "id": "ach-031",
+      "fr": "commande",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "order"
+      ],
+      "ru": [
+        "заказ"
+      ],
+      "example_fr": "Ma commande en ligne n'est toujours pas arrivée.",
+      "example_en": "My online order still hasn't arrived.",
+      "example_ru": "Мой интернет-заказ так и не пришёл.",
+      "note": "passer commande = to place an order. Not 'a command' (= un ordre).",
+      "related": [
+        "ach-054",
+        "ent-008"
+      ],
+      "theme": "achats-argent",
+      "frequency_rank": 2398
+    },
+    {
+      "id": "ach-032",
+      "fr": "livraison",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "delivery"
+      ],
+      "ru": [
+        "доставка"
+      ],
+      "example_fr": "La livraison est gratuite à partir de cinquante euros.",
+      "example_en": "Delivery is free on orders over fifty euros.",
+      "example_ru": "Доставка бесплатна при заказе от пятидесяти евро.",
+      "related": [
+        "ach-055"
+      ],
+      "theme": "achats-argent",
+      "frequency_rank": 4157
+    },
+    {
+      "id": "ach-033",
+      "fr": "colis",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "plural": "colis (invariable)",
+      "en": [
+        "parcel",
+        "package"
+      ],
+      "ru": [
+        "посылка"
+      ],
+      "example_fr": "Le facteur a déposé un colis chez la voisine.",
+      "example_en": "The postman left a parcel with the neighbour.",
+      "example_ru": "Почтальон оставил посылку у соседки.",
+      "theme": "achats-argent",
+      "frequency_rank": 4734
+    },
+    {
+      "id": "ach-034",
+      "fr": "panier",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "basket",
+        "shopping cart (online)"
+      ],
+      "ru": [
+        "корзина"
+      ],
+      "example_fr": "J'ai mis trois articles dans mon panier.",
+      "example_en": "I've put three items in my basket.",
+      "example_ru": "Я положил в корзину три товара.",
+      "note": "le panier moyen = average spend per customer.",
+      "theme": "achats-argent",
+      "frequency_rank": 2447
+    },
+    {
+      "id": "ach-035",
+      "fr": "remboursement",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "refund",
+        "repayment"
+      ],
+      "ru": [
+        "возврат денег",
+        "погашение"
+      ],
+      "example_fr": "J'ai demandé le remboursement de mon billet.",
+      "example_en": "I asked for a refund on my ticket.",
+      "example_ru": "Я попросил вернуть деньги за билет.",
+      "related": [
+        "ach-053"
+      ],
+      "theme": "achats-argent",
+      "frequency_rank": 12998
+    },
+    {
+      "id": "ach-036",
+      "fr": "garantie",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "guarantee",
+        "warranty"
+      ],
+      "ru": [
+        "гарантия"
+      ],
+      "example_fr": "La machine est encore sous garantie.",
+      "example_en": "The machine is still under warranty.",
+      "example_ru": "Машина ещё на гарантии.",
+      "theme": "achats-argent",
+      "frequency_rank": 4844
+    },
+    {
+      "id": "ach-037",
+      "fr": "achat",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "purchase",
+        "buying"
+      ],
+      "ru": [
+        "покупка"
+      ],
+      "example_fr": "C'est mon meilleur achat de l'année !",
+      "example_en": "It's my best buy of the year!",
+      "example_ru": "Это моя лучшая покупка за год!",
+      "note": "faire des achats = to go shopping.",
+      "related": [
+        "ach-046"
+      ],
+      "theme": "achats-argent",
+      "frequency_rank": 3683
+    },
+    {
+      "id": "ach-038",
+      "fr": "commerçant",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "feminine": "la commerçante",
+      "en": [
+        "shopkeeper",
+        "trader"
+      ],
+      "ru": [
+        "торговец",
+        "владелец магазина"
+      ],
+      "example_fr": "Les commerçants du centre-ville se plaignent des travaux.",
+      "example_en": "Town-centre shopkeepers are complaining about the roadworks.",
+      "example_ru": "Владельцы магазинов в центре жалуются на ремонт улиц.",
+      "theme": "achats-argent",
+      "frequency_rank": 4337
+    },
+    {
+      "id": "ach-039",
+      "fr": "portefeuille",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "wallet",
+        "portfolio"
+      ],
+      "ru": [
+        "бумажник",
+        "портфель (ценных бумаг)"
+      ],
+      "example_fr": "On m'a volé mon portefeuille dans le métro.",
+      "example_en": "My wallet was stolen on the metro.",
+      "example_ru": "У меня в метро украли бумажник.",
+      "note": "Also a portfolio of shares or a minister's portfolio.",
+      "theme": "achats-argent",
+      "frequency_rank": 2872
+    },
+    {
+      "id": "ach-040",
+      "fr": "porte-monnaie",
+      "article": "le",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "plural": "porte-monnaie (invariable)",
+      "en": [
+        "purse",
+        "coin purse"
+      ],
+      "ru": [
+        "кошелёк"
+      ],
+      "example_fr": "Elle cherche des pièces dans son porte-monnaie.",
+      "example_en": "She's looking for coins in her purse.",
+      "example_ru": "Она ищет мелочь в кошельке.",
+      "theme": "achats-argent",
+      "frequency_rank": 7697
+    },
+    {
+      "id": "ach-041",
+      "fr": "frais",
+      "article": "les",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "plural": "plural in this meaning",
+      "en": [
+        "costs",
+        "fees",
+        "expenses"
+      ],
+      "ru": [
+        "расходы",
+        "издержки",
+        "сборы"
+      ],
+      "example_fr": "Les frais de livraison sont offerts.",
+      "example_en": "Delivery charges are free.",
+      "example_ru": "Доставка бесплатная.",
+      "note": "frais bancaires = bank charges; à mes frais = at my expense. Adjective frais = fresh.",
+      "theme": "achats-argent",
+      "frequency_rank": 2049
+    },
+    {
+      "id": "ach-042",
+      "fr": "abonnement",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "m",
+      "en": [
+        "subscription",
+        "season ticket"
+      ],
+      "ru": [
+        "подписка",
+        "абонемент"
+      ],
+      "example_fr": "J'ai résilié mon abonnement à la salle de sport.",
+      "example_en": "I cancelled my gym membership.",
+      "example_ru": "Я отказался от абонемента в спортзал.",
+      "related": [
+        "ach-067"
+      ],
+      "theme": "achats-argent",
+      "frequency_rank": 8902
+    },
+    {
+      "id": "ach-043",
+      "fr": "location",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "rental",
+        "hire"
+      ],
+      "ru": [
+        "аренда",
+        "прокат"
+      ],
+      "example_fr": "La location d'une voiture coûte cher en été.",
+      "example_en": "Hiring a car is expensive in summer.",
+      "example_ru": "Летом аренда машины стоит дорого.",
+      "note": "False friend: a location = un emplacement / un lieu.",
+      "theme": "achats-argent",
+      "frequency_rank": 6524
+    },
+    {
+      "id": "ach-044",
+      "fr": "occasion",
+      "article": "l'",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "opportunity",
+        "occasion",
+        "bargain"
+      ],
+      "ru": [
+        "случай",
+        "возможность",
+        "выгодная покупка"
+      ],
+      "example_fr": "J'ai acheté mon vélo d'occasion sur internet.",
+      "example_en": "I bought my bike second-hand online.",
+      "example_ru": "Я купил подержанный велосипед в интернете.",
+      "note": "d'occasion = second-hand; profiter de l'occasion = to take the opportunity.",
+      "theme": "achats-argent",
+      "frequency_rank": 881
+    },
+    {
+      "id": "ach-045",
+      "fr": "marque",
+      "article": "la",
+      "pos": "noun",
+      "level": "B1",
+      "gender": "f",
+      "en": [
+        "brand",
+        "make",
+        "mark"
+      ],
+      "ru": [
+        "марка",
+        "бренд",
+        "след"
+      ],
+      "example_fr": "Je n'achète jamais de vêtements de marque.",
+      "example_en": "I never buy designer-label clothes.",
+      "example_ru": "Я никогда не покупаю брендовую одежду.",
+      "theme": "achats-argent",
+      "frequency_rank": 1683
+    },
+    {
+      "id": "ach-046",
+      "fr": "acheter",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "acheté",
+      "irregular": {
+        "present": "j'achète, nous achetons, ils achètent",
+        "futur_stem": "achèter-"
+      },
+      "pattern": "acheter qqch à qqn",
+      "en": [
+        "to buy"
+      ],
+      "ru": [
+        "покупать"
+      ],
+      "example_fr": "J'ai acheté des fleurs à ma mère.",
+      "example_en": "I bought my mother some flowers.",
+      "example_ru": "Я купил маме цветы.",
+      "note": "acheter qqch à qqn = to buy sth for sb OR from sb — context decides.",
+      "related": [
+        "ach-037"
+      ],
+      "theme": "achats-argent",
+      "frequency_rank": 378
+    },
+    {
+      "id": "ach-047",
+      "fr": "vendre",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "vendu",
+      "en": [
+        "to sell"
+      ],
+      "ru": [
+        "продавать"
+      ],
+      "example_fr": "Ils vendent leur appartement pour s'installer à la campagne.",
+      "example_en": "They're selling their flat to move to the country.",
+      "example_ru": "Они продают квартиру, чтобы переехать за город.",
+      "note": "à vendre = for sale.",
+      "related": [
+        "ent-039"
+      ],
+      "theme": "achats-argent",
+      "frequency_rank": 522
+    },
+    {
+      "id": "ach-048",
+      "fr": "dépenser",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "dépensé",
+      "en": [
+        "to spend (money)"
+      ],
+      "ru": [
+        "тратить"
+      ],
+      "example_fr": "On dépense trop en sorties le week-end.",
+      "example_en": "We spend too much on going out at weekends.",
+      "example_ru": "Мы слишком много тратим на развлечения по выходным.",
+      "note": "Money only. To spend time = passer du temps.",
+      "related": [
+        "ach-022",
+        "ach-079"
+      ],
+      "theme": "achats-argent",
+      "frequency_rank": 2543
+    },
+    {
+      "id": "ach-049",
+      "fr": "économiser",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "économisé",
+      "en": [
+        "to save (money)",
+        "to economise"
+      ],
+      "ru": [
+        "экономить",
+        "копить"
+      ],
+      "example_fr": "J'économise pour m'acheter un nouvel ordinateur.",
+      "example_en": "I'm saving up to buy a new computer.",
+      "example_ru": "Я коплю на новый компьютер.",
+      "related": [
+        "ach-023",
+        "ach-080",
+        "ach-099",
+        "ach-062"
+      ],
+      "theme": "achats-argent",
+      "frequency_rank": 4580
+    },
+    {
+      "id": "ach-050",
+      "fr": "coûter",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "coûté",
+      "en": [
+        "to cost"
+      ],
+      "ru": [
+        "стоить"
+      ],
+      "example_fr": "Combien coûte ce sac ?",
+      "example_en": "How much is this bag?",
+      "example_ru": "Сколько стоит эта сумка?",
+      "theme": "achats-argent",
+      "frequency_rank": 1091
+    },
+    {
+      "id": "ach-051",
+      "fr": "emprunter",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "emprunté",
+      "pattern": "emprunter qqch à qqn",
+      "en": [
+        "to borrow"
+      ],
+      "ru": [
+        "брать взаймы",
+        "занимать"
+      ],
+      "example_fr": "J'ai emprunté dix euros à mon frère.",
+      "example_en": "I borrowed ten euros from my brother.",
+      "example_ru": "Я занял десять евро у брата.",
+      "note": "emprunter = take (borrow); prêter = give (lend). Russian 'одолжить' can mean both.",
+      "related": [
+        "ach-025",
+        "ach-052",
+        "ach-026"
+      ],
+      "theme": "achats-argent",
+      "frequency_rank": 1989
+    },
+    {
+      "id": "ach-052",
+      "fr": "prêter",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "prêté",
+      "pattern": "prêter qqch à qqn",
+      "en": [
+        "to lend"
+      ],
+      "ru": [
+        "давать взаймы",
+        "одалживать"
+      ],
+      "example_fr": "Tu peux me prêter ton parapluie ?",
+      "example_en": "Can you lend me your umbrella?",
+      "example_ru": "Можешь одолжить мне зонтик?",
+      "related": [
+        "ach-051",
+        "ach-025",
+        "ach-026"
+      ],
+      "theme": "achats-argent",
+      "frequency_rank": 984
+    },
+    {
+      "id": "ach-053",
+      "fr": "rembourser",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "remboursé",
+      "en": [
+        "to refund",
+        "to pay back"
+      ],
+      "ru": [
+        "возвращать деньги",
+        "возмещать"
+      ],
+      "example_fr": "Le magasin m'a remboursé sans poser de questions.",
+      "example_en": "The shop refunded me without asking questions.",
+      "example_ru": "Магазин вернул мне деньги без лишних вопросов.",
+      "related": [
+        "ach-035"
+      ],
+      "theme": "achats-argent",
+      "frequency_rank": 2984
+    },
+    {
+      "id": "ach-054",
+      "fr": "commander",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "commandé",
+      "en": [
+        "to order"
+      ],
+      "ru": [
+        "заказывать"
+      ],
+      "example_fr": "J'ai commandé un livre sur un site d'occasion.",
+      "example_en": "I ordered a book from a second-hand website.",
+      "example_ru": "Я заказал книгу на сайте подержанных товаров.",
+      "note": "Also in restaurants: Vous avez commandé ?",
+      "related": [
+        "ach-031"
+      ],
+      "theme": "achats-argent",
+      "frequency_rank": 1004
+    },
+    {
+      "id": "ach-055",
+      "fr": "livrer",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "livré",
+      "en": [
+        "to deliver"
+      ],
+      "ru": [
+        "доставлять"
+      ],
+      "example_fr": "Le canapé sera livré mardi entre huit et douze heures.",
+      "example_en": "The sofa will be delivered on Tuesday between 8 and 12.",
+      "example_ru": "Диван доставят во вторник с восьми до двенадцати.",
+      "note": "Not 'to live' (= vivre). un livreur = a delivery driver.",
+      "related": [
+        "ach-032",
+        "ent-038"
+      ],
+      "theme": "achats-argent",
+      "frequency_rank": 1015
+    },
+    {
+      "id": "ach-056",
+      "fr": "essayer",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "essayé",
+      "irregular": {
+        "present": "j'essaie (essaye), nous essayons, ils essaient (essayent)",
+        "futur_stem": "essaier- / essayer-"
+      },
+      "pattern": "essayer qqch / essayer de + inf.",
+      "en": [
+        "to try on",
+        "to try"
+      ],
+      "ru": [
+        "примерять",
+        "пытаться"
+      ],
+      "example_fr": "Je peux essayer cette veste en taille 40 ?",
+      "example_en": "Can I try this jacket on in a size 40?",
+      "example_ru": "Можно примерить этот пиджак сорокового размера?",
+      "theme": "achats-argent",
+      "frequency_rank": 196
+    },
+    {
+      "id": "ach-057",
+      "fr": "choisir",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "choisi",
+      "en": [
+        "to choose"
+      ],
+      "ru": [
+        "выбирать"
+      ],
+      "example_fr": "Je n'arrive pas à choisir entre les deux modèles.",
+      "example_en": "I can't choose between the two models.",
+      "example_ru": "Не могу выбрать между двумя моделями.",
+      "theme": "achats-argent",
+      "frequency_rank": 516
+    },
+    {
+      "id": "ach-058",
+      "fr": "comparer",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "comparé",
+      "pattern": "comparer qqch avec / à qqch",
+      "en": [
+        "to compare"
+      ],
+      "ru": [
+        "сравнивать"
+      ],
+      "example_fr": "Avant d'acheter, je compare les prix en ligne.",
+      "example_en": "Before buying, I compare prices online.",
+      "example_ru": "Перед покупкой я сравниваю цены в интернете.",
+      "theme": "achats-argent",
+      "frequency_rank": 2322
+    },
+    {
+      "id": "ach-059",
+      "fr": "échanger",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "échangé",
+      "irregular": {
+        "present": "j'échange, nous échangeons, ils échangent"
+      },
+      "pattern": "échanger qqch contre qqch",
+      "en": [
+        "to exchange",
+        "to swap"
+      ],
+      "ru": [
+        "обменивать"
+      ],
+      "example_fr": "Je voudrais échanger ce pull contre une taille plus grande.",
+      "example_en": "I'd like to exchange this jumper for a bigger size.",
+      "example_ru": "Я хотел бы обменять этот свитер на размер побольше.",
+      "theme": "achats-argent",
+      "frequency_rank": 1568
+    },
+    {
+      "id": "ach-060",
+      "fr": "rendre",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "rendu",
+      "pattern": "rendre qqch à qqn",
+      "en": [
+        "to give back",
+        "to return"
+      ],
+      "ru": [
+        "возвращать",
+        "отдавать"
+      ],
+      "example_fr": "Je te rends ton livre demain.",
+      "example_en": "I'll give you your book back tomorrow.",
+      "example_ru": "Я верну тебе книгу завтра.",
+      "note": "rendre + adjective = to make: ça me rend heureux. rendre visite à qqn = to visit sb.",
+      "theme": "achats-argent",
+      "frequency_rank": 192
+    },
+    {
+      "id": "ach-061",
+      "fr": "retirer",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "retiré",
+      "en": [
+        "to withdraw",
+        "to take out",
+        "to collect"
+      ],
+      "ru": [
+        "снимать (деньги)",
+        "забирать"
+      ],
+      "example_fr": "Je dois retirer de l'argent avant d'aller au marché.",
+      "example_en": "I need to get some cash out before going to the market.",
+      "example_ru": "Мне нужно снять деньги перед походом на рынок.",
+      "note": "retirer un colis = to collect a parcel.",
+      "theme": "achats-argent",
+      "frequency_rank": 819
+    },
+    {
+      "id": "ach-062",
+      "fr": "épargner",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "épargné",
+      "en": [
+        "to save (money)",
+        "to spare"
+      ],
+      "ru": [
+        "копить",
+        "сберегать",
+        "щадить"
+      ],
+      "example_fr": "Les Français épargnent en moyenne quinze pour cent de leurs revenus.",
+      "example_en": "French people save fifteen percent of their income on average.",
+      "example_ru": "Французы в среднем откладывают пятнадцать процентов дохода.",
+      "note": "More formal than économiser; l'épargne = savings (economics).",
+      "related": [
+        "ach-049"
+      ],
+      "theme": "achats-argent",
+      "frequency_rank": 2309
+    },
+    {
+      "id": "ach-063",
+      "fr": "devoir",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "dû",
+      "irregular": {
+        "present": "je dois, nous devons, ils doivent",
+        "futur_stem": "devr-",
+        "subj_stem": "doiv- / dev-"
+      },
+      "pattern": "devoir qqch à qqn / devoir + inf.",
+      "en": [
+        "to owe",
+        "must",
+        "to have to"
+      ],
+      "ru": [
+        "быть должным",
+        "долженствовать"
+      ],
+      "example_fr": "Je te dois encore vingt euros pour le cinéma.",
+      "example_en": "I still owe you twenty euros for the cinema.",
+      "example_ru": "Я ещё должен тебе двадцать евро за кино.",
+      "note": "Past participle dû takes an accent (due, dus, dues without).",
+      "theme": "achats-argent",
+      "frequency_rank": 60
+    },
+    {
+      "id": "ach-064",
+      "fr": "valoir",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "valu",
+      "irregular": {
+        "present": "je vaux, nous valons, ils valent",
+        "futur_stem": "vaudr-",
+        "subj_stem": "vaill- / val-"
+      },
+      "en": [
+        "to be worth"
+      ],
+      "ru": [
+        "стоить",
+        "иметь ценность"
+      ],
+      "example_fr": "Cette vieille montre vaut une fortune.",
+      "example_en": "This old watch is worth a fortune.",
+      "example_ru": "Эти старые часы стоят целое состояние.",
+      "note": "il vaut mieux + inf. = it's better to…",
+      "theme": "achats-argent",
+      "frequency_rank": 405
+    },
+    {
+      "id": "ach-065",
+      "fr": "hésiter",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "hésité",
+      "pattern": "hésiter à + inf. / entre",
+      "en": [
+        "to hesitate"
+      ],
+      "ru": [
+        "колебаться",
+        "сомневаться"
+      ],
+      "example_fr": "J'hésite entre la robe bleue et la noire.",
+      "example_en": "I can't decide between the blue dress and the black one.",
+      "example_ru": "Я колеблюсь между синим и чёрным платьем.",
+      "note": "N'hésitez pas à me contacter = Feel free to contact me.",
+      "theme": "achats-argent",
+      "frequency_rank": 962
+    },
+    {
+      "id": "ach-066",
+      "fr": "régler",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "réglé",
+      "irregular": {
+        "present": "je règle, nous réglons, ils règlent",
+        "futur_stem": "régler- / règler-"
+      },
+      "en": [
+        "to pay",
+        "to settle",
+        "to sort out"
+      ],
+      "ru": [
+        "оплачивать",
+        "улаживать",
+        "настраивать"
+      ],
+      "example_fr": "Vous réglez par carte ou en espèces ?",
+      "example_en": "Are you paying by card or in cash?",
+      "example_ru": "Вы платите картой или наличными?",
+      "note": "Also: régler un problème = to sort out a problem.",
+      "theme": "achats-argent",
+      "frequency_rank": 1032
+    },
+    {
+      "id": "ach-067",
+      "fr": "s'abonner",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "être",
+      "past_participle": "abonné",
+      "pattern": "s'abonner à qqch",
+      "en": [
+        "to subscribe"
+      ],
+      "ru": [
+        "подписываться"
+      ],
+      "example_fr": "Je me suis abonné à un magazine de cuisine.",
+      "example_en": "I subscribed to a cooking magazine.",
+      "example_ru": "Я подписался на кулинарный журнал.",
+      "related": [
+        "ach-042"
+      ],
+      "theme": "achats-argent",
+      "frequency_rank": 13083
+    },
+    {
+      "id": "ach-068",
+      "fr": "marchander",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "marchandé",
+      "en": [
+        "to haggle",
+        "to bargain"
+      ],
+      "ru": [
+        "торговаться"
+      ],
+      "example_fr": "Au marché aux puces, tout le monde marchande.",
+      "example_en": "At the flea market everybody haggles.",
+      "example_ru": "На блошином рынке все торгуются.",
+      "theme": "achats-argent",
+      "frequency_rank": 9275
+    },
+    {
+      "id": "ach-069",
+      "fr": "gaspiller",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "gaspillé",
+      "en": [
+        "to waste"
+      ],
+      "ru": [
+        "тратить впустую",
+        "разбазаривать"
+      ],
+      "example_fr": "Arrête de gaspiller ton argent en gadgets !",
+      "example_en": "Stop wasting your money on gadgets!",
+      "example_ru": "Хватит тратить деньги на безделушки!",
+      "note": "le gaspillage alimentaire = food waste.",
+      "theme": "achats-argent",
+      "frequency_rank": 4814
+    },
+    {
+      "id": "ach-070",
+      "fr": "offrir",
+      "pos": "verb",
+      "level": "B1",
+      "auxiliary": "avoir",
+      "past_participle": "offert",
+      "irregular": {
+        "present": "j'offre, nous offrons, ils offrent",
+        "futur_stem": "offrir-",
+        "subj_stem": "offr-"
+      },
+      "pattern": "offrir qqch à qqn",
+      "en": [
+        "to give (as a present)",
+        "to offer"
+      ],
+      "ru": [
+        "дарить",
+        "предлагать"
+      ],
+      "example_fr": "Qu'est-ce qu'on offre à Léa pour son anniversaire ?",
+      "example_en": "What shall we give Léa for her birthday?",
+      "example_ru": "Что подарим Леа на день рождения?",
+      "note": "C'est offert = it's on the house / free.",
+      "theme": "achats-argent",
+      "frequency_rank": 418
+    },
+    {
+      "id": "ach-071",
+      "fr": "cher",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "chère",
+      "en": [
+        "expensive",
+        "dear"
+      ],
+      "ru": [
+        "дорогой"
+      ],
+      "example_fr": "Les fruits sont chers en hiver.",
+      "example_en": "Fruit is expensive in winter.",
+      "example_ru": "Зимой фрукты дорогие.",
+      "note": "Before the noun = dear: mon cher ami. As an adverb: ça coûte cher (invariable).",
+      "related": [
+        "ach-072",
+        "ach-098"
+      ],
+      "theme": "achats-argent",
+      "frequency_rank": 472
+    },
+    {
+      "id": "ach-072",
+      "fr": "bon marché",
+      "pos": "adj",
+      "level": "B1",
+      "en": [
+        "cheap",
+        "inexpensive"
+      ],
+      "ru": [
+        "дешёвый",
+        "недорогой"
+      ],
+      "example_fr": "On a trouvé un petit restaurant bon marché.",
+      "example_en": "We found a cheap little restaurant.",
+      "example_ru": "Мы нашли недорогой ресторанчик.",
+      "note": "Invariable: des chaussures bon marché. Comparative: meilleur marché.",
+      "related": [
+        "ach-071",
+        "ach-098"
+      ],
+      "theme": "achats-argent",
+      "frequency_rank": null
+    },
+    {
+      "id": "ach-073",
+      "fr": "gratuit",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "gratuite",
+      "en": [
+        "free (of charge)"
+      ],
+      "ru": [
+        "бесплатный"
+      ],
+      "example_fr": "L'entrée du musée est gratuite le premier dimanche du mois.",
+      "example_en": "Museum entry is free on the first Sunday of the month.",
+      "example_ru": "Вход в музей бесплатный в первое воскресенье месяца.",
+      "related": [
+        "ach-092",
+        "ach-074"
+      ],
+      "theme": "achats-argent",
+      "frequency_rank": 2959
+    },
+    {
+      "id": "ach-074",
+      "fr": "payant",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "payante",
+      "en": [
+        "paying",
+        "not free",
+        "chargeable"
+      ],
+      "ru": [
+        "платный"
+      ],
+      "example_fr": "Le parking de l'hôpital est payant.",
+      "example_en": "You have to pay to park at the hospital.",
+      "example_ru": "Парковка у больницы платная.",
+      "related": [
+        "ach-073",
+        "ach-092"
+      ],
+      "theme": "achats-argent",
+      "frequency_rank": 11459
+    },
+    {
+      "id": "ach-075",
+      "fr": "économique",
+      "pos": "adj",
+      "level": "B1",
+      "en": [
+        "economical",
+        "economic"
+      ],
+      "ru": [
+        "экономичный",
+        "экономический"
+      ],
+      "example_fr": "Cette voiture est petite et très économique.",
+      "example_en": "This car is small and very economical.",
+      "example_ru": "Эта машина маленькая и очень экономичная.",
+      "note": "Covers both 'economical' (cheap to run) and 'economic' (la crise économique).",
+      "theme": "achats-argent",
+      "frequency_rank": 3500
+    },
+    {
+      "id": "ach-076",
+      "fr": "riche",
+      "pos": "adj",
+      "level": "B1",
+      "en": [
+        "rich",
+        "wealthy"
+      ],
+      "ru": [
+        "богатый"
+      ],
+      "example_fr": "Ce plat est délicieux mais un peu riche.",
+      "example_en": "This dish is delicious but a bit rich.",
+      "example_ru": "Это блюдо вкусное, но немного тяжеловатое.",
+      "note": "riche en = rich in: riche en vitamines.",
+      "theme": "achats-argent",
+      "frequency_rank": 1037
+    },
+    {
+      "id": "ach-077",
+      "fr": "pauvre",
+      "pos": "adj",
+      "level": "B1",
+      "en": [
+        "poor"
+      ],
+      "ru": [
+        "бедный"
+      ],
+      "example_fr": "Les familles pauvres sont les premières touchées par l'inflation.",
+      "example_en": "Poor families are the first hit by inflation.",
+      "example_ru": "Бедные семьи первыми страдают от инфляции.",
+      "note": "Before the noun = unfortunate: le pauvre homme (poor man!); after = without money: un homme pauvre.",
+      "theme": "achats-argent",
+      "frequency_rank": 444
+    },
+    {
+      "id": "ach-078",
+      "fr": "fauché",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "fauchée",
+      "en": [
+        "broke",
+        "skint"
+      ],
+      "ru": [
+        "на мели",
+        "без гроша"
+      ],
+      "example_fr": "Je ne peux pas sortir ce soir, je suis complètement fauché.",
+      "example_en": "I can't go out tonight, I'm completely broke.",
+      "example_ru": "Не могу сегодня никуда пойти, я совсем на мели.",
+      "register": "familier",
+      "theme": "achats-argent",
+      "frequency_rank": 10259
+    },
+    {
+      "id": "ach-079",
+      "fr": "dépensier",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "dépensière",
+      "en": [
+        "extravagant",
+        "spendthrift"
+      ],
+      "ru": [
+        "расточительный",
+        "транжира"
+      ],
+      "example_fr": "Mon frère est très dépensier, il n'économise jamais.",
+      "example_en": "My brother is a big spender, he never saves.",
+      "example_ru": "Мой брат транжира, он никогда не копит.",
+      "related": [
+        "ach-048",
+        "ach-022"
+      ],
+      "theme": "achats-argent",
+      "frequency_rank": 22082
+    },
+    {
+      "id": "ach-080",
+      "fr": "économe",
+      "pos": "adj",
+      "level": "B1",
+      "en": [
+        "thrifty",
+        "careful with money"
+      ],
+      "ru": [
+        "бережливый",
+        "экономный"
+      ],
+      "example_fr": "Ma grand-mère était très économe.",
+      "example_en": "My grandmother was very thrifty.",
+      "example_ru": "Моя бабушка была очень бережливой.",
+      "related": [
+        "ach-049",
+        "ach-023",
+        "ach-099"
+      ],
+      "theme": "achats-argent",
+      "frequency_rank": 13918
+    },
+    {
+      "id": "ach-081",
+      "fr": "soldé",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "soldée",
+      "en": [
+        "reduced",
+        "on sale"
+      ],
+      "ru": [
+        "уценённый",
+        "со скидкой"
+      ],
+      "example_fr": "Les articles soldés ne sont ni repris ni échangés.",
+      "example_en": "Sale items can't be returned or exchanged.",
+      "example_ru": "Уценённые товары возврату и обмену не подлежат.",
+      "theme": "achats-argent",
+      "frequency_rank": 10052
+    },
+    {
+      "id": "ach-082",
+      "fr": "compris",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "comprise",
+      "en": [
+        "included"
+      ],
+      "ru": [
+        "включённый"
+      ],
+      "example_fr": "Le petit-déjeuner est compris dans le prix.",
+      "example_en": "Breakfast is included in the price.",
+      "example_ru": "Завтрак включён в стоимость.",
+      "note": "service compris = service included; y compris = including.",
+      "theme": "achats-argent",
+      "frequency_rank": 1449
+    },
+    {
+      "id": "ach-083",
+      "fr": "usé",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "usée",
+      "en": [
+        "worn out",
+        "worn"
+      ],
+      "ru": [
+        "изношенный",
+        "поношенный"
+      ],
+      "example_fr": "Mes chaussures sont complètement usées.",
+      "example_en": "My shoes are completely worn out.",
+      "example_ru": "Мои туфли совсем износились.",
+      "note": "Not 'used' (= utilisé / d'occasion).",
+      "theme": "achats-argent",
+      "frequency_rank": 4496
+    },
+    {
+      "id": "ach-084",
+      "fr": "abîmé",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "abîmée",
+      "en": [
+        "damaged",
+        "spoiled"
+      ],
+      "ru": [
+        "повреждённый",
+        "испорченный"
+      ],
+      "example_fr": "Le colis est arrivé abîmé.",
+      "example_en": "The parcel arrived damaged.",
+      "example_ru": "Посылка пришла повреждённой.",
+      "theme": "achats-argent",
+      "frequency_rank": 2954
+    },
+    {
+      "id": "ach-085",
+      "fr": "large",
+      "pos": "adj",
+      "level": "B1",
+      "en": [
+        "wide",
+        "loose (clothes)"
+      ],
+      "ru": [
+        "широкий",
+        "свободный"
+      ],
+      "example_fr": "Ce pull est trop large pour moi.",
+      "example_en": "This jumper is too loose on me.",
+      "example_ru": "Этот свитер мне слишком широк.",
+      "note": "False friend: large = wide; 'large' (big) = grand.",
+      "theme": "achats-argent",
+      "frequency_rank": 1138
+    },
+    {
+      "id": "ach-086",
+      "fr": "serré",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "serrée",
+      "en": [
+        "tight"
+      ],
+      "ru": [
+        "тесный",
+        "плотный"
+      ],
+      "example_fr": "Ce jean est un peu serré à la taille.",
+      "example_en": "These jeans are a bit tight at the waist.",
+      "example_ru": "Эти джинсы немного тесноваты в талии.",
+      "note": "un budget serré = a tight budget; un café serré = a strong espresso.",
+      "theme": "achats-argent",
+      "frequency_rank": 2280
+    },
+    {
+      "id": "ach-087",
+      "fr": "assorti",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "assortie",
+      "en": [
+        "matching",
+        "assorted"
+      ],
+      "ru": [
+        "подходящий (по цвету)",
+        "в тон"
+      ],
+      "example_fr": "Elle porte un sac assorti à ses chaussures.",
+      "example_en": "She's carrying a bag that matches her shoes.",
+      "example_ru": "У неё сумка в тон туфлям.",
+      "note": "assorti à = matching; des fromages assortis = assorted cheeses.",
+      "theme": "achats-argent",
+      "frequency_rank": 9502
+    },
+    {
+      "id": "ach-088",
+      "fr": "mensuel",
+      "pos": "adj",
+      "level": "B1",
+      "feminine": "mensuelle",
+      "en": [
+        "monthly"
+      ],
+      "ru": [
+        "ежемесячный"
+      ],
+      "example_fr": "L'abonnement mensuel coûte vingt euros.",
+      "example_en": "The monthly subscription costs twenty euros.",
+      "example_ru": "Месячная подписка стоит двадцать евро.",
+      "note": "Also a noun: un mensuel = a monthly magazine. Weekly = hebdomadaire.",
+      "theme": "achats-argent",
+      "frequency_rank": 10730
+    },
+    {
+      "id": "ach-089",
+      "fr": "en ligne",
+      "pos": "adv",
+      "level": "B1",
+      "en": [
+        "online"
+      ],
+      "ru": [
+        "онлайн",
+        "в интернете"
+      ],
+      "example_fr": "Je fais presque tous mes achats en ligne.",
+      "example_en": "I do almost all my shopping online.",
+      "example_ru": "Почти все покупки я делаю в интернете.",
+      "note": "Also on the phone: Ne quittez pas, il est en ligne = he's on another call.",
+      "theme": "achats-argent",
+      "frequency_rank": null
+    },
+    {
+      "id": "ach-090",
+      "fr": "environ",
+      "pos": "adv",
+      "level": "B1",
+      "en": [
+        "about",
+        "approximately"
+      ],
+      "ru": [
+        "примерно",
+        "около"
+      ],
+      "example_fr": "Le trajet coûte environ trente euros.",
+      "example_en": "The journey costs about thirty euros.",
+      "example_ru": "Поездка стоит около тридцати евро.",
+      "note": "Noun: les environs = the surrounding area.",
+      "theme": "achats-argent",
+      "frequency_rank": 1608
+    },
+    {
+      "id": "ach-091",
+      "fr": "en tout",
+      "pos": "adv",
+      "level": "B1",
+      "en": [
+        "in total",
+        "altogether"
+      ],
+      "ru": [
+        "всего",
+        "в общей сложности"
+      ],
+      "example_fr": "Ça fait quarante-deux euros en tout.",
+      "example_en": "That's forty-two euros altogether.",
+      "example_ru": "Всего сорок два евро.",
+      "theme": "achats-argent",
+      "frequency_rank": null
+    },
+    {
+      "id": "ach-092",
+      "fr": "gratuitement",
+      "pos": "adv",
+      "level": "B1",
+      "en": [
+        "for free",
+        "free of charge"
+      ],
+      "ru": [
+        "бесплатно"
+      ],
+      "example_fr": "On peut visiter le jardin gratuitement.",
+      "example_en": "You can visit the garden for free.",
+      "example_ru": "Сад можно посетить бесплатно.",
+      "related": [
+        "ach-073",
+        "ach-074"
+      ],
+      "theme": "achats-argent",
+      "frequency_rank": 7187
+    },
+    {
+      "id": "ach-093",
+      "fr": "comptant",
+      "pos": "adv",
+      "level": "B1",
+      "en": [
+        "in cash",
+        "outright"
+      ],
+      "ru": [
+        "наличными",
+        "сразу (целиком)"
+      ],
+      "example_fr": "Ils ont payé la voiture comptant.",
+      "example_en": "They paid for the car outright.",
+      "example_ru": "Они заплатили за машину сразу всю сумму.",
+      "note": "payer comptant = to pay in full immediately (not in instalments).",
+      "theme": "achats-argent",
+      "frequency_rank": 13568
+    },
+    {
+      "id": "ach-094",
+      "fr": "puisque",
+      "pos": "connector",
+      "level": "B1",
+      "category": "cause",
+      "en": [
+        "since",
+        "as"
+      ],
+      "ru": [
+        "раз",
+        "поскольку"
+      ],
+      "example_fr": "Puisque c'est en solde, je le prends.",
+      "example_en": "Since it's on sale, I'll take it.",
+      "example_ru": "Раз уж это со скидкой, я беру.",
+      "note": "The cause is known or obvious; parce que gives new information.",
+      "theme": "achats-argent",
+      "frequency_rank": 772
+    },
+    {
+      "id": "ach-095",
+      "fr": "alors",
+      "pos": "connector",
+      "level": "B1",
+      "category": "conséquence",
+      "en": [
+        "so",
+        "then"
+      ],
+      "ru": [
+        "тогда",
+        "так что"
+      ],
+      "example_fr": "Il n'y avait plus de pain, alors j'ai acheté des biscottes.",
+      "example_en": "There was no bread left, so I bought crispbread.",
+      "example_ru": "Хлеба не было, так что я купил сухарики.",
+      "note": "Very common in speech; more neutral in writing: donc.",
+      "theme": "achats-argent",
+      "frequency_rank": 80
+    },
+    {
+      "id": "ach-096",
+      "fr": "sinon",
+      "pos": "connector",
+      "level": "B1",
+      "category": "condition",
+      "en": [
+        "otherwise",
+        "or else"
+      ],
+      "ru": [
+        "иначе",
+        "а то"
+      ],
+      "example_fr": "Garde le ticket, sinon tu ne pourras pas échanger.",
+      "example_en": "Keep the receipt, otherwise you won't be able to exchange it.",
+      "example_ru": "Сохрани чек, иначе не сможешь поменять.",
+      "note": "Also 'apart from that' in speech: Sinon, ça va ?",
+      "theme": "achats-argent",
+      "frequency_rank": 604
+    },
+    {
+      "id": "ach-097",
+      "fr": "faire la queue",
+      "pos": "expression",
+      "level": "B1",
+      "en": [
+        "to queue",
+        "to wait in line"
+      ],
+      "ru": [
+        "стоять в очереди"
+      ],
+      "example_fr": "On a fait la queue une heure pour entrer.",
+      "example_en": "We queued for an hour to get in.",
+      "example_ru": "Мы час простояли в очереди, чтобы войти.",
+      "related": [
+        "ali-068"
+      ],
+      "theme": "achats-argent",
+      "frequency_rank": null
+    },
+    {
+      "id": "ach-098",
+      "fr": "coûter les yeux de la tête",
+      "pos": "expression",
+      "level": "B1",
+      "en": [
+        "to cost an arm and a leg"
+      ],
+      "ru": [
+        "стоить бешеных денег"
+      ],
+      "example_fr": "Les billets pour le concert coûtent les yeux de la tête.",
+      "example_en": "The concert tickets cost an arm and a leg.",
+      "example_ru": "Билеты на концерт стоят бешеных денег.",
+      "note": "Literally 'to cost the eyes from your head'.",
+      "register": "familier",
+      "related": [
+        "ach-071",
+        "ach-072"
+      ],
+      "theme": "achats-argent",
+      "frequency_rank": null
+    },
+    {
+      "id": "ach-099",
+      "fr": "faire des économies",
+      "pos": "expression",
+      "level": "B1",
+      "en": [
+        "to save money",
+        "to make savings"
+      ],
+      "ru": [
+        "экономить",
+        "откладывать деньги"
+      ],
+      "example_fr": "On fait des économies pour partir au Japon.",
+      "example_en": "We're saving up to go to Japan.",
+      "example_ru": "Мы откладываем деньги на поездку в Японию.",
+      "related": [
+        "ach-049",
+        "ach-023",
+        "ach-080"
+      ],
+      "theme": "achats-argent",
+      "frequency_rank": null
+    },
+    {
+      "id": "ach-100",
+      "fr": "ça vaut le coup",
+      "pos": "expression",
+      "level": "B1",
+      "en": [
+        "it's worth it"
+      ],
+      "ru": [
+        "оно того стоит"
+      ],
+      "example_fr": "C'est un peu cher, mais ça vaut le coup.",
+      "example_en": "It's a bit expensive, but it's worth it.",
+      "example_ru": "Немного дорого, но оно того стоит.",
+      "note": "Neutral: cela en vaut la peine. Pattern: ça vaut le coup de + inf.",
+      "register": "familier",
+      "theme": "achats-argent",
+      "frequency_rank": null
+    }
+  ]
+}

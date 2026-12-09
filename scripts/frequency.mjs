@@ -91,7 +91,7 @@ export function lemmaKey(entry) {
 }
 
 export function computeRank(entry, lex) {
-  const key = lemmaKey(entry);
+  const key = lemmaKey(entry)?.replace(/œ/g, 'oe').replace(/æ/g, 'ae');
   if (!key) return null;
   let m = lex.lemmas.get(key);
   if (!m && lex.formToLemma.has(key)) m = lex.lemmas.get(lex.formToLemma.get(key));

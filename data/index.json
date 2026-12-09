@@ -1,11 +1,35 @@
 {
-  "total": 250,
+  "total": 652,
   "themes": [
+    {
+      "file": "achats-argent.json",
+      "theme": "achats-argent",
+      "theme_en": "Shopping & money",
+      "theme_ru": "Покупки и деньги",
+      "level": "B1",
+      "count": 100
+    },
+    {
+      "file": "alimentation.json",
+      "theme": "alimentation",
+      "theme_en": "Food & meals",
+      "theme_ru": "Еда и питание",
+      "level": "B1",
+      "count": 100
+    },
     {
       "file": "logement.json",
       "theme": "logement",
       "theme_en": "Housing & home",
       "theme_ru": "Жильё и дом",
+      "level": "B1",
+      "count": 100
+    },
+    {
+      "file": "travail-emploi.json",
+      "theme": "travail-emploi",
+      "theme_en": "Work & jobs",
+      "theme_ru": "Работа и занятость",
       "level": "B1",
       "count": 100
     },
@@ -16,6 +40,14 @@
       "theme_ru": "Повседневная жизнь",
       "level": "B1",
       "count": 150
+    },
+    {
+      "file": "entreprise.json",
+      "theme": "entreprise",
+      "theme_en": "Business & the company",
+      "theme_ru": "Бизнес и компания",
+      "level": "B2",
+      "count": 102
     }
   ]
 }

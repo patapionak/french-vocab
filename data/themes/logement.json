@@ -2023,6 +2023,9 @@
       "example_fr": "L'appartement est petit ; pourtant, il est très agréable.",
       "example_en": "The flat is small, yet it's very pleasant.",
       "example_ru": "Квартира маленькая, но тем не менее очень приятная.",
+      "related": [
+        "ent-089"
+      ],
       "theme": "logement",
       "frequency_rank": 357
     },

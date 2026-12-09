@@ -997,6 +997,9 @@
       "example_en": "On weekdays I get up at seven.",
       "example_ru": "В будни я встаю в семь часов.",
       "note": "Also 'to rise' (le soleil se lève).",
+      "related": [
+        "ali-002"
+      ],
       "theme": "vie-quotidienne",
       "frequency_rank": 298
     },
